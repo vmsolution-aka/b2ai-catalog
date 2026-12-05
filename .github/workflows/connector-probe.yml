@@ -33,7 +33,7 @@ concurrency:
 env:
   # Same image family as verifier.yml. Bump by digest to one built from a platform commit that
   # has `b2ai-catalog probe` (and sets the User-Agent the vendors' edge networks accept).
-  PROBE_IMAGE: ghcr.io/vmsolution-aka/b2ai-catalog-verifier:sha-c1b6281@sha256:cc940c05bdf8bfe7fc2ecec6b9e8dfcaad93176822ad730487b88a6d03780f35
+  PROBE_IMAGE: ghcr.io/vmsolution-aka/b2ai-catalog-verifier:sha-73a0a9d@sha256:ab75582afe61fd4b9dabb17dc3d57194673d89998666900db722a5d427d6b25d
 
 jobs:
   probe:
