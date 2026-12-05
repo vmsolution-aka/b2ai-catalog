@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: browserless
+  name: "Browserless"
+  version: 1.0.0
+  description:
+    en: "Official Browserless MCP server: agents use your Browserless account with your own permissions."
+    pl: "Oficjalny serwer MCP Browserless: agenci korzystają z Twojego konta Browserless z Twoimi uprawnieniami."
+  publisher: "Browserless"
+  docs_url: "https://browserless.io"
+  homepage: "https://browserless.io"
+  category: research
+spec:
+  server:
+    url: "https://mcp.browserless.io/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

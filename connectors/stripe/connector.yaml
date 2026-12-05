@@ -1,0 +1,24 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: stripe
+  name: "Stripe"
+  version: 1.0.0
+  description:
+    en: "Official Stripe MCP server: agents use your Stripe account with your own permissions."
+    pl: "Oficjalny serwer MCP Stripe: agenci korzystają z Twojego konta Stripe z Twoimi uprawnieniami."
+  publisher: "Stripe"
+  docs_url: "https://stripe.com"
+  homepage: "https://stripe.com"
+  category: finance-legal
+  icon: icon.svg
+spec:
+  server:
+    url: "https://mcp.stripe.com"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

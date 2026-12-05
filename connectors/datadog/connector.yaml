@@ -1,0 +1,24 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: datadog
+  name: "Datadog"
+  version: 1.0.0
+  description:
+    en: "Official Datadog MCP server: agents use your Datadog account with your own permissions."
+    pl: "Oficjalny serwer MCP Datadog: agenci korzystają z Twojego konta Datadog z Twoimi uprawnieniami."
+  publisher: "Datadog"
+  docs_url: "https://datadoghq.com"
+  homepage: "https://datadoghq.com"
+  category: developer-tools
+  icon: icon.svg
+spec:
+  server:
+    url: "https://mcp.datadoghq.com/api/unstable/mcp-server/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

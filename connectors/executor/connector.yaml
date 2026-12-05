@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: executor
+  name: "Executor"
+  version: 1.0.0
+  description:
+    en: "Official Executor MCP server: agents use your Executor account with your own permissions."
+    pl: "Oficjalny serwer MCP Executor: agenci korzystają z Twojego konta Executor z Twoimi uprawnieniami."
+  publisher: "Executor"
+  docs_url: "https://executor.sh"
+  homepage: "https://executor.sh"
+  category: productivity
+spec:
+  server:
+    url: "https://executor.sh/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

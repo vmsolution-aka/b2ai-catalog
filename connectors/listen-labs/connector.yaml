@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: listen-labs
+  name: "Listen Labs"
+  version: 1.0.0
+  description:
+    en: "Official Listen Labs MCP server: agents use your Listen Labs account with your own permissions."
+    pl: "Oficjalny serwer MCP Listen Labs: agenci korzystają z Twojego konta Listen Labs z Twoimi uprawnieniami."
+  publisher: "Listen Labs"
+  docs_url: "https://listenlabs.ai"
+  homepage: "https://listenlabs.ai"
+  category: research
+spec:
+  server:
+    url: "https://mcp.listenlabs.ai/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: launchdarkly
+  name: "LaunchDarkly"
+  version: 1.0.0
+  description:
+    en: "Official LaunchDarkly MCP server: agents use your LaunchDarkly account with your own permissions."
+    pl: "Oficjalny serwer MCP LaunchDarkly: agenci korzystają z Twojego konta LaunchDarkly z Twoimi uprawnieniami."
+  publisher: "LaunchDarkly"
+  docs_url: "https://launchdarkly.com/docs/home/getting-started/mcp-hosted"
+  homepage: "https://launchdarkly.com"
+  category: data-analytics
+spec:
+  server:
+    url: "https://mcp.launchdarkly.com/mcp/launchdarkly"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

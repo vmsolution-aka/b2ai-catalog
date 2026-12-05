@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: gojiberry-ai
+  name: "Gojiberry AI"
+  version: 1.0.0
+  description:
+    en: "Official Gojiberry AI MCP server: agents use your Gojiberry AI account with your own permissions."
+    pl: "Oficjalny serwer MCP Gojiberry AI: agenci korzystają z Twojego konta Gojiberry AI z Twoimi uprawnieniami."
+  publisher: "Gojiberry AI"
+  docs_url: "https://gojiberry.ai"
+  homepage: "https://gojiberry.ai"
+  category: sales
+spec:
+  server:
+    url: "https://mcp.gojiberry.ai"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

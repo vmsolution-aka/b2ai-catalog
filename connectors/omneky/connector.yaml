@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: omneky
+  name: "Omneky"
+  version: 1.0.0
+  description:
+    en: "Official Omneky MCP server: agents use your Omneky account with your own permissions."
+    pl: "Oficjalny serwer MCP Omneky: agenci korzystają z Twojego konta Omneky z Twoimi uprawnieniami."
+  publisher: "Omneky"
+  docs_url: "https://omneky.com"
+  homepage: "https://omneky.com"
+  category: marketing
+spec:
+  server:
+    url: "https://mcp.omneky.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

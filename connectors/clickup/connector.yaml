@@ -1,0 +1,24 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: clickup
+  name: "ClickUp"
+  version: 1.0.0
+  description:
+    en: "Official ClickUp MCP server: agents use your ClickUp account with your own permissions."
+    pl: "Oficjalny serwer MCP ClickUp: agenci korzystają z Twojego konta ClickUp z Twoimi uprawnieniami."
+  publisher: "ClickUp"
+  docs_url: "https://clickup.com"
+  homepage: "https://clickup.com"
+  category: productivity
+  icon: icon.svg
+spec:
+  server:
+    url: "https://mcp.clickup.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

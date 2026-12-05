@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: tana
+  name: "Tana"
+  version: 1.0.0
+  description:
+    en: "Official Tana MCP server: agents use your Tana account with your own permissions."
+    pl: "Oficjalny serwer MCP Tana: agenci korzystają z Twojego konta Tana z Twoimi uprawnieniami."
+  publisher: "Tana"
+  docs_url: "https://tana.inc/docs/local-api-mcp"
+  homepage: "https://tana.inc"
+  category: productivity
+spec:
+  server:
+    url: "https://app.tana.inc/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

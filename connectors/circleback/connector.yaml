@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: circleback
+  name: "Circleback"
+  version: 1.0.0
+  description:
+    en: "Official Circleback MCP server: agents use your Circleback account with your own permissions."
+    pl: "Oficjalny serwer MCP Circleback: agenci korzystają z Twojego konta Circleback z Twoimi uprawnieniami."
+  publisher: "Circleback"
+  docs_url: "https://circleback.ai"
+  homepage: "https://circleback.ai"
+  category: productivity
+spec:
+  server:
+    url: "https://app.circleback.ai/api/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

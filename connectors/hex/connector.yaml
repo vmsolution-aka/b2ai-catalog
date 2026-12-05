@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: hex
+  name: "Hex"
+  version: 1.0.0
+  description:
+    en: "Official Hex MCP server: agents use your Hex account with your own permissions."
+    pl: "Oficjalny serwer MCP Hex: agenci korzystają z Twojego konta Hex z Twoimi uprawnieniami."
+  publisher: "Hex"
+  docs_url: "https://learn.hex.tech/docs/administration/mcp-server"
+  homepage: "https://hex.tech"
+  category: data-analytics
+spec:
+  server:
+    url: "https://app.hex.tech/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

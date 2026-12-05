@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: mux
+  name: "Mux"
+  version: 1.0.0
+  description:
+    en: "Official Mux MCP server: agents use your Mux account with your own permissions."
+    pl: "Oficjalny serwer MCP Mux: agenci korzystają z Twojego konta Mux z Twoimi uprawnieniami."
+  publisher: "Mux"
+  docs_url: "https://mux.com"
+  homepage: "https://mux.com"
+  category: developer-tools
+spec:
+  server:
+    url: "https://mcp.mux.com"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

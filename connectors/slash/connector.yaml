@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: slash
+  name: "Slash"
+  version: 1.0.0
+  description:
+    en: "Official Slash MCP server: agents use your Slash account with your own permissions."
+    pl: "Oficjalny serwer MCP Slash: agenci korzystają z Twojego konta Slash z Twoimi uprawnieniami."
+  publisher: "Slash"
+  docs_url: "https://www.slash.com/blog/now-live-connect-your-ai-agent-to-slash"
+  homepage: "https://slash.com"
+  category: finance-legal
+spec:
+  server:
+    url: "https://mcp.slash.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: cimd
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

@@ -1,0 +1,24 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: fathom
+  name: "Fathom"
+  version: 1.0.0
+  description:
+    en: "Official Fathom MCP server: agents use your Fathom account with your own permissions."
+    pl: "Oficjalny serwer MCP Fathom: agenci korzystają z Twojego konta Fathom z Twoimi uprawnieniami."
+  publisher: "Fathom"
+  docs_url: "https://fathom.ai"
+  homepage: "https://fathom.ai"
+  category: productivity
+  icon: icon.svg
+spec:
+  server:
+    url: "https://api.fathom.ai/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

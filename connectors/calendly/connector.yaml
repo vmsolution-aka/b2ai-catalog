@@ -1,0 +1,24 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: calendly
+  name: "Calendly"
+  version: 1.0.0
+  description:
+    en: "Official Calendly MCP server: agents use your Calendly account with your own permissions."
+    pl: "Oficjalny serwer MCP Calendly: agenci korzystają z Twojego konta Calendly z Twoimi uprawnieniami."
+  publisher: "Calendly"
+  docs_url: "https://calendly.com"
+  homepage: "https://calendly.com"
+  category: productivity
+  icon: icon.svg
+spec:
+  server:
+    url: "https://mcp.calendly.com"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

@@ -1,0 +1,24 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: buffer
+  name: "Buffer"
+  version: 1.0.0
+  description:
+    en: "Official Buffer MCP server: agents use your Buffer account with your own permissions."
+    pl: "Oficjalny serwer MCP Buffer: agenci korzystają z Twojego konta Buffer z Twoimi uprawnieniami."
+  publisher: "Buffer"
+  docs_url: "https://buffer.com"
+  homepage: "https://buffer.com"
+  category: marketing
+  icon: icon.svg
+spec:
+  server:
+    url: "https://mcp.buffer.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: engine
+  name: "Engine"
+  version: 1.0.0
+  description:
+    en: "Official Engine MCP server: agents use your Engine account with your own permissions."
+    pl: "Oficjalny serwer MCP Engine: agenci korzystają z Twojego konta Engine z Twoimi uprawnieniami."
+  publisher: "Engine"
+  docs_url: "https://engine.com"
+  homepage: "https://engine.com"
+  category: travel-lifestyle
+spec:
+  server:
+    url: "https://mcp.engine.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: cimd
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

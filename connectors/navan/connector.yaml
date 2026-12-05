@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: navan
+  name: "Navan"
+  version: 1.0.0
+  description:
+    en: "Official Navan MCP server: agents use your Navan account with your own permissions."
+    pl: "Oficjalny serwer MCP Navan: agenci korzystają z Twojego konta Navan z Twoimi uprawnieniami."
+  publisher: "Navan"
+  docs_url: "https://navan.com"
+  homepage: "https://navan.com"
+  category: finance-legal
+spec:
+  server:
+    url: "https://mcp.navan.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

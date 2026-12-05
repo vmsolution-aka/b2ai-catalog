@@ -1,0 +1,24 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: zapier
+  name: "Zapier"
+  version: 1.0.0
+  description:
+    en: "Official Zapier MCP server: agents use your Zapier account with your own permissions."
+    pl: "Oficjalny serwer MCP Zapier: agenci korzystają z Twojego konta Zapier z Twoimi uprawnieniami."
+  publisher: "Zapier"
+  docs_url: "https://zapier.com"
+  homepage: "https://zapier.com"
+  category: productivity
+  icon: icon.svg
+spec:
+  server:
+    url: "https://mcp.zapier.com/api/mcp/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

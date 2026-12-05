@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: opusclip
+  name: "OpusClip"
+  version: 1.0.0
+  description:
+    en: "Official OpusClip MCP server: agents use your OpusClip account with your own permissions."
+    pl: "Oficjalny serwer MCP OpusClip: agenci korzystają z Twojego konta OpusClip z Twoimi uprawnieniami."
+  publisher: "OpusClip"
+  docs_url: "https://www.opus.pro/blog/best-mcp-servers-for-video"
+  homepage: "https://opus.pro"
+  category: design
+spec:
+  server:
+    url: "https://mcp.opus.pro/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

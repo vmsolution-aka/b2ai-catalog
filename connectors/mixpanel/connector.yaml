@@ -1,0 +1,24 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: mixpanel
+  name: "Mixpanel"
+  version: 1.0.0
+  description:
+    en: "Official Mixpanel MCP server: agents use your Mixpanel account with your own permissions."
+    pl: "Oficjalny serwer MCP Mixpanel: agenci korzystają z Twojego konta Mixpanel z Twoimi uprawnieniami."
+  publisher: "Mixpanel"
+  docs_url: "https://docs.mixpanel.com/docs/mcp"
+  homepage: "https://mixpanel.com"
+  category: data-analytics
+  icon: icon.svg
+spec:
+  server:
+    url: "https://mcp.mixpanel.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

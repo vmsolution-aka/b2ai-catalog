@@ -1,0 +1,460 @@
+{
+ "simple_icons_version": "16.39.0",
+ "icons": [
+  {
+   "id": "clickhouse",
+   "name": "ClickHouse",
+   "slug": "clickhouse",
+   "hex": "FFCC01",
+   "title": "ClickHouse"
+  },
+  {
+   "id": "posthog",
+   "name": "PostHog",
+   "slug": "posthog",
+   "hex": "000000",
+   "title": "PostHog"
+  },
+  {
+   "id": "greenhouse",
+   "name": "Greenhouse",
+   "slug": "greenhouse",
+   "hex": "24A47F",
+   "title": "Greenhouse"
+  },
+  {
+   "id": "intercom",
+   "name": "Intercom",
+   "slug": "intercom",
+   "hex": "6AFDEF",
+   "title": "Intercom"
+  },
+  {
+   "id": "upwork",
+   "name": "Upwork",
+   "slug": "upwork",
+   "hex": "6FDA44",
+   "title": "Upwork"
+  },
+  {
+   "id": "mixpanel",
+   "name": "Mixpanel",
+   "slug": "mixpanel",
+   "hex": "7856FF",
+   "title": "Mixpanel"
+  },
+  {
+   "id": "elevenlabs",
+   "name": "ElevenLabs",
+   "slug": "elevenlabs",
+   "hex": "000000",
+   "title": "ElevenLabs"
+  },
+  {
+   "id": "figma",
+   "name": "Figma",
+   "slug": "figma",
+   "hex": "F24E1E",
+   "title": "Figma"
+  },
+  {
+   "id": "framer",
+   "name": "Framer",
+   "slug": "framer",
+   "hex": "0055FF",
+   "title": "Framer"
+  },
+  {
+   "id": "lucid",
+   "name": "Lucid",
+   "slug": "lucid",
+   "hex": "282C33",
+   "title": "Lucid"
+  },
+  {
+   "id": "mural",
+   "name": "Mural",
+   "slug": "mural",
+   "hex": "FF4B4B",
+   "title": "Mural"
+  },
+  {
+   "id": "replit",
+   "name": "Replit",
+   "slug": "replit",
+   "hex": "F26207",
+   "title": "Replit"
+  },
+  {
+   "id": "webflow",
+   "name": "Webflow",
+   "slug": "webflow",
+   "hex": "146EF5",
+   "title": "Webflow"
+  },
+  {
+   "id": "wix",
+   "name": "Wix",
+   "slug": "wix",
+   "hex": "0C6EFC",
+   "title": "Wix"
+  },
+  {
+   "id": "notion",
+   "name": "Notion",
+   "slug": "notion",
+   "hex": "000000",
+   "title": "Notion"
+  },
+  {
+   "id": "brex",
+   "name": "Brex",
+   "slug": "brex",
+   "hex": "212121",
+   "title": "Brex"
+  },
+  {
+   "id": "paypal",
+   "name": "PayPal",
+   "slug": "paypal",
+   "hex": "002991",
+   "title": "PayPal"
+  },
+  {
+   "id": "razorpay",
+   "name": "Razorpay",
+   "slug": "razorpay",
+   "hex": "0C2451",
+   "title": "Razorpay"
+  },
+  {
+   "id": "revenuecat",
+   "name": "RevenueCat",
+   "slug": "revenuecat",
+   "hex": "F2545B",
+   "title": "RevenueCat"
+  },
+  {
+   "id": "stripe",
+   "name": "Stripe",
+   "slug": "stripe",
+   "hex": "635BFF",
+   "title": "Stripe"
+  },
+  {
+   "id": "algolia",
+   "name": "Algolia",
+   "slug": "algolia",
+   "hex": "003DFF",
+   "title": "Algolia"
+  },
+  {
+   "id": "bitrise",
+   "name": "Bitrise",
+   "slug": "bitrise",
+   "hex": "683D87",
+   "title": "Bitrise"
+  },
+  {
+   "id": "braintrust",
+   "name": "Braintrust",
+   "slug": "braintrust",
+   "hex": "000000",
+   "title": "Braintrust"
+  },
+  {
+   "id": "buildkite",
+   "name": "Buildkite",
+   "slug": "buildkite",
+   "hex": "14CC80",
+   "title": "Buildkite"
+  },
+  {
+   "id": "circleci",
+   "name": "CircleCI",
+   "slug": "circleci",
+   "hex": "343434",
+   "title": "CircleCI"
+  },
+  {
+   "id": "cloudflare",
+   "name": "Cloudflare",
+   "slug": "cloudflare",
+   "hex": "F38020",
+   "title": "Cloudflare"
+  },
+  {
+   "id": "cloudinary",
+   "name": "Cloudinary",
+   "slug": "cloudinary",
+   "hex": "3448C5",
+   "title": "Cloudinary"
+  },
+  {
+   "id": "datadog",
+   "name": "Datadog",
+   "slug": "datadog",
+   "hex": "632CA6",
+   "title": "Datadog"
+  },
+  {
+   "id": "digitalocean",
+   "name": "DigitalOcean",
+   "slug": "digitalocean",
+   "hex": "0080FF",
+   "title": "DigitalOcean"
+  },
+  {
+   "id": "elastic",
+   "name": "Elastic",
+   "slug": "elastic",
+   "hex": "005571",
+   "title": "Elastic"
+  },
+  {
+   "id": "expo",
+   "name": "Expo",
+   "slug": "expo",
+   "hex": "1C2024",
+   "title": "Expo"
+  },
+  {
+   "id": "gitlab",
+   "name": "GitLab",
+   "slug": "gitlab",
+   "hex": "FC6D26",
+   "title": "GitLab"
+  },
+  {
+   "id": "netlify",
+   "name": "Netlify",
+   "slug": "netlify",
+   "hex": "000000",
+   "title": "Netlify"
+  },
+  {
+   "id": "pagerduty",
+   "name": "PagerDuty",
+   "slug": "pagerduty",
+   "hex": "06AC38",
+   "title": "PagerDuty"
+  },
+  {
+   "id": "planetscale",
+   "name": "PlanetScale",
+   "slug": "planetscale",
+   "hex": "000000",
+   "title": "PlanetScale"
+  },
+  {
+   "id": "postman",
+   "name": "Postman",
+   "slug": "postman",
+   "hex": "FF6C37",
+   "title": "Postman"
+  },
+  {
+   "id": "prisma",
+   "name": "Prisma",
+   "slug": "prisma",
+   "hex": "2D3748",
+   "title": "Prisma"
+  },
+  {
+   "id": "resend",
+   "name": "Resend",
+   "slug": "resend",
+   "hex": "000000",
+   "title": "Resend"
+  },
+  {
+   "id": "roboflow",
+   "name": "Roboflow",
+   "slug": "roboflow",
+   "hex": "6706CE",
+   "title": "Roboflow"
+  },
+  {
+   "id": "sanity",
+   "name": "Sanity",
+   "slug": "sanity",
+   "hex": "0D0E12",
+   "title": "Sanity"
+  },
+  {
+   "id": "sentry",
+   "name": "Sentry",
+   "slug": "sentry",
+   "hex": "362D59",
+   "title": "Sentry"
+  },
+  {
+   "id": "supabase",
+   "name": "Supabase",
+   "slug": "supabase",
+   "hex": "3FCF8E",
+   "title": "Supabase"
+  },
+  {
+   "id": "vercel",
+   "name": "Vercel",
+   "slug": "vercel",
+   "hex": "000000",
+   "title": "Vercel"
+  },
+  {
+   "id": "brevo",
+   "name": "Brevo",
+   "slug": "brevo",
+   "hex": "0B996E",
+   "title": "Brevo"
+  },
+  {
+   "id": "buffer",
+   "name": "Buffer",
+   "slug": "buffer",
+   "hex": "231F20",
+   "title": "Buffer"
+  },
+  {
+   "id": "semrush",
+   "name": "Semrush",
+   "slug": "semrush",
+   "hex": "FF642D",
+   "title": "Semrush"
+  },
+  {
+   "id": "airtable",
+   "name": "Airtable",
+   "slug": "airtable",
+   "hex": "18BFFF",
+   "title": "Airtable"
+  },
+  {
+   "id": "basecamp",
+   "name": "Basecamp",
+   "slug": "basecamp",
+   "hex": "1D2D35",
+   "title": "Basecamp"
+  },
+  {
+   "id": "cal-com",
+   "name": "Cal.com",
+   "slug": "caldotcom",
+   "hex": "292929",
+   "title": "Cal.com"
+  },
+  {
+   "id": "calendly",
+   "name": "Calendly",
+   "slug": "calendly",
+   "hex": "006BFF",
+   "title": "Calendly"
+  },
+  {
+   "id": "clickup",
+   "name": "ClickUp",
+   "slug": "clickup",
+   "hex": "7B68EE",
+   "title": "ClickUp"
+  },
+  {
+   "id": "coda",
+   "name": "Coda",
+   "slug": "coda",
+   "hex": "F46A54",
+   "title": "Coda"
+  },
+  {
+   "id": "dropbox",
+   "name": "Dropbox",
+   "slug": "dropbox",
+   "hex": "0061FF",
+   "title": "Dropbox"
+  },
+  {
+   "id": "fathom",
+   "name": "Fathom",
+   "slug": "fathom",
+   "hex": "9187FF",
+   "title": "Fathom"
+  },
+  {
+   "id": "ifttt",
+   "name": "IFTTT",
+   "slug": "ifttt",
+   "hex": "000000",
+   "title": "IFTTT"
+  },
+  {
+   "id": "linear",
+   "name": "Linear",
+   "slug": "linear",
+   "hex": "5E6AD2",
+   "title": "Linear"
+  },
+  {
+   "id": "make",
+   "name": "Make",
+   "slug": "make",
+   "hex": "6D00CC",
+   "title": "Make"
+  },
+  {
+   "id": "todoist",
+   "name": "Todoist",
+   "slug": "todoist",
+   "hex": "E44332",
+   "title": "Todoist"
+  },
+  {
+   "id": "typeform",
+   "name": "Typeform",
+   "slug": "typeform",
+   "hex": "262627",
+   "title": "Typeform"
+  },
+  {
+   "id": "zapier",
+   "name": "Zapier",
+   "slug": "zapier",
+   "hex": "FF4F00",
+   "title": "Zapier"
+  },
+  {
+   "id": "crunchbase",
+   "name": "Crunchbase",
+   "slug": "crunchbase",
+   "hex": "0288D1",
+   "title": "Crunchbase"
+  },
+  {
+   "id": "similarweb",
+   "name": "Similarweb",
+   "slug": "similarweb",
+   "hex": "092540",
+   "title": "Similarweb"
+  },
+  {
+   "id": "sonos",
+   "name": "Sonos",
+   "slug": "sonos",
+   "hex": "000000",
+   "title": "Sonos"
+  },
+  {
+   "id": "github-mcp",
+   "name": "GitHub",
+   "slug": "github",
+   "hex": "181717",
+   "title": "GitHub"
+  },
+  {
+   "id": "atlassian",
+   "name": "Atlassian",
+   "slug": "atlassian",
+   "hex": "0052CC",
+   "title": "Atlassian"
+  }
+ ]
+}

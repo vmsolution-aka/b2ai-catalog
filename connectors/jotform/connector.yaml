@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: jotform
+  name: "Jotform"
+  version: 1.0.0
+  description:
+    en: "Official Jotform MCP server: agents use your Jotform account with your own permissions."
+    pl: "Oficjalny serwer MCP Jotform: agenci korzystają z Twojego konta Jotform z Twoimi uprawnieniami."
+  publisher: "Jotform"
+  docs_url: "https://jotform.com"
+  homepage: "https://jotform.com"
+  category: productivity
+spec:
+  server:
+    url: "https://mcp.jotform.com/"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

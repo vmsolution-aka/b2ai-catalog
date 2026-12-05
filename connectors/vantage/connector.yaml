@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: vantage
+  name: "Vantage"
+  version: 1.0.0
+  description:
+    en: "Official Vantage MCP server: agents use your Vantage account with your own permissions."
+    pl: "Oficjalny serwer MCP Vantage: agenci korzystają z Twojego konta Vantage z Twoimi uprawnieniami."
+  publisher: "Vantage"
+  docs_url: "https://vantage.sh"
+  homepage: "https://vantage.sh"
+  category: developer-tools
+spec:
+  server:
+    url: "https://mcp.vantage.sh/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

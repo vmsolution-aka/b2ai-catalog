@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: factset
+  name: "FactSet"
+  version: 1.0.0
+  description:
+    en: "Official FactSet MCP server: agents use your FactSet account with your own permissions."
+    pl: "Oficjalny serwer MCP FactSet: agenci korzystają z Twojego konta FactSet z Twoimi uprawnieniami."
+  publisher: "FactSet"
+  docs_url: "https://factset.com"
+  homepage: "https://factset.com"
+  category: finance-legal
+spec:
+  server:
+    url: "https://mcp.factset.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

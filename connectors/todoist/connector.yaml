@@ -1,0 +1,24 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: todoist
+  name: "Todoist"
+  version: 1.0.0
+  description:
+    en: "Official Todoist MCP server: agents use your Todoist account with your own permissions."
+    pl: "Oficjalny serwer MCP Todoist: agenci korzystają z Twojego konta Todoist z Twoimi uprawnieniami."
+  publisher: "Todoist"
+  docs_url: "https://todoist.com"
+  homepage: "https://todoist.com"
+  category: productivity
+  icon: icon.svg
+spec:
+  server:
+    url: "https://ai.todoist.net/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

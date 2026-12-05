@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: extend
+  name: "Extend"
+  version: 1.0.0
+  description:
+    en: "Official Extend MCP server: agents use your Extend account with your own permissions."
+    pl: "Oficjalny serwer MCP Extend: agenci korzystają z Twojego konta Extend z Twoimi uprawnieniami."
+  publisher: "Extend"
+  docs_url: "https://extend.ai"
+  homepage: "https://extend.ai"
+  category: productivity
+spec:
+  server:
+    url: "https://mcp.extend.ai/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

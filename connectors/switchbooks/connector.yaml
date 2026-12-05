@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: switchbooks
+  name: "Switchbooks"
+  version: 1.0.0
+  description:
+    en: "Official Switchbooks MCP server: agents use your Switchbooks account with your own permissions."
+    pl: "Oficjalny serwer MCP Switchbooks: agenci korzystają z Twojego konta Switchbooks z Twoimi uprawnieniami."
+  publisher: "Switchbooks"
+  docs_url: "https://switchbooks.ai"
+  homepage: "https://switchbooks.ai"
+  category: finance-legal
+spec:
+  server:
+    url: "https://app.switchbooks.ai/api/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

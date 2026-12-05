@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: lark-base
+  name: "Lark Base"
+  version: 1.0.0
+  description:
+    en: "Official Lark Base MCP server: agents use your Lark Base account with your own permissions."
+    pl: "Oficjalny serwer MCP Lark Base: agenci korzystają z Twojego konta Lark Base z Twoimi uprawnieniami."
+  publisher: "Lark Base"
+  docs_url: "https://larksuite.com"
+  homepage: "https://larksuite.com"
+  category: productivity
+spec:
+  server:
+    url: "https://mcp.larksuite.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

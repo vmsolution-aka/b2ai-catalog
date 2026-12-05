@@ -1,0 +1,24 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: elastic
+  name: "Elastic"
+  version: 1.0.0
+  description:
+    en: "Official Elastic MCP server: agents use your Elastic account with your own permissions."
+    pl: "Oficjalny serwer MCP Elastic: agenci korzystają z Twojego konta Elastic z Twoimi uprawnieniami."
+  publisher: "Elastic"
+  docs_url: "https://elastic.co"
+  homepage: "https://elastic.co"
+  category: developer-tools
+  icon: icon.svg
+spec:
+  server:
+    url: "https://mcp.elastic.co/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: cimd
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: landbase
+  name: "Landbase"
+  version: 1.0.0
+  description:
+    en: "Official Landbase MCP server: agents use your Landbase account with your own permissions."
+    pl: "Oficjalny serwer MCP Landbase: agenci korzystają z Twojego konta Landbase z Twoimi uprawnieniami."
+  publisher: "Landbase"
+  docs_url: "https://landbase.com"
+  homepage: "https://landbase.com"
+  category: sales
+spec:
+  server:
+    url: "https://mcp.landbase.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

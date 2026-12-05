@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: clay
+  name: "Clay"
+  version: 1.0.0
+  description:
+    en: "Official Clay MCP server: agents use your Clay account with your own permissions."
+    pl: "Oficjalny serwer MCP Clay: agenci korzystają z Twojego konta Clay z Twoimi uprawnieniami."
+  publisher: "Clay"
+  docs_url: "https://clay.com"
+  homepage: "https://clay.com"
+  category: sales
+spec:
+  server:
+    url: "https://api.clay.com/v3/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

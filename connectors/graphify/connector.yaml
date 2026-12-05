@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: graphify
+  name: "Graphify"
+  version: 1.0.0
+  description:
+    en: "Official Graphify MCP server: agents use your Graphify account with your own permissions."
+    pl: "Oficjalny serwer MCP Graphify: agenci korzystają z Twojego konta Graphify z Twoimi uprawnieniami."
+  publisher: "Graphify"
+  docs_url: "https://graphify.com"
+  homepage: "https://graphify.com"
+  category: data-analytics
+spec:
+  server:
+    url: "https://api.graphify.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

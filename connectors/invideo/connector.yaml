@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: invideo
+  name: "invideo"
+  version: 1.0.0
+  description:
+    en: "Official invideo MCP server: agents use your invideo account with your own permissions."
+    pl: "Oficjalny serwer MCP invideo: agenci korzystają z Twojego konta invideo z Twoimi uprawnieniami."
+  publisher: "invideo"
+  docs_url: "https://invideo.io"
+  homepage: "https://invideo.io"
+  category: design
+spec:
+  server:
+    url: "https://mcp.invideo.io/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

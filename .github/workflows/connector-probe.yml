@@ -1,0 +1,101 @@
+# Weekly probe of the MCP connectors (ADR-182 § 3, vmsolution-aka/b2ai-platform#2866).
+#
+# `b2ai-catalog probe . --write` makes only UNAUTHENTICATED requests to each vendor's own server
+# (an `initialize` POST and the OAuth metadata documents; it never calls a registration endpoint)
+# and records the result in each connector's `spec.verified`. When anything changed this opens a
+# pull request with those fields; the owner reviews and merges it like any other change. A
+# connector that starts failing stays in the catalogue marked `failing` (the platform shows a
+# warning); removing it is a deliberate PR.
+#
+# Security model: this repository is public. The job runs on a schedule or by hand from `main`
+# (never on a pull request), the probe runs in the pinned image with no capabilities and a
+# read-only root filesystem, and the only secret it can use is the optional PROBE_PR_TOKEN.
+#
+# Switched on by the repository variable CONNECTOR_PROBE_ENABLED=true, set when PROBE_IMAGE
+# below carries `b2ai-catalog probe` (an image built from b2ai-platform at or after PR #2877) and
+# the platform that reads format-4 indexes is deployed (a format-3 reader refuses a format-4 index).
+name: connector-probe
+
+on:
+  schedule:
+    - cron: "17 3 * * 1" # Mondays 03:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write       # push the branch
+  pull-requests: write  # open the pull request
+  packages: read        # pull the probe image
+
+concurrency:
+  group: connector-probe
+  cancel-in-progress: false
+
+env:
+  # Same image family as verifier.yml. Bump by digest to one built from a platform commit that
+  # has `b2ai-catalog probe` (and sets the User-Agent the vendors' edge networks accept).
+  PROBE_IMAGE: ghcr.io/vmsolution-aka/b2ai-catalog-verifier:sha-c1b6281@sha256:cc940c05bdf8bfe7fc2ecec6b9e8dfcaad93176822ad730487b88a6d03780f35
+
+jobs:
+  probe:
+    name: probe
+    if: github.event_name == 'workflow_dispatch' || vars.CONNECTOR_PROBE_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+
+      - name: Log in to GHCR (read-only)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: echo "$GH_TOKEN" | docker login ghcr.io -u "${{ github.actor }}" --password-stdin
+
+      - name: Probe every connector
+        run: |
+          docker pull "$PROBE_IMAGE"
+          # Network on (the probe talks to the vendors); nothing else is granted. The checkout is
+          # writable because `--write` edits spec.verified in place.
+          docker run --rm --read-only --cap-drop ALL --security-opt no-new-privileges \
+            --user "$(id -u):$(id -g)" -v "$PWD:/catalog" \
+            "$PROBE_IMAGE" probe /catalog --write --json > probe-report.json
+          python3 - <<'PY'
+          import json
+          rows = json.load(open("probe-report.json"))
+          rows = rows if isinstance(rows, list) else rows.get("results", [])
+          bad = [r for r in rows if r.get("result") == "failing"]
+          print(f"{len(rows)} probed, {len(bad)} failing")
+          with open("probe-summary.md", "w") as out:
+              out.write(f"Weekly probe: {len(rows)} connectors probed, {len(bad)} failing.\n\n")
+              for r in bad:
+                  out.write(f"- `{r['id']}`: {'; '.join(r.get('problems', []))}\n")
+          PY
+          rm probe-report.json
+
+      - name: Open a pull request with the new verified fields
+        env:
+          # PRs opened with the default token do not start the required `verifier-l1` check;
+          # set PROBE_PR_TOKEN (a fine-grained token: contents + pull requests on this repo) so they do.
+          GH_TOKEN: ${{ secrets.PROBE_PR_TOKEN || github.token }}
+        run: |
+          if git diff --quiet -- connectors; then
+            echo "no spec.verified change"
+            exit 0
+          fi
+          day=$(date -u +%F)
+          branch="connector-probe/$day"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add connectors
+          git commit -q -m "[connectors] weekly probe $day"
+          gh auth setup-git
+          git push origin "$branch"
+          {
+            cat probe-summary.md
+            printf '\nOnly `spec.verified` changed. A connector marked `failing` stays listed;\n'
+            printf 'dropping it is a separate, deliberate pull request.\n'
+          } > pr-body.md
+          gh pr create --base main --head "$branch" \
+            --title "[connectors] weekly probe $day" --body-file pr-body.md

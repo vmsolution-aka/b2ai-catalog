@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: tavily
+  name: "Tavily"
+  version: 1.0.0
+  description:
+    en: "Official Tavily MCP server: agents use your Tavily account with your own permissions."
+    pl: "Oficjalny serwer MCP Tavily: agenci korzystają z Twojego konta Tavily z Twoimi uprawnieniami."
+  publisher: "Tavily"
+  docs_url: "https://tavily.com"
+  homepage: "https://tavily.com"
+  category: research
+spec:
+  server:
+    url: "https://mcp.tavily.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

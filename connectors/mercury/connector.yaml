@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: mercury
+  name: "Mercury"
+  version: 1.0.0
+  description:
+    en: "Official Mercury MCP server: agents use your Mercury account with your own permissions."
+    pl: "Oficjalny serwer MCP Mercury: agenci korzystają z Twojego konta Mercury z Twoimi uprawnieniami."
+  publisher: "Mercury"
+  docs_url: "https://mercury.com"
+  homepage: "https://mercury.com"
+  category: finance-legal
+spec:
+  server:
+    url: "https://mcp.mercury.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

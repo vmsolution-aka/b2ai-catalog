@@ -1,0 +1,26 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: flexport
+  name: "Flexport"
+  version: 1.0.0
+  description:
+    en: "Official Flexport MCP server: agents use your Flexport account with your own permissions."
+    pl: "Oficjalny serwer MCP Flexport: agenci korzystają z Twojego konta Flexport z Twoimi uprawnieniami."
+  publisher: "Flexport"
+  docs_url: "https://www.flexport.com/technology/flexport-mcp/"
+  homepage: "https://flexport.com"
+  category: business-operations
+spec:
+  server:
+    url: "https://mcp.flexport.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  requirements:
+    en: "An account admin must enable MCP in Business Profile > Integrations > MCP Connection."
+    pl: "Administrator konta musi włączyć MCP w Business Profile > Integrations > MCP Connection."
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

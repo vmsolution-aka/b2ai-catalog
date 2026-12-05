@@ -1,0 +1,24 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: dropbox
+  name: "Dropbox"
+  version: 1.0.0
+  description:
+    en: "Official Dropbox MCP server: agents use your Dropbox account with your own permissions."
+    pl: "Oficjalny serwer MCP Dropbox: agenci korzystają z Twojego konta Dropbox z Twoimi uprawnieniami."
+  publisher: "Dropbox"
+  docs_url: "https://dropbox.com"
+  homepage: "https://dropbox.com"
+  category: productivity
+  icon: icon.svg
+spec:
+  server:
+    url: "https://mcp.dropbox.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

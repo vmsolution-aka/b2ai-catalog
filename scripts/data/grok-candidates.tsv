@@ -1,0 +1,242 @@
+name	category	status	server_url	auth	probe_http	notes	source
+Ashby	Business Operations	remote_ok	https://mcp.ashbyhq.com/mcp/v1	oauth_dcr	401	Beta; Org Admin must enable under Opt-In Features; not for analytics-only orgs	https://docs.ashbyhq.com/mcp
+Flexport (mcp.flexport.com/mcp)	Business Operations	remote_ok	https://mcp.flexport.com/mcp	oauth_dcr	401	Account admin must enable MCP in Business Profile > Integrations > MCP Connection; also supports CIMD	https://www.flexport.com/technology/flexport-mcp/
+Greenhouse	Business Operations	remote_ok	https://mcp.greenhouse.io/mcp	oauth_dcr	401	Open beta; US-specific mcp.us.greenhouse.io/mcp mentioned in vendor article; also CIMD	https://support.greenhouse.io/hc/en-us/articles/52096319906971
+Gusto	Business Operations	remote_ok	https://mcp.api.gusto.com/anthropic	oauth_dcr	401	URL path suggests Anthropic-client-specific route; from third-party directory, MCP-style 401+PRM verified; check Gusto terms	https://mcpservers.org/remote-mcp-servers/gusto
+Hospitable	Business Operations	remote_ok	https://mcp.hospitable.com/mcp	oauth_dcr	401	Only account owner / full-admin users can connect; plan eligibility varies (not Essentials)	https://help.hospitable.com/en/articles/14424057-hospitable-mcp
+Intercom	Business Operations	remote_ok	https://mcp.intercom.com/mcp	oauth_dcr	401	US workspaces; EU: mcp.eu.intercom.com; AU unsupported; legacy /sse deprecated; bearer token also documented	https://developers.intercom.com/docs/guides/mcp
+Juicebox	Business Operations	remote_ok	https://mcp.juicebox.ai/v1	oauth_dcr	401	Paid plans only	https://docs.juicebox.ai/juicebox-mcp
+Kapa	Business Operations	remote_ok	https://kapa-docs.mcp.kapa.ai	oauth_dcr	401	Per-customer hosted docs MCP at <project>.mcp.kapa.ai (kapa-docs is Kapa's own); URL is per tenant	https://docs.kapa.ai/retrieval/hosted-mcp-server
+Plain	Business Operations	remote_ok	https://mcp.plain.com/mcp	oauth_dcr	401	Token needs openid+offline_access scopes; also CIMD; acts as signing-in user	https://www.plain.com/docs/agents/mcp-server
+Upwork	Business Operations	remote_ok	https://mcp.upwork.com/mcp	oauth_dcr	401	Also CIMD	https://registry.modelcontextprotocol.io (com.upwork.mcp/upwork-mcp)
+Windmill HR	Business Operations	remote_ok	https://mcp.gowindmill.com/mcp	oauth_dcr	401	gowindmill.com HR product (assumed to be the 'Windmill HR'); not the Windmill workflow platform	https://help.gowindmill.com/features/mcp.md
+Workable	Business Operations	remote_ok	https://mcp.workable.com/mcp	oauth_dcr	401	Launched 2026-05, all plans per directories	https://mcpservers.org/remote-mcp-servers/workable
+Adspirer Marketing Analytics	Data Analytics	remote_ok	https://mcp.adspirer.com/mcp	oauth_dcr	401	Third-party ads aggregator (Google/Meta/TikTok/LinkedIn Ads); the vendor's own server	https://claude.com/plugins/adspirer-ads-agent
+Amplitude	Data Analytics	remote_ok	https://mcp.amplitude.com/mcp	oauth_dcr	401	EU: https://mcp.eu.amplitude.com/mcp; also CIMD	https://registry.modelcontextprotocol.io (com.amplitude/mcp-server)
+Artie	Data Analytics	remote_ok	https://mcp.artie.com/mcp	oauth_dcr	401	AuthKit (WorkOS) AS; vendor doc not found	probe of guessed host; vendor doc not confirmed
+Atlan	Data Analytics	remote_ok	https://mcp.atlan.com/mcp	oauth_dcr	401	Hosted by Atlan; per-tenant form https://<tenant>.atlan.com/mcp also documented; local PyPI server deprecated	https://atlan.com/mcp/
+Basedash	Data Analytics	remote_ok	https://charts.basedash.com/api/public/mcp	oauth_dcr	401	Also CIMD	https://www.basedash.com/docs/features/mcp-server.md
+ClickHouse	Data Analytics	remote_ok	https://mcp.clickhouse.cloud/mcp	oauth_dcr	401	ClickHouse Cloud remote MCP; OSS mcp-clickhouse is local; vendor doc not re-confirmed	probe of guessed host; vendor doc not confirmed
+Hex	Data Analytics	remote_ok	https://app.hex.tech/mcp	oauth_dcr	401	Single-tenant/EU/HIPAA customers replace host with their Hex domain	https://learn.hex.tech/docs/administration/mcp-server
+LaunchDarkly	Data Analytics	remote_ok	https://mcp.launchdarkly.com/mcp/launchdarkly	oauth_dcr	401	Also base /mcp/fm paths; EU/federal docs variants exist; also CIMD	https://launchdarkly.com/docs/home/getting-started/mcp-hosted
+Mixpanel	Data Analytics	remote_ok	https://mcp.mixpanel.com/mcp	oauth_dcr	401	Region URLs: EU mcp-eu.mixpanel.com/mcp, IN mcp-in.mixpanel.com/mcp	https://docs.mixpanel.com/docs/mcp
+Pendo	Data Analytics	remote_ok	https://app.pendo.io/mcp/v0/shttp	oauth_dcr	401	Per data center: US1 https://us1.app.pendo.io/mcp/v0/shttp; also CIMD	https://support.pendo.io/hc/en-us/articles/41102236924955
+PostHog	Data Analytics	remote_ok	https://mcp.posthog.com/mcp	oauth_dcr	401	Also CIMD; EU region likely mcp-eu (unverified)	https://registry.modelcontextprotocol.io (com.posthog/mcp)
+PostHog MCP	Data Analytics	remote_ok	https://mcp.posthog.com/mcp	oauth_dcr	401	Duplicate of PostHog entry in Grok list	https://registry.modelcontextprotocol.io (com.posthog/mcp)
+Statsig	Data Analytics	remote_ok	https://api.statsig.com/v1/mcp	oauth_dcr	401	Also CIMD	https://registry.modelcontextprotocol.io (com.statsig/statsig-mcp-server)
+Canva	Design	remote_ok	https://mcp.canva.com/mcp	oauth_dcr	401	Also CIMD	https://registry.modelcontextprotocol.io (com.canva.mcp/mcp)
+Cartesia	Design	remote_ok	https://mcp.cartesia.ai/mcp	oauth_dcr	401		https://registry.modelcontextprotocol.io (ai.cartesia/mcp)
+Descript	Design	remote_ok	https://api.descript.com/v2/mcp	oauth_dcr	401	Also CIMD; vendor doc not re-confirmed	probe of guessed host; vendor doc not confirmed
+ElevenLabs	Design	remote_ok	https://api.us.elevenlabs.io/v1/mcp	oauth_cimd	401	US region host; other regions (eu/in) likely api.eu./api.in. (unverified); no DCR	https://registry.modelcontextprotocol.io (io.elevenlabs/mcp)
+fal	Design	remote_ok	https://mcp.fal.ai/mcp	oauth_dcr	401	Also key-based variant (FAL_KEY); pay-per-generation; also CIMD	https://mcp.fal.ai (vendor listing via web search)
+Figma	Design	remote_ok	https://mcp.figma.com/mcp	oauth_dcr	401		https://registry.modelcontextprotocol.io (com.figma.mcp/mcp)
+Framer	Design	remote_ok	https://mcp.framer.com/mcp	oauth_dcr	401		https://agilebrandguide.com/framer-launches-official-mcp-server-letting-outside-ai-agents-build-and-edit-websites/
+HeyGen	Design	remote_ok	https://mcp.heygen.com/mcp	oauth_dcr	401	Registry lists /mcp/hyperframes/; /mcp root probed; also CIMD	https://registry.modelcontextprotocol.io (com.heygen/hyperframes)
+Higgsfield	Design	remote_ok	https://mcp.higgsfield.ai/mcp	oauth_dcr	401	Paid plan + credits; Clerk AS	https://higgsfield.ai/mcp
+invideo	Design	remote_ok	https://mcp.invideo.io/mcp	oauth_dcr	401	Also CIMD	https://registry.modelcontextprotocol.io (io.invideo.mcp/mcp)
+Krea	Design	remote_ok	https://api.krea.ai/mcp	oauth_dcr	401	Bearer API token also supported; uses API balance	https://www.krea.ai/docs/developers/mcp
+Lovable	Design	remote_ok	https://mcp.lovable.dev	oauth_dcr	401	Also CIMD	https://registry.modelcontextprotocol.io (dev.lovable/mcp)
+Lucid	Design	remote_ok	https://mcp.lucid.app/mcp	oauth_dcr	401	Also CIMD; vendor doc not re-confirmed	probe of guessed host; vendor doc not confirmed
+Magic Patterns	Design	remote_ok	https://mcp.magicpatterns.com/mcp	oauth_dcr	401	Paid plan; also CIMD	https://apigene.ai/mcp/official/magic-patterns
+Mobbin	Design	remote_ok	https://api.mobbin.com/mcp	oauth_dcr	401	Supabase auth as AS	https://registry.modelcontextprotocol.io (com.mobbin/mobbin)
+Mural	Design	remote_ok	https://mcp-canvas.mural.co/mcp	oauth_dcr	401	Also CIMD	https://registry.modelcontextprotocol.io (co.mural/mural)
+OpusClip	Design	remote_ok	https://mcp.opus.pro/mcp	oauth_dcr	401	AuthKit AS; also CIMD; vendor doc only blog	https://www.opus.pro/blog/best-mcp-servers-for-video
+Replit	Design	remote_ok	https://mcp.replit.com/server/mcp	oauth_dcr	401	Beta; alt host replit-mcp.com/server/mcp also works	https://docs.replit.com/platforms/mcp-server
+Restream	Design	remote_ok	https://mcp.restream.io/mcp	oauth_dcr	401	vendor doc not re-confirmed	probe of guessed host; vendor doc not confirmed
+Riverside	Design	remote_ok	https://mcp.riverside.com/mcp	oauth_dcr	401	vendor doc not re-confirmed	probe of guessed host; vendor doc not confirmed
+Runway	Design	remote_ok	https://mcp.runwayml.com/mcp	oauth_dcr	401		https://registry.modelcontextprotocol.io (com.runwayml/mcp)
+Speko	Design	remote_ok	https://mcp.speko.ai/mcp	oauth_dcr	401		https://registry.modelcontextprotocol.io (ai.speko/mcp)
+Webflow	Design	remote_ok	https://mcp.webflow.com/mcp	oauth_dcr	401		https://registry.modelcontextprotocol.io (com.webflow/mcp)
+Wix	Design	remote_ok	https://mcp.wix.com/mcp	oauth_dcr	401	SSE variant /sse also	https://registry.modelcontextprotocol.io (com.wix/mcp)
+WordPress (WordPress.com)	Design	remote_ok	https://public-api.wordpress.com/wpcom/v2/mcp/v1	oauth_dcr	401	WordPress.com-hosted sites; endpoint path guessed from vendor pattern but MCP-style 401+PRM verified	probe of guessed host; vendor doc not confirmed
+Granola	Featured	remote_ok	https://mcp.granola.ai/mcp	oauth_dcr	401	Also CIMD	https://docs.granola.ai/help-center/sharing/integrations/mcp
+Notion	Featured	remote_ok	https://mcp.notion.com/mcp	oauth_dcr	401	SSE variant /sse; also CIMD	https://registry.modelcontextprotocol.io (com.notion/mcp)
+Airwallex	Finance And Legal	remote_ok	https://mcp.airwallex.com/mcp	oauth_dcr	401	vendor doc not re-confirmed	probe of guessed host; vendor doc not confirmed
+Brex	Finance And Legal	remote_ok	https://api.brex.com/mcp	oauth_dcr	401	Beta; account/card admin must enable and accept Developer API agreement	https://developer.brex.com/docs/mcp
+Crossmint	Finance And Legal	remote_ok	https://mcp.crossmint.com/mcp	oauth_dcr	401		https://registry.modelcontextprotocol.io (com.crossmint/mcp)
+Daloopa	Finance And Legal	remote_ok	https://mcp.daloopa.com/server/mcp	oauth_dcr	401	Paid data subscription; vendor doc not re-confirmed	probe of guessed host; vendor doc not confirmed
+FactSet	Finance And Legal	remote_ok	https://mcp.factset.com/mcp	oauth_dcr	401	Paid FactSet entitlement; vendor doc not re-confirmed	probe of guessed host; vendor doc not confirmed
+Finance (Plaid)	Finance And Legal	remote_ok	https://api.dashboard.plaid.com/mcp/sse	oauth_dcr	401	SSE (check for Streamable /mcp); developer-focused Plaid dashboard MCP (Items, Link metrics), not end-user bank linking; PRM not at standard path	https://plaid.com (vendor docs via search); probe
+Fiscal.ai	Finance And Legal	remote_ok	https://api.fiscal.ai/mcp/sse	oauth_dcr	401	SSE endpoint; Streamable HTTP variant unverified	https://mcpservers.org/remote-mcp-servers/fiscal-ai
+Mercury	Finance And Legal	remote_ok	https://mcp.mercury.com/mcp	oauth_dcr	401	Also CIMD; vendor doc not re-confirmed	probe of guessed host; vendor doc not confirmed
+Navan	Finance And Legal	remote_ok	https://mcp.navan.com/mcp	oauth_dcr	401	vendor doc not re-confirmed	probe of guessed host; vendor doc not confirmed
+OnePay	Finance And Legal	remote_ok	https://mcp.onepay.com/anthropic	oauth_dcr	401	Consumer finance; 'anthropic' path from Claude connector; also CIMD	https://claude.com/connectors/onepay
+PayPal	Finance And Legal	remote_ok	https://mcp.paypal.com/mcp	oauth_dcr	401	SSE variant /sse also	https://registry.modelcontextprotocol.io (com.paypal.mcp/mcp)
+Ramp	Finance And Legal	remote_ok	https://mcp.ramp.com/mcp	oauth_dcr	401	Also CIMD; vendor doc not re-confirmed	probe of guessed host; vendor doc not confirmed
+Razorpay	Finance And Legal	remote_ok	https://mcp.razorpay.com/mcp	oauth_dcr	000	Vendor-documented remote Streamable HTTP + OAuth; my probe got no response (timeout/geo?), auth type unverified	https://mcpservers.org/remote-mcp-servers/razorpay
+RevenueCat	Finance And Legal	remote_ok	https://mcp.revenuecat.ai/mcp	oauth_dcr	401	Also CIMD; vendor doc not re-confirmed	probe of guessed host; vendor doc not confirmed
+S&P Global	Finance And Legal	remote_ok	https://kfinance.kensho.com/integrations/mcp	oauth_dcr	401	Kensho/S&P kFinance; paid entitlement; vendor doc not re-confirmed	probe of guessed host; vendor doc not confirmed
+Slash	Finance And Legal	remote_ok	https://mcp.slash.com/mcp	oauth_cimd	401	No DCR; client must publish CIMD client_id URL	https://www.slash.com/blog/now-live-connect-your-ai-agent-to-slash
+Stripe	Finance And Legal	remote_ok	https://mcp.stripe.com	oauth_dcr	401	Also API-key bearer mode	https://registry.modelcontextprotocol.io (com.stripe/mcp)
+Switchbooks	Finance And Legal	remote_ok	https://app.switchbooks.ai/api/mcp	oauth_dcr	401		https://registry.modelcontextprotocol.io (ai.switchbooks/switchbooks)
+Whop	Finance And Legal	remote_ok	https://mcp.whop.com/mcp	oauth_dcr	401	Also docs-only server docs.whop.com/mcp; also CIMD	https://mcpservers.org/servers/whopmcp-com
+Allo	Inbox And Collaboration	remote_ok	https://mcp.withallo.com/mcp	oauth_cimd	401	No DCR; CIMD only	https://www.withallo.com/help/integrations/mcp
+Ando (mcp.ando.so/mcp)	Inbox And Collaboration	remote_ok	https://mcp.ando.so/mcp	oauth_dcr	401	URL from Grok list	list.md (Grok); probe
+Jetpost	Inbox And Collaboration	remote_ok	https://www.jetpost.com/mcp	oauth_dcr	401	Also CIMD	https://registry.modelcontextprotocol.io (com.jetpost/jetpost)
+Quo	Inbox And Collaboration	remote_ok	https://mcp.quo.com/mcp	oauth_dcr	401	Included in all plans; legacy /sse exists	https://www.quo.com/product/ai/mcp
+RingCentral Chat	Inbox And Collaboration	remote_ok	https://mcp.labs.ringcentral.com/ringex/team-chat	oauth_dcr	401	Labs/beta; docs say SSE, 401 probed on Streamable POST path	https://mcp.labs.ringcentral.com/docs/servers/
+RingCentral Phone	Inbox And Collaboration	remote_ok	https://mcp.labs.ringcentral.com/ringex/phone	oauth_dcr	401	Labs/beta; docs say SSE	https://mcp.labs.ringcentral.com/docs/servers/
+Superhuman Mail	Inbox And Collaboration	remote_ok	https://mcp.mail.superhuman.com/mcp	oauth_dcr	401	Also CIMD; vendor doc not found	probe of guessed host; vendor doc not confirmed
+Artlist	MCP	remote_ok	https://mcp.artlist.io/mcp	oauth_cimd	401	No DCR; CIMD only; vendor doc not re-confirmed (Artlist blog covers MCP)	https://artlist.io/blog/the-best-mcp-connectors-for-ai-image-and-video-generation-in-2026/
+Easyship	MCP	remote_ok	https://mcp.easyship.com/mcp	oauth_dcr	401		https://registry.modelcontextprotocol.io (com.easyship/mcp)
+Graphify	MCP	remote_ok	https://api.graphify.com/mcp	oauth_dcr	401	Community-rated listing; vendor doc not re-confirmed	https://enterprisedna.co/directories/mcp/graphify
+lemlist	MCP	remote_ok	https://app.lemlist.com/mcp	oauth_dcr	401	vendor doc not re-confirmed	probe of guessed host; vendor doc not confirmed
+Moomoo	MCP	remote_ok	https://mcp.moomoo.com/mcp	oauth_dcr	401	vendor doc not found	probe of guessed host; vendor doc not confirmed
+Scalable Capital	MCP	remote_ok	https://mcp.scalable.capital/mcp	oauth_dcr	401	vendor doc not found	probe of guessed host; vendor doc not confirmed
+Adaption	Developer Tools	remote_ok	https://api.prod.adaptionlabs.ai/api/v1/mcp	oauth_cimd	401		probe https://api.prod.adaptionlabs.ai/api/v1/mcp
+AgentMail	Developer Tools	remote_ok	https://mcp.agentmail.to/mcp	oauth_dcr	401		probe https://mcp.agentmail.to/mcp
+Algolia Productivity	Developer Tools	remote_ok	https://mcp.algolia.com/mcp	oauth_dcr	401		probe https://mcp.algolia.com/mcp
+Bird	Developer Tools	remote_ok	https://mcp.bird.com/mcp	oauth_dcr	401		probe https://mcp.bird.com/mcp
+Bitrise	Developer Tools	remote_ok	https://mcp.bitrise.io	oauth_cimd	401		probe https://mcp.bitrise.io
+Braintrust	Developer Tools	remote_ok	https://api.braintrust.dev/mcp	oauth_dcr	401		probe https://api.braintrust.dev/mcp
+Browserstack	Developer Tools	remote_ok	https://mcp.browserstack.com/mcp	oauth_dcr	401		probe https://mcp.browserstack.com/mcp
+Buildkite	Developer Tools	remote_ok	https://mcp.buildkite.com/mcp	oauth_dcr	401		probe https://mcp.buildkite.com/mcp
+CircleCI	Developer Tools	remote_ok	https://mcp.circleci.com/v1/mcp	oauth_dcr	401		probe https://mcp.circleci.com/v1/mcp
+Cisco ThousandEyes	Developer Tools	remote_ok	https://api.thousandeyes.com/mcp	oauth_dcr	401		probe https://api.thousandeyes.com/mcp
+ClickHouse Loom	Developer Tools	remote_ok	https://mcp.clickhouse.cloud/mcp	oauth_dcr	401		probe https://mcp.clickhouse.cloud/mcp
+Cloudflare	Developer Tools	remote_ok	https://mcp.cloudflare.com/mcp	oauth_dcr	401	Cloudflare API MCP; also docs.mcp.cloudflare.com/mcp (no auth) and per-product servers	probe
+Cloudinary	Developer Tools	remote_ok	https://asset-management.mcp.cloudinary.com/mcp	oauth_dcr	401		probe https://asset-management.mcp.cloudinary.com/mcp
+CockroachDB	Developer Tools	remote_ok	https://cockroachlabs.cloud/mcp	oauth_dcr	401		probe https://cockroachlabs.cloud/mcp
+Coralogix	Developer Tools	remote_ok	https://api.<region>.coralogix.com/mgmt/api/v1/mcp	oauth_dcr	401	region-specific URL (probed eu1)	registry + probe
+Datadog	Developer Tools	remote_ok	https://mcp.datadoghq.com/api/unstable/mcp-server/mcp	oauth_dcr	401		probe https://mcp.datadoghq.com/api/unstable/mcp-server/mcp
+DigitalOcean	Developer Tools	remote_ok	https://mcp.digitalocean.com/mcp	oauth_dcr	401		probe https://mcp.digitalocean.com/mcp
+Elastic	Developer Tools	remote_ok	https://mcp.elastic.co/mcp	oauth_cimd	401	Elastic Cloud MCP; AS oauth.iam.us-east-1.aws.svc.elastic.cloud; region-specific, verify per deployment	probe
+Expo	Developer Tools	remote_ok	https://mcp.expo.dev/mcp	oauth_dcr	401		probe https://mcp.expo.dev/mcp
+GitHits	Developer Tools	remote_ok	https://mcp.githits.com	oauth_dcr	401		probe https://mcp.githits.com
+GitLab	Developer Tools	remote_ok	https://gitlab.com/api/v4/mcp	oauth_dcr	401		probe https://gitlab.com/api/v4/mcp
+Grafana Cloud	Developer Tools	remote_ok	https://mcp.grafana.com/mcp	oauth_dcr	401		probe https://mcp.grafana.com/mcp
+Harness	Developer Tools	remote_ok	https://mcp.harness.io/mcp	oauth_dcr	401		probe https://mcp.harness.io/mcp
+incident.io	Developer Tools	remote_ok	https://mcp.incident.io/mcp	oauth_dcr	401		probe https://mcp.incident.io/mcp
+Infobip	Developer Tools	remote_ok	https://mcp.infobip.com/sms	oauth_dcr	401		probe https://mcp.infobip.com/sms
+Jam	Developer Tools	remote_ok	https://mcp.jam.dev/mcp	oauth_dcr	401		probe https://mcp.jam.dev/mcp
+Knock	Developer Tools	remote_ok	https://mcp.knock.app/mcp	oauth_dcr	401		probe https://mcp.knock.app/mcp
+Kong Konnect	Developer Tools	remote_ok	https://us.mcp.konghq.com/	oauth_dcr	401	regional (us/eu/au...) Konnect host	probe
+Lightrun	Developer Tools	remote_ok	https://app.lightrun.com/mcp	oauth_dcr	401	other URLs probed: https://app.lightrun.com/mcp	probe https://app.lightrun.com/mcp
+Manufact	Developer Tools	remote_ok	https://mcp.manufact.com/mcp	oauth_dcr	401		probe https://mcp.manufact.com/mcp
+Mem0	Developer Tools	remote_ok	https://mcp.mem0.ai/mcp	oauth_dcr	401	AS metadata at mcp.mem0.ai (DCR); API key bearer also works	https://github.com/mem0ai/mem0-mcp (probe)
+MongoDB Atlas	Developer Tools	remote_ok	https://mcp.mongodb.com/mcp	oauth_cimd	401		probe https://mcp.mongodb.com/mcp
+Mux	Developer Tools	remote_ok	https://mcp.mux.com	oauth_dcr	401	official	probe
+Neon Postgres	Developer Tools	remote_ok	https://mcp.neon.tech/mcp	oauth_dcr	401		probe https://mcp.neon.tech/mcp
+Netlify	Developer Tools	remote_ok	https://netlify-mcp.netlify.app/mcp	oauth_dcr	401		probe https://netlify-mcp.netlify.app/mcp
+PagerDuty	Developer Tools	remote_ok	https://mcp.pagerduty.com/mcp	oauth_cimd	401		probe https://mcp.pagerduty.com/mcp
+PlanetScale	Developer Tools	remote_ok	https://mcp.pscale.dev/mcp/planetscale	oauth_dcr	401		probe https://mcp.pscale.dev/mcp/planetscale
+Port	Developer Tools	remote_ok	https://mcp.port.io/v1	oauth_dcr	401		probe https://mcp.port.io/v1
+Postman	Developer Tools	remote_ok	https://mcp.postman.com/mcp	oauth_dcr	401		probe https://mcp.postman.com/mcp
+Prisma	Developer Tools	remote_ok	https://mcp.prisma.io/mcp	oauth_dcr	401		probe https://mcp.prisma.io/mcp
+Resend	Developer Tools	remote_ok	https://mcp.resend.com/mcp	oauth_dcr	401		probe https://mcp.resend.com/mcp
+Roboflow	Developer Tools	remote_ok	https://mcp.roboflow.com/mcp	oauth_dcr	401		probe https://mcp.roboflow.com/mcp
+Runta	Developer Tools	remote_ok	https://mcp.runta.com/mcp	oauth_cimd	401		probe https://mcp.runta.com/mcp
+Sanity	Developer Tools	remote_ok	https://mcp.sanity.io	oauth_dcr	401		probe https://mcp.sanity.io
+Semgrep	Developer Tools	remote_ok	https://mcp.semgrep.ai/mcp	oauth_dcr	401		probe https://mcp.semgrep.ai/mcp
+Sentry	Developer Tools	remote_ok	https://mcp.sentry.dev/mcp	oauth_dcr	401		probe https://mcp.sentry.dev/mcp
+SonarQube	Developer Tools	remote_ok	https://api.sonarcloud.io/mcp	oauth_cimd	401		probe https://api.sonarcloud.io/mcp
+Sourcegraph	Developer Tools	remote_ok	https://sourcegraph.com/.api/mcp	oauth_dcr	401		probe https://sourcegraph.com/.api/mcp
+Supabase	Developer Tools	remote_ok	https://mcp.supabase.com/mcp	oauth_dcr	401		probe https://mcp.supabase.com/mcp
+Supermemory	Developer Tools	remote_ok	https://mcp.supermemory.ai/mcp	oauth_dcr	401		probe https://mcp.supermemory.ai/mcp
+Tuist	Developer Tools	remote_ok	https://tuist.dev/mcp	oauth_dcr	401		probe https://tuist.dev/mcp
+Upstash Redis	Developer Tools	remote_ok	https://mcp.upstash.com/mcp	oauth_dcr	401	OAuth or developer API key bearer; old mcp.upstash.io retired	https://upstash.com/docs/agent-resources/mcp
+Vanta	Developer Tools	remote_ok	https://mcp.vanta.com/mcp	oauth_dcr	401		probe https://mcp.vanta.com/mcp
+Vantage	Developer Tools	remote_ok	https://mcp.vantage.sh/mcp	oauth_dcr	401		probe https://mcp.vantage.sh/mcp
+Vercel	Developer Tools	remote_ok	https://mcp.vercel.com	oauth_dcr	401		probe https://mcp.vercel.com
+WorkOS	Developer Tools	remote_ok	https://mcp.workos.com/mcp	oauth_dcr	401		probe https://mcp.workos.com/mcp
+AdKit	Marketing	remote_ok	https://mcp.adkit.so/mcp	oauth_dcr	401		probe https://mcp.adkit.so/mcp
+Adspirer	Marketing	remote_ok	https://mcp.adspirer.com/mcp	oauth_dcr	401		probe https://mcp.adspirer.com/mcp
+Adspirer Retail Ads	Marketing	remote_ok	https://mcp.adspirer.com/mcp	oauth_dcr	401	same server as Adspirer; ad-type-specific entries likely tool bundles	probe
+Adspirer Search Ads	Marketing	remote_ok	https://mcp.adspirer.com/mcp	oauth_dcr	401	same server as Adspirer	probe
+Adspirer Social Ads	Marketing	remote_ok	https://mcp.adspirer.com/mcp	oauth_dcr	401	same server as Adspirer	probe
+Ahrefs	Marketing	remote_ok	https://api.ahrefs.com/mcp/mcp	oauth_dcr	401		probe https://api.ahrefs.com/mcp/mcp
+AirOps	Marketing	remote_ok	https://app.airops.com/mcp	oauth_dcr	401		probe https://app.airops.com/mcp
+beehiiv	Marketing	remote_ok	https://mcp.beehiiv.com/mcp	oauth_dcr	401		probe https://mcp.beehiiv.com/mcp
+Brevo	Marketing	remote_ok	https://mcp.brevo.com/v1/brevo/mcp	oauth_dcr	401		probe https://mcp.brevo.com/v1/brevo/mcp
+Buffer	Marketing	remote_ok	https://mcp.buffer.com/mcp	oauth_dcr	401		probe https://mcp.buffer.com/mcp
+BulkPublish	Marketing	remote_ok	https://mcp.bulkpublish.com/mcp	oauth_dcr	401		probe https://mcp.bulkpublish.com/mcp
+Cello	Marketing	remote_ok	https://mcp.cello.so/mcp	oauth_dcr	401		probe https://mcp.cello.so/mcp
+Customer.io (2 entries)	Marketing	remote_ok	https://mcp.customer.io/mcp	oauth_dcr	401	list has 2 entries (likely US/EU regions); EU URL unverified	probe
+Kit	Marketing	remote_ok	https://app.kit.com/mcp	oauth_dcr	401	official remote Kit account MCP; docs MCP separate at developers.kit.com/mcp	https://developers.kit.com/mcp/kit-mcp
+Klaviyo	Marketing	remote_ok	https://mcp.klaviyo.com/mcp	oauth_dcr	401		probe https://mcp.klaviyo.com/mcp
+MailerLite	Marketing	remote_ok	https://mcp.mailerlite.com/mcp	oauth_dcr	401		probe https://mcp.mailerlite.com/mcp
+Meta Ad Library by Ryze AI	Marketing	remote_ok	https://mcp.get-ryze.ai/mcp	oauth_dcr	401	same host as Ryze AI (PRM link in header; classification of AS not completed)	probe
+Metricool	Marketing	remote_ok	https://ai.metricool.com/mcp	oauth_dcr	401		probe https://ai.metricool.com/mcp
+Omneky	Marketing	remote_ok	https://mcp.omneky.com/mcp	oauth_dcr	401		probe https://mcp.omneky.com/mcp
+Profound	Marketing	remote_ok	https://mcp.tryprofound.com/mcp	oauth_dcr	401		probe https://mcp.tryprofound.com/mcp
+Publer	Marketing	remote_ok	https://mcp.publer.com	oauth_dcr	401	OAuth URL; beta (ambassadors/Enterprise per help page); API-key personal URL alternative	https://publer.com/help/en/article/how-to-set-up-and-use-publers-mcp-server-14orlq0
+Semrush	Marketing	remote_ok	https://mcp.semrush.com/v1/mcp	oauth_dcr	401		probe https://mcp.semrush.com/v1/mcp
+vidIQ	Marketing	remote_ok	https://mcp.vidiq.com/mcp	oauth_dcr	401		probe https://mcp.vidiq.com/mcp
+Zernio	Marketing	remote_ok	https://mcp.zernio.com/mcp	oauth_dcr	401		probe https://mcp.zernio.com/mcp
+Airtable	Productivity	remote_ok	https://mcp.airtable.com/mcp	oauth_dcr	401		probe https://mcp.airtable.com/mcp
+Atlassian [connected]	Productivity	remote_ok	https://mcp.atlassian.com/v2/mcp	oauth_dcr	401	see Atlassian row	probe
+Basecamp	Productivity	remote_ok	https://mcp.basecamp.com/mcp	oauth_dcr	401		probe https://mcp.basecamp.com/mcp
+Cal.com	Productivity	remote_ok	https://mcp.cal.com/mcp	oauth_dcr	401		probe https://mcp.cal.com/mcp
+Calendly	Productivity	remote_ok	https://mcp.calendly.com	oauth_dcr	401		probe https://mcp.calendly.com
+Celigo	Productivity	remote_ok	https://api.integrator.io/celigo-mcp	oauth_dcr	401		probe https://api.integrator.io/celigo-mcp
+Circleback	Productivity	remote_ok	https://app.circleback.ai/api/mcp	oauth_dcr	401		probe https://app.circleback.ai/api/mcp
+ClickUp	Productivity	remote_ok	https://mcp.clickup.com/mcp	oauth_dcr	401		probe https://mcp.clickup.com/mcp
+Coda	Productivity	remote_ok	https://coda.io/apis/mcp	oauth_dcr	401		probe https://coda.io/apis/mcp
+Composio	Productivity	remote_ok	https://connect.composio.dev/mcp	oauth_dcr	401		probe https://connect.composio.dev/mcp
+Contracko	Productivity	remote_ok	https://app.contracko.com/mcp	oauth_dcr	401		probe https://app.contracko.com/mcp
+Craft	Productivity	remote_ok	https://mcp.craft.do/my/mcp	oauth_dcr	401		probe https://mcp.craft.do/my/mcp
+DataGrout	Productivity	remote_ok	https://gateway.datagrout.ai/connect	oauth_dcr	401		probe https://gateway.datagrout.ai/connect
+Dropbox	Productivity	remote_ok	https://mcp.dropbox.com/mcp	oauth_dcr	401		probe https://mcp.dropbox.com/mcp
+Executor	Productivity	remote_ok	https://executor.sh/mcp	oauth_dcr	401		probe https://executor.sh/mcp
+Extend	Productivity	remote_ok	https://mcp.extend.ai/mcp	oauth_dcr	401		probe https://mcp.extend.ai/mcp
+Falconer	Productivity	remote_ok	https://falconer.com/api/mcp	oauth_dcr	401		probe https://falconer.com/api/mcp
+Fathom	Productivity	remote_ok	https://api.fathom.ai/mcp	oauth_dcr	401		probe https://api.fathom.ai/mcp
+Fireflies	Productivity	remote_ok	https://api.fireflies.ai/mcp	oauth_dcr	401		probe https://api.fireflies.ai/mcp
+Gamma	Productivity	remote_ok	https://mcp.gamma.app/mcp	oauth_dcr	401		probe https://mcp.gamma.app/mcp
+Glean	Productivity	remote_ok	https://<backend>-be.glean.com/mcp/default	oauth_dcr		per-tenant URL (admin console); admin must enable MCP; Glean docs say OAuth with DCR; not probed (tenant needed)	https://docs.glean.com/administration/platform/mcp/connecting-to-glean-mcp-server
+Guru	Productivity	remote_ok	https://mcp.api.getguru.com/mcp	oauth_dcr	401		probe https://mcp.api.getguru.com/mcp
+Heptabase	Productivity	remote_ok	https://api.heptabase.com/mcp	oauth_dcr	401		probe https://api.heptabase.com/mcp
+IFTTT	Productivity	remote_ok	https://ifttt.com/mcp	oauth_dcr	401		probe https://ifttt.com/mcp
+Jotform	Productivity	remote_ok	https://mcp.jotform.com/	oauth_dcr	401		probe https://mcp.jotform.com/
+Lark Base	Productivity	remote_ok	https://mcp.larksuite.com/mcp	oauth_dcr	401		probe https://mcp.larksuite.com/mcp
+Linear	Productivity	remote_ok	https://mcp.linear.app/mcp	oauth_dcr	401		probe https://mcp.linear.app/mcp
+Make	Productivity	remote_ok	https://mcp.make.com	oauth_dcr	401		probe https://mcp.make.com
+Mem	Productivity	remote_ok	https://mcp.mem.ai/mcp	oauth_dcr	401		probe https://mcp.mem.ai/mcp
+Orthogonal	Productivity	remote_ok	https://mcp.orth.sh/mcp	oauth_dcr	401		probe https://mcp.orth.sh/mcp
+Otter.ai	Productivity	remote_ok	https://mcp.otter.ai/mcp	oauth_dcr	401		probe https://mcp.otter.ai/mcp
+Perspective AI	Productivity	remote_ok	https://getperspective.ai/mcp	oauth_dcr	401		probe https://getperspective.ai/mcp
+Read AI (api.read.ai)	Productivity	remote_ok	https://api.read.ai/mcp	oauth_dcr	401		probe https://api.read.ai/mcp
+Readwise	Productivity	remote_ok	https://mcp2.readwise.io/mcp	oauth_dcr	401		probe https://mcp2.readwise.io/mcp
+Tana	Productivity	remote_ok	https://app.tana.inc/mcp	oauth_dcr	401	paid plan, beta; docs also cite https://home.tana.inc/mcp (both 401 + DCR); local server on localhost:8262	https://tana.inc/docs/local-api-mcp (probe)
+Todoist	Productivity	remote_ok	https://ai.todoist.net/mcp	oauth_dcr	401		probe https://ai.todoist.net/mcp
+Typeform	Productivity	remote_ok	https://api.typeform.com/mcp	oauth_dcr	401	EU: api.eu.typeform.com/mcp; beta	https://help.typeform.com/hc/en-us/articles/50533862636308
+Writer	Productivity	remote_ok	https://api.writer.com/v1/mcp	oauth_dcr	401	sign in with Writer account	https://dev.writer.com/home/mcp-server
+Zapier	Productivity	remote_ok	https://mcp.zapier.com/api/mcp/mcp	oauth_dcr	401		probe https://mcp.zapier.com/api/mcp/mcp
+Apify	Research	remote_ok	https://mcp.apify.com	oauth_dcr	401		probe https://mcp.apify.com
+Bright Data	Research	remote_ok	https://mcp.brightdata.com/mcp	oauth_dcr	401		probe https://mcp.brightdata.com/mcp
+Browserless	Research	remote_ok	https://mcp.browserless.io/mcp	oauth_dcr	401		probe https://mcp.browserless.io/mcp
+Crunchbase	Research	remote_ok	https://mcp.crunchbase.com/mcp	oauth_cimd	401		probe https://mcp.crunchbase.com/mcp
+Harmonic	Research	remote_ok	https://mcp.api.harmonic.ai	oauth_dcr	401		probe https://mcp.api.harmonic.ai
+Listen Labs	Research	remote_ok	https://mcp.listenlabs.ai/mcp	oauth_dcr	401		probe https://mcp.listenlabs.ai/mcp
+Similarweb	Research	remote_ok	https://mcp.similarweb.com	oauth_dcr	401		probe https://mcp.similarweb.com
+SuperMe	Research	remote_ok	https://mcp.superme.ai/mcp	oauth_dcr	401		probe https://mcp.superme.ai/mcp
+Tavily	Research	remote_ok	https://mcp.tavily.com/mcp	oauth_dcr	401		probe https://mcp.tavily.com/mcp
+TinyFish	Research	remote_ok	https://agent.tinyfish.ai/mcp	oauth_dcr	401		probe https://agent.tinyfish.ai/mcp
+You.com	Research	remote_ok	https://api.you.com/mcp	oauth_dcr	401		probe https://api.you.com/mcp
+Amplemarket	Sales	remote_ok	https://mcp.amplemarket.com/mcp	oauth_dcr	401		probe https://mcp.amplemarket.com/mcp
+Apollo.io	Sales	remote_ok	https://mcp.apollo.io/mcp	oauth_dcr	401		probe https://mcp.apollo.io/mcp
+Attio	Sales	remote_ok	https://mcp.attio.com/mcp	oauth_dcr	401		probe https://mcp.attio.com/mcp
+Clarify	Sales	remote_ok	https://api.clarify.ai/mcp	oauth_dcr	401		probe https://api.clarify.ai/mcp
+Clay	Sales	remote_ok	https://api.clay.com/v3/mcp	oauth_dcr	401		probe https://api.clay.com/v3/mcp
+Close	Sales	remote_ok	https://mcp.close.com/mcp	oauth_dcr	401		probe https://mcp.close.com/mcp
+Crustdata	Sales	remote_ok	https://mcp.crustdata.com/mcp	oauth_dcr	401		probe https://mcp.crustdata.com/mcp
+folk	Sales	remote_ok	https://mcp.folk.app/mcp	oauth_dcr	401		probe https://mcp.folk.app/mcp
+Fullenrich	Sales	remote_ok	https://mcp.fullenrich.com/mcp	oauth_dcr	401		probe https://mcp.fullenrich.com/mcp
+Gojiberry AI (mcp.gojiberry.ai)	Sales	remote_ok	https://mcp.gojiberry.ai	oauth_dcr	401		probe https://mcp.gojiberry.ai
+Gong	Sales	remote_ok	https://mcp.gong.io/mcp	oauth_dcr	401		probe https://mcp.gong.io/mcp
+HighLevel	Sales	remote_ok	https://services.leadconnectorhq.com/mcp/	oauth_dcr	401		probe https://services.leadconnectorhq.com/mcp/
+Hunter	Sales	remote_ok	https://mcp.hunter.io/mcp	oauth_dcr	401		probe https://mcp.hunter.io/mcp
+Landbase	Sales	remote_ok	https://mcp.landbase.com/mcp	oauth_dcr	401		probe https://mcp.landbase.com/mcp
+Lusha	Sales	remote_ok	https://mcp.lusha.com	oauth_dcr	401		probe https://mcp.lusha.com
+Monaco	Sales	remote_ok	https://mcp.monaco.com/mcp	oauth_dcr	401		probe https://mcp.monaco.com/mcp
+Monday.com	Sales	remote_ok	https://mcp.monday.com/mcp	oauth_dcr	401		probe https://mcp.monday.com/mcp
+Outreach	Sales	remote_ok	https://api.outreach.io/mcp	oauth_dcr	401	org admin must enable MCP; official	https://support.outreach.io/hc/en-us/articles/46370115253403-Outreach-MCP-Server
+Salesforce (Custom)	Sales	remote_ok	https://api.salesforce.com/platform/mcp/v1/platform/sobject-all	oauth_dcr	401	per-org: needs admin-enabled MCP server + External Client App; probe is generic path; also /platform/mcp/v1-beta etc.	probe
+Salesforce (Headless 360)	Sales	remote_ok	https://api.salesforce.com/platform/mcp/v1/platform/sobject-all	oauth_dcr	401	same host as Salesforce (Custom); Headless 360 specific server path unverified	probe
+Simmie	Sales	remote_ok	https://mcp.simmie.ai/mcp	oauth_dcr	401		probe https://mcp.simmie.ai/mcp
+Streak	Sales	remote_ok	https://api.streak.com/mcp	oauth_dcr	401	available to all users; CRM data only (no email)	https://support.streak.com/en/articles/13931874-connect-streak-to-ai-tools-via-mcp
+ZoomInfo	Sales	remote_ok	https://mcp.zoominfo.com/mcp	oauth_dcr	401		probe https://mcp.zoominfo.com/mcp
+Engine	Travel And Lifestyle	remote_ok	https://mcp.engine.com/mcp	oauth_cimd	401		probe https://mcp.engine.com/mcp
+Gopuff	Travel And Lifestyle	remote_ok	https://mcp.gopuff.com/mcp	oauth_dcr	401		probe https://mcp.gopuff.com/mcp
+Sonos	Travel And Lifestyle	remote_ok	https://mcp.ws.sonos.com/mcp	oauth_dcr	401	official; OAuth metadata published at mcp.ws.sonos.com	https://support.sonos.com/en/article/control-your-sonos-system-with-ai-using-sonos-27mcp
+Atlassian	(extra)	remote_ok	https://mcp.atlassian.com/v2/mcp	oauth_dcr	401	v2 current: PRM at /.well-known/oauth-protected-resource/v2/mcp, AS has registration_endpoint AND client_id_metadata_document_supported; v1 (/v1/mcp) returns 401 with no PRM (legacy); Atlassian Cloud admin must allow; covers Jira, Confluence, Compass etc.	probe + https://www.atlassian.com/platform/remote-mcp-server

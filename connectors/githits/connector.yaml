@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: githits
+  name: "GitHits"
+  version: 1.0.0
+  description:
+    en: "Official GitHits MCP server: agents use your GitHits account with your own permissions."
+    pl: "Oficjalny serwer MCP GitHits: agenci korzystają z Twojego konta GitHits z Twoimi uprawnieniami."
+  publisher: "GitHits"
+  docs_url: "https://githits.com"
+  homepage: "https://githits.com"
+  category: developer-tools
+spec:
+  server:
+    url: "https://mcp.githits.com"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

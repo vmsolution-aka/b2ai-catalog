@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: contracko
+  name: "Contracko"
+  version: 1.0.0
+  description:
+    en: "Official Contracko MCP server: agents use your Contracko account with your own permissions."
+    pl: "Oficjalny serwer MCP Contracko: agenci korzystają z Twojego konta Contracko z Twoimi uprawnieniami."
+  publisher: "Contracko"
+  docs_url: "https://contracko.com"
+  homepage: "https://contracko.com"
+  category: productivity
+spec:
+  server:
+    url: "https://app.contracko.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

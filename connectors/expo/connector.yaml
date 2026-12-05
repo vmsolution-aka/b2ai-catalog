@@ -1,0 +1,24 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: expo
+  name: "Expo"
+  version: 1.0.0
+  description:
+    en: "Official Expo MCP server: agents use your Expo account with your own permissions."
+    pl: "Oficjalny serwer MCP Expo: agenci korzystają z Twojego konta Expo z Twoimi uprawnieniami."
+  publisher: "Expo"
+  docs_url: "https://expo.dev"
+  homepage: "https://expo.dev"
+  category: developer-tools
+  icon: icon.svg
+spec:
+  server:
+    url: "https://mcp.expo.dev/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

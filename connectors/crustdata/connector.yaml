@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: crustdata
+  name: "Crustdata"
+  version: 1.0.0
+  description:
+    en: "Official Crustdata MCP server: agents use your Crustdata account with your own permissions."
+    pl: "Oficjalny serwer MCP Crustdata: agenci korzystają z Twojego konta Crustdata z Twoimi uprawnieniami."
+  publisher: "Crustdata"
+  docs_url: "https://crustdata.com"
+  homepage: "https://crustdata.com"
+  category: sales
+spec:
+  server:
+    url: "https://mcp.crustdata.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

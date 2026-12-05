@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: airwallex
+  name: "Airwallex"
+  version: 1.0.0
+  description:
+    en: "Official Airwallex MCP server: agents use your Airwallex account with your own permissions."
+    pl: "Oficjalny serwer MCP Airwallex: agenci korzystają z Twojego konta Airwallex z Twoimi uprawnieniami."
+  publisher: "Airwallex"
+  docs_url: "https://airwallex.com"
+  homepage: "https://airwallex.com"
+  category: finance-legal
+spec:
+  server:
+    url: "https://mcp.airwallex.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

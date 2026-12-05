@@ -1,0 +1,24 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: make
+  name: "Make"
+  version: 1.0.0
+  description:
+    en: "Official Make MCP server: agents use your Make account with your own permissions."
+    pl: "Oficjalny serwer MCP Make: agenci korzystają z Twojego konta Make z Twoimi uprawnieniami."
+  publisher: "Make"
+  docs_url: "https://make.com"
+  homepage: "https://make.com"
+  category: productivity
+  icon: icon.svg
+spec:
+  server:
+    url: "https://mcp.make.com"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

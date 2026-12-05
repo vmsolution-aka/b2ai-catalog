@@ -1,0 +1,24 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: framer
+  name: "Framer"
+  version: 1.0.0
+  description:
+    en: "Official Framer MCP server: agents use your Framer account with your own permissions."
+    pl: "Oficjalny serwer MCP Framer: agenci korzystają z Twojego konta Framer z Twoimi uprawnieniami."
+  publisher: "Framer"
+  docs_url: "https://framer.com"
+  homepage: "https://framer.com"
+  category: design
+  icon: icon.svg
+spec:
+  server:
+    url: "https://mcp.framer.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

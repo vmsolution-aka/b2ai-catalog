@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: sourcegraph
+  name: "Sourcegraph"
+  version: 1.0.0
+  description:
+    en: "Official Sourcegraph MCP server: agents use your Sourcegraph account with your own permissions."
+    pl: "Oficjalny serwer MCP Sourcegraph: agenci korzystają z Twojego konta Sourcegraph z Twoimi uprawnieniami."
+  publisher: "Sourcegraph"
+  docs_url: "https://sourcegraph.com"
+  homepage: "https://sourcegraph.com"
+  category: developer-tools
+spec:
+  server:
+    url: "https://sourcegraph.com/.api/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

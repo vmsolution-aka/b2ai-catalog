@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: tuist
+  name: "Tuist"
+  version: 1.0.0
+  description:
+    en: "Official Tuist MCP server: agents use your Tuist account with your own permissions."
+    pl: "Oficjalny serwer MCP Tuist: agenci korzystają z Twojego konta Tuist z Twoimi uprawnieniami."
+  publisher: "Tuist"
+  docs_url: "https://tuist.dev"
+  homepage: "https://tuist.dev"
+  category: developer-tools
+spec:
+  server:
+    url: "https://tuist.dev/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok
