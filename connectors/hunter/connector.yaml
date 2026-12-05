@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: hunter
+  name: "Hunter"
+  version: 1.0.0
+  description:
+    en: "Official Hunter MCP server: agents use your Hunter account with your own permissions."
+    pl: "Oficjalny serwer MCP Hunter: agenci korzystają z Twojego konta Hunter z Twoimi uprawnieniami."
+  publisher: "Hunter"
+  docs_url: "https://hunter.io"
+  homepage: "https://hunter.io"
+  category: sales
+spec:
+  server:
+    url: "https://mcp.hunter.io/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

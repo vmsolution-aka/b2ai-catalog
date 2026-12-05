@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: higgsfield
+  name: "Higgsfield"
+  version: 1.0.0
+  description:
+    en: "Official Higgsfield MCP server: agents use your Higgsfield account with your own permissions."
+    pl: "Oficjalny serwer MCP Higgsfield: agenci korzystają z Twojego konta Higgsfield z Twoimi uprawnieniami."
+  publisher: "Higgsfield"
+  docs_url: "https://higgsfield.ai/mcp"
+  homepage: "https://higgsfield.ai"
+  category: design
+spec:
+  server:
+    url: "https://mcp.higgsfield.ai/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: fal
+  name: "fal"
+  version: 1.0.0
+  description:
+    en: "Official fal MCP server: agents use your fal account with your own permissions."
+    pl: "Oficjalny serwer MCP fal: agenci korzystają z Twojego konta fal z Twoimi uprawnieniami."
+  publisher: "fal"
+  docs_url: "https://fal.ai"
+  homepage: "https://fal.ai"
+  category: design
+spec:
+  server:
+    url: "https://mcp.fal.ai/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

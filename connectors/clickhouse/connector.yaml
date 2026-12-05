@@ -1,0 +1,24 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: clickhouse
+  name: "ClickHouse"
+  version: 1.0.0
+  description:
+    en: "Official ClickHouse MCP server: agents use your ClickHouse account with your own permissions."
+    pl: "Oficjalny serwer MCP ClickHouse: agenci korzystają z Twojego konta ClickHouse z Twoimi uprawnieniami."
+  publisher: "ClickHouse"
+  docs_url: "https://clickhouse.cloud"
+  homepage: "https://clickhouse.cloud"
+  category: data-analytics
+  icon: icon.svg
+spec:
+  server:
+    url: "https://mcp.clickhouse.cloud/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

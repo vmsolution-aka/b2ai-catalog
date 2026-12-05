@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: wordpress-com
+  name: "WordPress.com"
+  version: 1.0.0
+  description:
+    en: "Official WordPress.com MCP server: agents use your WordPress.com account with your own permissions."
+    pl: "Oficjalny serwer MCP WordPress.com: agenci korzystają z Twojego konta WordPress.com z Twoimi uprawnieniami."
+  publisher: "WordPress.com"
+  docs_url: "https://wordpress.com"
+  homepage: "https://wordpress.com"
+  category: design
+spec:
+  server:
+    url: "https://public-api.wordpress.com/wpcom/v2/mcp/v1"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

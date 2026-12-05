@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: streak
+  name: "Streak"
+  version: 1.0.0
+  description:
+    en: "Official Streak MCP server: agents use your Streak account with your own permissions."
+    pl: "Oficjalny serwer MCP Streak: agenci korzystają z Twojego konta Streak z Twoimi uprawnieniami."
+  publisher: "Streak"
+  docs_url: "https://support.streak.com/en/articles/13931874-connect-streak-to-ai-tools-via-mcp"
+  homepage: "https://streak.com"
+  category: sales
+spec:
+  server:
+    url: "https://api.streak.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

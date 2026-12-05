@@ -1,0 +1,27 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: atlassian
+  name: Atlassian
+  version: 1.0.0
+  description:
+    en: "Atlassian's official remote MCP server: Jira, Confluence and Compass, with the permissions of the user who logs in."
+    pl: "Oficjalny zdalny serwer MCP Atlassian: Jira, Confluence i Compass, z uprawnieniami zalogowanego użytkownika."
+  publisher: Atlassian
+  docs_url: https://www.atlassian.com/platform/remote-mcp-server
+  homepage: https://www.atlassian.com
+  category: productivity
+  icon: icon.svg
+spec:
+  server:
+    url: https://mcp.atlassian.com/v2/mcp
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  requirements:
+    en: An Atlassian organisation admin must allow the MCP server for the organisation.
+    pl: Administrator organizacji Atlassian musi zezwolić na serwer MCP dla organizacji.
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

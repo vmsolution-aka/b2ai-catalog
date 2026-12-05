@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: canva
+  name: "Canva"
+  version: 1.0.0
+  description:
+    en: "Official Canva MCP server: agents use your Canva account with your own permissions."
+    pl: "Oficjalny serwer MCP Canva: agenci korzystają z Twojego konta Canva z Twoimi uprawnieniami."
+  publisher: "Canva"
+  docs_url: "https://canva.com"
+  homepage: "https://canva.com"
+  category: design
+spec:
+  server:
+    url: "https://mcp.canva.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

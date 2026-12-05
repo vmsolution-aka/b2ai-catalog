@@ -1,0 +1,24 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: planetscale
+  name: "PlanetScale"
+  version: 1.0.0
+  description:
+    en: "Official PlanetScale MCP server: agents use your PlanetScale account with your own permissions."
+    pl: "Oficjalny serwer MCP PlanetScale: agenci korzystają z Twojego konta PlanetScale z Twoimi uprawnieniami."
+  publisher: "PlanetScale"
+  docs_url: "https://planetscale.com"
+  homepage: "https://planetscale.com"
+  category: developer-tools
+  icon: icon.svg
+spec:
+  server:
+    url: "https://mcp.pscale.dev/mcp/planetscale"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

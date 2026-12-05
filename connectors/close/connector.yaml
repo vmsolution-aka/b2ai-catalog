@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: close
+  name: "Close"
+  version: 1.0.0
+  description:
+    en: "Official Close MCP server: agents use your Close account with your own permissions."
+    pl: "Oficjalny serwer MCP Close: agenci korzystają z Twojego konta Close z Twoimi uprawnieniami."
+  publisher: "Close"
+  docs_url: "https://close.com"
+  homepage: "https://close.com"
+  category: sales
+spec:
+  server:
+    url: "https://mcp.close.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

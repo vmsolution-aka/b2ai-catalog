@@ -1,0 +1,24 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: wix
+  name: "Wix"
+  version: 1.0.0
+  description:
+    en: "Official Wix MCP server: agents use your Wix account with your own permissions."
+    pl: "Oficjalny serwer MCP Wix: agenci korzystają z Twojego konta Wix z Twoimi uprawnieniami."
+  publisher: "Wix"
+  docs_url: "https://wix.com"
+  homepage: "https://wix.com"
+  category: design
+  icon: icon.svg
+spec:
+  server:
+    url: "https://mcp.wix.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

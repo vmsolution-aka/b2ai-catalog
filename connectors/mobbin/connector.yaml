@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: mobbin
+  name: "Mobbin"
+  version: 1.0.0
+  description:
+    en: "Official Mobbin MCP server: agents use your Mobbin account with your own permissions."
+    pl: "Oficjalny serwer MCP Mobbin: agenci korzystają z Twojego konta Mobbin z Twoimi uprawnieniami."
+  publisher: "Mobbin"
+  docs_url: "https://mobbin.com"
+  homepage: "https://mobbin.com"
+  category: design
+spec:
+  server:
+    url: "https://api.mobbin.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

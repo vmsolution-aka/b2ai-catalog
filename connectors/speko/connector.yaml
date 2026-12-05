@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: speko
+  name: "Speko"
+  version: 1.0.0
+  description:
+    en: "Official Speko MCP server: agents use your Speko account with your own permissions."
+    pl: "Oficjalny serwer MCP Speko: agenci korzystają z Twojego konta Speko z Twoimi uprawnieniami."
+  publisher: "Speko"
+  docs_url: "https://speko.ai"
+  homepage: "https://speko.ai"
+  category: design
+spec:
+  server:
+    url: "https://mcp.speko.ai/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

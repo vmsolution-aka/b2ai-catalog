@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: ringcentral-phone
+  name: "RingCentral Phone"
+  version: 1.0.0
+  description:
+    en: "Official RingCentral Phone MCP server: agents use your RingCentral Phone account with your own permissions."
+    pl: "Oficjalny serwer MCP RingCentral Phone: agenci korzystają z Twojego konta RingCentral Phone z Twoimi uprawnieniami."
+  publisher: "RingCentral"
+  docs_url: "https://mcp.labs.ringcentral.com/docs/servers/"
+  homepage: "https://ringcentral.com"
+  category: inbox-collaboration
+spec:
+  server:
+    url: "https://mcp.labs.ringcentral.com/ringex/phone"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

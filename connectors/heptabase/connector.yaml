@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: heptabase
+  name: "Heptabase"
+  version: 1.0.0
+  description:
+    en: "Official Heptabase MCP server: agents use your Heptabase account with your own permissions."
+    pl: "Oficjalny serwer MCP Heptabase: agenci korzystają z Twojego konta Heptabase z Twoimi uprawnieniami."
+  publisher: "Heptabase"
+  docs_url: "https://heptabase.com"
+  homepage: "https://heptabase.com"
+  category: productivity
+spec:
+  server:
+    url: "https://api.heptabase.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

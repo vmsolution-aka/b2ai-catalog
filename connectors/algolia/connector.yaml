@@ -1,0 +1,24 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: algolia
+  name: "Algolia"
+  version: 1.0.0
+  description:
+    en: "Official Algolia MCP server: agents use your Algolia account with your own permissions."
+    pl: "Oficjalny serwer MCP Algolia: agenci korzystają z Twojego konta Algolia z Twoimi uprawnieniami."
+  publisher: "Algolia"
+  docs_url: "https://algolia.com"
+  homepage: "https://algolia.com"
+  category: developer-tools
+  icon: icon.svg
+spec:
+  server:
+    url: "https://mcp.algolia.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

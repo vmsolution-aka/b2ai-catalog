@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: gong
+  name: "Gong"
+  version: 1.0.0
+  description:
+    en: "Official Gong MCP server: agents use your Gong account with your own permissions."
+    pl: "Oficjalny serwer MCP Gong: agenci korzystają z Twojego konta Gong z Twoimi uprawnieniami."
+  publisher: "Gong"
+  docs_url: "https://gong.io"
+  homepage: "https://gong.io"
+  category: sales
+spec:
+  server:
+    url: "https://mcp.gong.io/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

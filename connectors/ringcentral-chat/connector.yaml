@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: ringcentral-chat
+  name: "RingCentral Chat"
+  version: 1.0.0
+  description:
+    en: "Official RingCentral Chat MCP server: agents use your RingCentral Chat account with your own permissions."
+    pl: "Oficjalny serwer MCP RingCentral Chat: agenci korzystają z Twojego konta RingCentral Chat z Twoimi uprawnieniami."
+  publisher: "RingCentral"
+  docs_url: "https://mcp.labs.ringcentral.com/docs/servers/"
+  homepage: "https://ringcentral.com"
+  category: inbox-collaboration
+spec:
+  server:
+    url: "https://mcp.labs.ringcentral.com/ringex/team-chat"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

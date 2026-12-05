@@ -1,0 +1,24 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: webflow
+  name: "Webflow"
+  version: 1.0.0
+  description:
+    en: "Official Webflow MCP server: agents use your Webflow account with your own permissions."
+    pl: "Oficjalny serwer MCP Webflow: agenci korzystają z Twojego konta Webflow z Twoimi uprawnieniami."
+  publisher: "Webflow"
+  docs_url: "https://webflow.com"
+  homepage: "https://webflow.com"
+  category: design
+  icon: icon.svg
+spec:
+  server:
+    url: "https://mcp.webflow.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

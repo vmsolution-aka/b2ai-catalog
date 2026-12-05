@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: jam
+  name: "Jam"
+  version: 1.0.0
+  description:
+    en: "Official Jam MCP server: agents use your Jam account with your own permissions."
+    pl: "Oficjalny serwer MCP Jam: agenci korzystają z Twojego konta Jam z Twoimi uprawnieniami."
+  publisher: "Jam"
+  docs_url: "https://jam.dev"
+  homepage: "https://jam.dev"
+  category: developer-tools
+spec:
+  server:
+    url: "https://mcp.jam.dev/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

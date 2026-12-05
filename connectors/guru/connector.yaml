@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: guru
+  name: "Guru"
+  version: 1.0.0
+  description:
+    en: "Official Guru MCP server: agents use your Guru account with your own permissions."
+    pl: "Oficjalny serwer MCP Guru: agenci korzystają z Twojego konta Guru z Twoimi uprawnieniami."
+  publisher: "Guru"
+  docs_url: "https://getguru.com"
+  homepage: "https://getguru.com"
+  category: productivity
+spec:
+  server:
+    url: "https://mcp.api.getguru.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

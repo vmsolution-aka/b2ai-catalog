@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: airops
+  name: "AirOps"
+  version: 1.0.0
+  description:
+    en: "Official AirOps MCP server: agents use your AirOps account with your own permissions."
+    pl: "Oficjalny serwer MCP AirOps: agenci korzystają z Twojego konta AirOps z Twoimi uprawnieniami."
+  publisher: "AirOps"
+  docs_url: "https://airops.com"
+  homepage: "https://airops.com"
+  category: marketing
+spec:
+  server:
+    url: "https://app.airops.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

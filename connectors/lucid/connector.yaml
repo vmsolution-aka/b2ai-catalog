@@ -1,0 +1,24 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: lucid
+  name: "Lucid"
+  version: 1.0.0
+  description:
+    en: "Official Lucid MCP server: agents use your Lucid account with your own permissions."
+    pl: "Oficjalny serwer MCP Lucid: agenci korzystają z Twojego konta Lucid z Twoimi uprawnieniami."
+  publisher: "Lucid"
+  docs_url: "https://lucid.app"
+  homepage: "https://lucid.app"
+  category: design
+  icon: icon.svg
+spec:
+  server:
+    url: "https://mcp.lucid.app/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

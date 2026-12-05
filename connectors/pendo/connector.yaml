@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: pendo
+  name: "Pendo"
+  version: 1.0.0
+  description:
+    en: "Official Pendo MCP server: agents use your Pendo account with your own permissions."
+    pl: "Oficjalny serwer MCP Pendo: agenci korzystają z Twojego konta Pendo z Twoimi uprawnieniami."
+  publisher: "Pendo"
+  docs_url: "https://support.pendo.io/hc/en-us/articles/41102236924955"
+  homepage: "https://pendo.io"
+  category: data-analytics
+spec:
+  server:
+    url: "https://app.pendo.io/mcp/v0/shttp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

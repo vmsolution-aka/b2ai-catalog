@@ -1,0 +1,26 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: hospitable
+  name: "Hospitable"
+  version: 1.0.0
+  description:
+    en: "Official Hospitable MCP server: agents use your Hospitable account with your own permissions."
+    pl: "Oficjalny serwer MCP Hospitable: agenci korzystają z Twojego konta Hospitable z Twoimi uprawnieniami."
+  publisher: "Hospitable"
+  docs_url: "https://help.hospitable.com/en/articles/14424057-hospitable-mcp"
+  homepage: "https://hospitable.com"
+  category: business-operations
+spec:
+  server:
+    url: "https://mcp.hospitable.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  requirements:
+    en: "Only the account owner or full-admin users can connect; not every plan is eligible."
+    pl: "Połączyć może tylko właściciel konta lub pełny administrator; nie każdy plan to obejmuje."
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

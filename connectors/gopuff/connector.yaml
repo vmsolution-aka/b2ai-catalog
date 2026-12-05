@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: gopuff
+  name: "Gopuff"
+  version: 1.0.0
+  description:
+    en: "Official Gopuff MCP server: agents use your Gopuff account with your own permissions."
+    pl: "Oficjalny serwer MCP Gopuff: agenci korzystają z Twojego konta Gopuff z Twoimi uprawnieniami."
+  publisher: "Gopuff"
+  docs_url: "https://gopuff.com"
+  homepage: "https://gopuff.com"
+  category: travel-lifestyle
+spec:
+  server:
+    url: "https://mcp.gopuff.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

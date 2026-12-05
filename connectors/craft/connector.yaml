@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: craft
+  name: "Craft"
+  version: 1.0.0
+  description:
+    en: "Official Craft MCP server: agents use your Craft account with your own permissions."
+    pl: "Oficjalny serwer MCP Craft: agenci korzystają z Twojego konta Craft z Twoimi uprawnieniami."
+  publisher: "Craft"
+  docs_url: "https://craft.do"
+  homepage: "https://craft.do"
+  category: productivity
+spec:
+  server:
+    url: "https://mcp.craft.do/my/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

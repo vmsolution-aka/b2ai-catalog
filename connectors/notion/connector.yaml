@@ -1,0 +1,24 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: notion
+  name: "Notion"
+  version: 1.0.0
+  description:
+    en: "Official Notion MCP server: agents use your Notion account with your own permissions."
+    pl: "Oficjalny serwer MCP Notion: agenci korzystają z Twojego konta Notion z Twoimi uprawnieniami."
+  publisher: "Notion"
+  docs_url: "https://notion.com"
+  homepage: "https://notion.com"
+  category: productivity
+  icon: icon.svg
+spec:
+  server:
+    url: "https://mcp.notion.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

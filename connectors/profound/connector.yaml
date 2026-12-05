@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: profound
+  name: "Profound"
+  version: 1.0.0
+  description:
+    en: "Official Profound MCP server: agents use your Profound account with your own permissions."
+    pl: "Oficjalny serwer MCP Profound: agenci korzystają z Twojego konta Profound z Twoimi uprawnieniami."
+  publisher: "Profound"
+  docs_url: "https://www.tryprofound.com"
+  homepage: "https://www.tryprofound.com"
+  category: marketing
+spec:
+  server:
+    url: "https://mcp.tryprofound.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

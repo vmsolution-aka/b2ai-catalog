@@ -1,0 +1,24 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: replit
+  name: "Replit"
+  version: 1.0.0
+  description:
+    en: "Official Replit MCP server: agents use your Replit account with your own permissions."
+    pl: "Oficjalny serwer MCP Replit: agenci korzystają z Twojego konta Replit z Twoimi uprawnieniami."
+  publisher: "Replit"
+  docs_url: "https://docs.replit.com/platforms/mcp-server"
+  homepage: "https://replit.com"
+  category: design
+  icon: icon.svg
+spec:
+  server:
+    url: "https://mcp.replit.com/server/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

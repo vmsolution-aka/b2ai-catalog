@@ -1,0 +1,24 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: greenhouse
+  name: "Greenhouse"
+  version: 1.0.0
+  description:
+    en: "Official Greenhouse MCP server: agents use your Greenhouse account with your own permissions."
+    pl: "Oficjalny serwer MCP Greenhouse: agenci korzystają z Twojego konta Greenhouse z Twoimi uprawnieniami."
+  publisher: "Greenhouse"
+  docs_url: "https://support.greenhouse.io/hc/en-us/articles/52096319906971"
+  homepage: "https://greenhouse.io"
+  category: business-operations
+  icon: icon.svg
+spec:
+  server:
+    url: "https://mcp.greenhouse.io/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

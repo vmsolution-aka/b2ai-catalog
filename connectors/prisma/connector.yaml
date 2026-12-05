@@ -1,0 +1,24 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: prisma
+  name: "Prisma"
+  version: 1.0.0
+  description:
+    en: "Official Prisma MCP server: agents use your Prisma account with your own permissions."
+    pl: "Oficjalny serwer MCP Prisma: agenci korzystają z Twojego konta Prisma z Twoimi uprawnieniami."
+  publisher: "Prisma"
+  docs_url: "https://prisma.io"
+  homepage: "https://prisma.io"
+  category: developer-tools
+  icon: icon.svg
+spec:
+  server:
+    url: "https://mcp.prisma.io/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

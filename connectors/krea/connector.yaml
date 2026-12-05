@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: krea
+  name: "Krea"
+  version: 1.0.0
+  description:
+    en: "Official Krea MCP server: agents use your Krea account with your own permissions."
+    pl: "Oficjalny serwer MCP Krea: agenci korzystają z Twojego konta Krea z Twoimi uprawnieniami."
+  publisher: "Krea"
+  docs_url: "https://www.krea.ai/docs/developers/mcp"
+  homepage: "https://krea.ai"
+  category: design
+spec:
+  server:
+    url: "https://api.krea.ai/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: outreach
+  name: "Outreach"
+  version: 1.0.0
+  description:
+    en: "Official Outreach MCP server: agents use your Outreach account with your own permissions."
+    pl: "Oficjalny serwer MCP Outreach: agenci korzystają z Twojego konta Outreach z Twoimi uprawnieniami."
+  publisher: "Outreach"
+  docs_url: "https://support.outreach.io/hc/en-us/articles/46370115253403-Outreach-MCP-Server"
+  homepage: "https://outreach.io"
+  category: sales
+spec:
+  server:
+    url: "https://api.outreach.io/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

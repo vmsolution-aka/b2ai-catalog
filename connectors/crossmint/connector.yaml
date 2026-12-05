@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: crossmint
+  name: "Crossmint"
+  version: 1.0.0
+  description:
+    en: "Official Crossmint MCP server: agents use your Crossmint account with your own permissions."
+    pl: "Oficjalny serwer MCP Crossmint: agenci korzystają z Twojego konta Crossmint z Twoimi uprawnieniami."
+  publisher: "Crossmint"
+  docs_url: "https://crossmint.com"
+  homepage: "https://crossmint.com"
+  category: finance-legal
+spec:
+  server:
+    url: "https://mcp.crossmint.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

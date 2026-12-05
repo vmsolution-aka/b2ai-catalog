@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: bright-data
+  name: "Bright Data"
+  version: 1.0.0
+  description:
+    en: "Official Bright Data MCP server: agents use your Bright Data account with your own permissions."
+    pl: "Oficjalny serwer MCP Bright Data: agenci korzystają z Twojego konta Bright Data z Twoimi uprawnieniami."
+  publisher: "Bright Data"
+  docs_url: "https://brightdata.com"
+  homepage: "https://brightdata.com"
+  category: research
+spec:
+  server:
+    url: "https://mcp.brightdata.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

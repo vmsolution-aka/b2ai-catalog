@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: heygen
+  name: "HeyGen"
+  version: 1.0.0
+  description:
+    en: "Official HeyGen MCP server: agents use your HeyGen account with your own permissions."
+    pl: "Oficjalny serwer MCP HeyGen: agenci korzystają z Twojego konta HeyGen z Twoimi uprawnieniami."
+  publisher: "HeyGen"
+  docs_url: "https://heygen.com"
+  homepage: "https://heygen.com"
+  category: design
+spec:
+  server:
+    url: "https://mcp.heygen.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

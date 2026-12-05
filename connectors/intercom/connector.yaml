@@ -1,0 +1,27 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: intercom
+  name: "Intercom"
+  version: 1.0.0
+  description:
+    en: "Official Intercom MCP server: agents use your Intercom account with your own permissions."
+    pl: "Oficjalny serwer MCP Intercom: agenci korzystają z Twojego konta Intercom z Twoimi uprawnieniami."
+  publisher: "Intercom"
+  docs_url: "https://developers.intercom.com/docs/guides/mcp"
+  homepage: "https://intercom.com"
+  category: business-operations
+  icon: icon.svg
+spec:
+  server:
+    url: "https://mcp.intercom.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  requirements:
+    en: "US workspaces; EU workspaces use mcp.eu.intercom.com; Australian workspaces are not supported."
+    pl: "Przestrzenie w USA; przestrzenie w UE używają mcp.eu.intercom.com; Australia nie jest obsługiwana."
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

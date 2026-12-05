@@ -8,6 +8,7 @@ into teams with reporting lines.
 agents/<id>/agent.yaml    kind: Agent — tools, extensions, capabilities (with risk), model
 agents/<id>/prompt.md     the agent's instructions
 extensions/<id>/extension.yaml  kind: AgentPlugin — an external API + settings + MCP tools (ADR-165)
+connectors/<id>/connector.yaml  kind: McpConnector — one vendor's official remote MCP server: URL, auth, how to name an account (ADR-182); optional icon.svg (sources and licences in ICONS.md)
 bundles/<id>/bundle.yaml  kind: Bundle — agents pinned to exact versions + relations
 tags.yaml                 tag vocabulary (a tag outside it is flagged for review)
 ```
@@ -34,6 +35,15 @@ Both are reviewed. **Official** = written by the catalog owner's team; **Communi
 submitted by anyone else. Each installation decides the badge from its own configuration
 (this catalog as a trusted source **and** the owner's team as an author), never from the
 manifest alone, so a fork that names the owner's team stays Community.
+
+## Connectors
+
+`connectors/` is generated and checked by tooling: `scripts/gen_connectors.py` writes manifests from
+`scripts/data/grok-candidates.tsv`, `b2ai-catalog probe . --write` records `spec.verified` (only
+unauthenticated requests to the vendor's own server), and `scripts/prune_unverified.py` drops what
+the probe did not confirm. The weekly `connector-probe` workflow repeats the probe and opens a pull
+request with the new `verified` fields. A connector's icon is the vendor's own mark, recorded in
+[ICONS.md](ICONS.md).
 
 ## Contributing
 

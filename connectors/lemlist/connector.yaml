@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: lemlist
+  name: "lemlist"
+  version: 1.0.0
+  description:
+    en: "Official lemlist MCP server: agents use your lemlist account with your own permissions."
+    pl: "Oficjalny serwer MCP lemlist: agenci korzystają z Twojego konta lemlist z Twoimi uprawnieniami."
+  publisher: "lemlist"
+  docs_url: "https://lemlist.com"
+  homepage: "https://lemlist.com"
+  category: sales
+spec:
+  server:
+    url: "https://app.lemlist.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

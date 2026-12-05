@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: atlan
+  name: "Atlan"
+  version: 1.0.0
+  description:
+    en: "Official Atlan MCP server: agents use your Atlan account with your own permissions."
+    pl: "Oficjalny serwer MCP Atlan: agenci korzystają z Twojego konta Atlan z Twoimi uprawnieniami."
+  publisher: "Atlan"
+  docs_url: "https://atlan.com/mcp/"
+  homepage: "https://atlan.com"
+  category: data-analytics
+spec:
+  server:
+    url: "https://mcp.atlan.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

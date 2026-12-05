@@ -1,0 +1,24 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: paypal
+  name: "PayPal"
+  version: 1.0.0
+  description:
+    en: "Official PayPal MCP server: agents use your PayPal account with your own permissions."
+    pl: "Oficjalny serwer MCP PayPal: agenci korzystają z Twojego konta PayPal z Twoimi uprawnieniami."
+  publisher: "PayPal"
+  docs_url: "https://paypal.com"
+  homepage: "https://paypal.com"
+  category: finance-legal
+  icon: icon.svg
+spec:
+  server:
+    url: "https://mcp.paypal.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: workos
+  name: "WorkOS"
+  version: 1.0.0
+  description:
+    en: "Official WorkOS MCP server: agents use your WorkOS account with your own permissions."
+    pl: "Oficjalny serwer MCP WorkOS: agenci korzystają z Twojego konta WorkOS z Twoimi uprawnieniami."
+  publisher: "WorkOS"
+  docs_url: "https://workos.com"
+  homepage: "https://workos.com"
+  category: developer-tools
+spec:
+  server:
+    url: "https://mcp.workos.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

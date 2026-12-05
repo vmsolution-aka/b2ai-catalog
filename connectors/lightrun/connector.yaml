@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: lightrun
+  name: "Lightrun"
+  version: 1.0.0
+  description:
+    en: "Official Lightrun MCP server: agents use your Lightrun account with your own permissions."
+    pl: "Oficjalny serwer MCP Lightrun: agenci korzystają z Twojego konta Lightrun z Twoimi uprawnieniami."
+  publisher: "Lightrun"
+  docs_url: "https://lightrun.com"
+  homepage: "https://lightrun.com"
+  category: developer-tools
+spec:
+  server:
+    url: "https://app.lightrun.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

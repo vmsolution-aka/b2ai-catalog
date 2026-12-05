@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: grafana-cloud
+  name: "Grafana Cloud"
+  version: 1.0.0
+  description:
+    en: "Official Grafana Cloud MCP server: agents use your Grafana Cloud account with your own permissions."
+    pl: "Oficjalny serwer MCP Grafana Cloud: agenci korzystają z Twojego konta Grafana Cloud z Twoimi uprawnieniami."
+  publisher: "Grafana Cloud"
+  docs_url: "https://grafana.com"
+  homepage: "https://grafana.com"
+  category: developer-tools
+spec:
+  server:
+    url: "https://mcp.grafana.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

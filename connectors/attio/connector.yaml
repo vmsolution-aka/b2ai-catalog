@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: attio
+  name: "Attio"
+  version: 1.0.0
+  description:
+    en: "Official Attio MCP server: agents use your Attio account with your own permissions."
+    pl: "Oficjalny serwer MCP Attio: agenci korzystają z Twojego konta Attio z Twoimi uprawnieniami."
+  publisher: "Attio"
+  docs_url: "https://attio.com"
+  homepage: "https://attio.com"
+  category: sales
+spec:
+  server:
+    url: "https://mcp.attio.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

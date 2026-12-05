@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: s-p-global
+  name: "S&P Global"
+  version: 1.0.0
+  description:
+    en: "Official S&P Global MCP server: agents use your S&P Global account with your own permissions."
+    pl: "Oficjalny serwer MCP S&P Global: agenci korzystają z Twojego konta S&P Global z Twoimi uprawnieniami."
+  publisher: "S&P Global"
+  docs_url: "https://www.spglobal.com"
+  homepage: "https://www.spglobal.com"
+  category: finance-legal
+spec:
+  server:
+    url: "https://kfinance.kensho.com/integrations/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

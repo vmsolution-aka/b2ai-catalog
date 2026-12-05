@@ -1,0 +1,26 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: juicebox
+  name: "Juicebox"
+  version: 1.0.0
+  description:
+    en: "Official Juicebox MCP server: agents use your Juicebox account with your own permissions."
+    pl: "Oficjalny serwer MCP Juicebox: agenci korzystają z Twojego konta Juicebox z Twoimi uprawnieniami."
+  publisher: "Juicebox"
+  docs_url: "https://docs.juicebox.ai/juicebox-mcp"
+  homepage: "https://juicebox.ai"
+  category: business-operations
+spec:
+  server:
+    url: "https://mcp.juicebox.ai/v1"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  requirements:
+    en: "Paid plans only."
+    pl: "Tylko plany płatne."
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: knock
+  name: "Knock"
+  version: 1.0.0
+  description:
+    en: "Official Knock MCP server: agents use your Knock account with your own permissions."
+    pl: "Oficjalny serwer MCP Knock: agenci korzystają z Twojego konta Knock z Twoimi uprawnieniami."
+  publisher: "Knock"
+  docs_url: "https://knock.app"
+  homepage: "https://knock.app"
+  category: developer-tools
+spec:
+  server:
+    url: "https://mcp.knock.app/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

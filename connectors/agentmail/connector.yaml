@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: agentmail
+  name: "AgentMail"
+  version: 1.0.0
+  description:
+    en: "Official AgentMail MCP server: agents use your AgentMail account with your own permissions."
+    pl: "Oficjalny serwer MCP AgentMail: agenci korzystają z Twojego konta AgentMail z Twoimi uprawnieniami."
+  publisher: "AgentMail"
+  docs_url: "https://agentmail.to"
+  homepage: "https://agentmail.to"
+  category: developer-tools
+spec:
+  server:
+    url: "https://mcp.agentmail.to/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: adaption
+  name: "Adaption"
+  version: 1.0.0
+  description:
+    en: "Official Adaption MCP server: agents use your Adaption account with your own permissions."
+    pl: "Oficjalny serwer MCP Adaption: agenci korzystają z Twojego konta Adaption z Twoimi uprawnieniami."
+  publisher: "Adaption"
+  docs_url: "https://adaptionlabs.ai"
+  homepage: "https://adaptionlabs.ai"
+  category: developer-tools
+spec:
+  server:
+    url: "https://api.prod.adaptionlabs.ai/api/v1/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: cimd
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

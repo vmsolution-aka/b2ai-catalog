@@ -1,0 +1,24 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: postman
+  name: "Postman"
+  version: 1.0.0
+  description:
+    en: "Official Postman MCP server: agents use your Postman account with your own permissions."
+    pl: "Oficjalny serwer MCP Postman: agenci korzystają z Twojego konta Postman z Twoimi uprawnieniami."
+  publisher: "Postman"
+  docs_url: "https://postman.com"
+  homepage: "https://postman.com"
+  category: developer-tools
+  icon: icon.svg
+spec:
+  server:
+    url: "https://mcp.postman.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

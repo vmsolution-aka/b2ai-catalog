@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: jetpost
+  name: "Jetpost"
+  version: 1.0.0
+  description:
+    en: "Official Jetpost MCP server: agents use your Jetpost account with your own permissions."
+    pl: "Oficjalny serwer MCP Jetpost: agenci korzystają z Twojego konta Jetpost z Twoimi uprawnieniami."
+  publisher: "Jetpost"
+  docs_url: "https://jetpost.com"
+  homepage: "https://jetpost.com"
+  category: inbox-collaboration
+spec:
+  server:
+    url: "https://www.jetpost.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

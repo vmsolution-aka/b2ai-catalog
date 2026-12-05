@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: ramp
+  name: "Ramp"
+  version: 1.0.0
+  description:
+    en: "Official Ramp MCP server: agents use your Ramp account with your own permissions."
+    pl: "Oficjalny serwer MCP Ramp: agenci korzystają z Twojego konta Ramp z Twoimi uprawnieniami."
+  publisher: "Ramp"
+  docs_url: "https://ramp.com"
+  homepage: "https://ramp.com"
+  category: finance-legal
+spec:
+  server:
+    url: "https://mcp.ramp.com/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

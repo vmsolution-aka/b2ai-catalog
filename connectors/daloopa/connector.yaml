@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: daloopa
+  name: "Daloopa"
+  version: 1.0.0
+  description:
+    en: "Official Daloopa MCP server: agents use your Daloopa account with your own permissions."
+    pl: "Oficjalny serwer MCP Daloopa: agenci korzystają z Twojego konta Daloopa z Twoimi uprawnieniami."
+  publisher: "Daloopa"
+  docs_url: "https://daloopa.com"
+  homepage: "https://daloopa.com"
+  category: finance-legal
+spec:
+  server:
+    url: "https://mcp.daloopa.com/server/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

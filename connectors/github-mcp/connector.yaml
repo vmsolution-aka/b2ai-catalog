@@ -1,0 +1,36 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: github-mcp
+  name: GitHub
+  version: 1.0.0
+  description:
+    en: "GitHub's official hosted MCP server: repositories, issues, pull requests, Actions and more, as the GitHub user who logs in."
+    pl: "Oficjalny hostowany serwer MCP GitHub: repozytoria, issues, pull requesty, Actions i więcej, jako zalogowany użytkownik GitHub."
+  publisher: GitHub
+  docs_url: https://docs.github.com/en/copilot/how-tos/provide-context/use-mcp/use-the-github-mcp-server
+  homepage: https://github.com
+  category: developer-tools
+  icon: icon.svg
+spec:
+  server:
+    url: https://api.githubcopilot.com/mcp/
+  auth:
+    modes: [oauth, bearer]
+    oauth:
+      client:
+        platform_app: github
+      scopes:
+        default: repo read:org workflow notifications project gist user
+        admin: repo read:org workflow notifications project gist user admin:org admin:repo_hook admin:org_hook delete_repo
+    token_help:
+      en: Create a personal access token at github.com/settings/tokens; the token's scopes decide what the agent may do.
+      pl: Utwórz osobisty token na github.com/settings/tokens; zakresy tokenu decydują, co agent może zrobić.
+  identity:
+    tool: get_me
+    field: /login
+  defaults:
+    access: read
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

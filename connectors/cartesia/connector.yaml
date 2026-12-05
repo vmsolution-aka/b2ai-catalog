@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: cartesia
+  name: "Cartesia"
+  version: 1.0.0
+  description:
+    en: "Official Cartesia MCP server: agents use your Cartesia account with your own permissions."
+    pl: "Oficjalny serwer MCP Cartesia: agenci korzystają z Twojego konta Cartesia z Twoimi uprawnieniami."
+  publisher: "Cartesia"
+  docs_url: "https://cartesia.ai"
+  homepage: "https://cartesia.ai"
+  category: design
+spec:
+  server:
+    url: "https://mcp.cartesia.ai/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok

@@ -1,0 +1,23 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: restream
+  name: "Restream"
+  version: 1.0.0
+  description:
+    en: "Official Restream MCP server: agents use your Restream account with your own permissions."
+    pl: "Oficjalny serwer MCP Restream: agenci korzystają z Twojego konta Restream z Twoimi uprawnieniami."
+  publisher: "Restream"
+  docs_url: "https://restream.io"
+  homepage: "https://restream.io"
+  category: design
+spec:
+  server:
+    url: "https://mcp.restream.io/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-05T13:51:36Z"
+    result: ok
