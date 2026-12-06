@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: sourcegraph
   name: "Sourcegraph"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Sourcegraph MCP server: agents use your Sourcegraph account with your own permissions."
     pl: "Oficjalny serwer MCP Sourcegraph: agenci korzystają z Twojego konta Sourcegraph z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://sourcegraph.com"
   homepage: "https://sourcegraph.com"
   category: developer-tools
+  icon: icon.png
 spec:
   server:
     url: "https://sourcegraph.com/.api/mcp"

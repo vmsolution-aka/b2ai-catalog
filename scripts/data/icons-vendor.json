@@ -1,9 +1,33 @@
 [
  {
+  "id": "agentmail",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://www.agentmail.to/apple-icon.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
+ },
+ {
+  "id": "airops",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://www.airops.com/media/6a564a7c412b525028550f7c_AO-Symbol-Dark.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
+ },
+ {
+  "id": "amplemarket",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://cdn.prod.website-files.com/6350808bc45bd0c902af10e6/6703a3a5c41d8b7f3d96c0ce_am-webclip-256.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
+ },
+ {
   "id": "amplitude",
   "kind": "vendor site icon",
   "source": "https://app.amplitude.com/static/favicon.svg",
   "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "ando",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://www.ando.so/apple-icon",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
  },
  {
   "id": "apify",
@@ -12,10 +36,22 @@
   "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
  },
  {
+  "id": "apollo-io",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://www.apollo.io/apple-icon.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
+ },
+ {
   "id": "artie",
   "kind": "vendor site icon",
   "source": "https://www.artie.com/favicon.svg",
   "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "ashby",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://www.ashbyhq.com/icon.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
  },
  {
   "id": "atlan",
@@ -36,6 +72,12 @@
   "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
  },
  {
+  "id": "beehiiv",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://beehiiv-marketing-images.s3.amazonaws.com/Redesign2023/favicon.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
+ },
+ {
   "id": "bright-data",
   "kind": "vendor site icon",
   "source": "https://docs.brightdata.com/favicon.svg",
@@ -48,10 +90,22 @@
   "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
  },
  {
+  "id": "browserstack",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://bstackprod.kinsta.cloud/wp-content/themes/browserstack/img/brand-v2/apple-touch-icon.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
+ },
+ {
   "id": "bulkpublish",
   "kind": "vendor site icon",
   "source": "https://www.bulkpublish.com/favicon.svg",
   "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "canva",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://static.canva.com/domain-assets/canva/static/images/apple-touch-180x180-1.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
  },
  {
   "id": "cartesia",
@@ -66,10 +120,22 @@
   "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
  },
  {
+  "id": "circleback",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://circleback.ai/apple-touch-icon.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
+ },
+ {
   "id": "clarify",
   "kind": "vendor site icon",
   "source": "https://app.clarify.ai/images/favicon.svg",
   "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "clay",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://cdn.prod.website-files.com/61477f2c24a826836f969afe/6a3a92ab3c92c9caa6245619_dot-com_favicon_2026_512.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
  },
  {
   "id": "close",
@@ -108,10 +174,28 @@
   "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
  },
  {
+  "id": "crustdata",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://framerusercontent.com/images/U2YRH6aaaO7oLNJR1oTwUbi8KQ.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
+ },
+ {
   "id": "customer-io",
   "kind": "vendor site icon",
   "source": "https://customer.io/favicon.svg",
   "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "daloopa",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://daloopa.com/wp-content/uploads/2026/02/cropped-Favicon-Light-180x180.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
+ },
+ {
+  "id": "datagrout",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://datagrout.ai/apple-touch-icon.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
  },
  {
   "id": "descript",
@@ -132,6 +216,12 @@
   "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
  },
  {
+  "id": "executor",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://executor.sh/apple-touch-icon.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
+ },
+ {
   "id": "extend",
   "kind": "vendor site icon",
   "source": "https://www.extend.ai/favicon.svg",
@@ -148,6 +238,12 @@
   "kind": "vendor site icon",
   "source": "https://falconer.com/favicon.svg",
   "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; style rules inlined / DOCTYPE or metadata dropped, artwork untouched"
+ },
+ {
+  "id": "fireflies",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://fireflies.ai/apple-icon.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
  },
  {
   "id": "flexport",
@@ -174,10 +270,22 @@
   "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; style rules inlined / DOCTYPE or metadata dropped, artwork untouched"
  },
  {
+  "id": "gojiberry-ai",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://framerusercontent.com/images/0PsnqRXKIijGaB8ooIkfAThxHs.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
+ },
+ {
   "id": "gong",
   "kind": "vendor site icon",
   "source": "https://www.gong.io:443/marketing-assets/favicon.svg",
   "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "granola",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://www.granola.ai/favicon/apple-touch-icon.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
  },
  {
   "id": "graphify",
@@ -192,6 +300,12 @@
   "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; style rules inlined / DOCTYPE or metadata dropped, artwork untouched"
  },
  {
+  "id": "harmonic",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://cdn.prod.website-files.com/6107b1101d4d3e748743f234/6352d27ec520124e605f47f9_256.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
+ },
+ {
   "id": "heptabase",
   "kind": "vendor site icon",
   "source": "https://app.heptabase.com/safari-pinned-tab.svg",
@@ -202,6 +316,30 @@
   "kind": "vendor site icon",
   "source": "https://hex.tech/favicon.svg",
   "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "higgsfield",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://higgsfield.ai/apple-icon.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
+ },
+ {
+  "id": "hospitable",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://framerusercontent.com/images/JXdZWJdlR7H6AvJLRxqTcU8Qqo.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
+ },
+ {
+  "id": "hunter",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://hunter.io/assets/touch-icon-iphone-retina-toekunmu.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
+ },
+ {
+  "id": "incident-io",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://incident.io/icons/icon-512x512.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
  },
  {
   "id": "invideo",
@@ -216,16 +354,76 @@
   "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
  },
  {
+  "id": "jetpost",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://www.jetpost.com/apple-icon.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
+ },
+ {
+  "id": "jotform",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://cdn.jotfor.ms/assets/img/favicons/apple-touch-icon-180x180.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
+ },
+ {
+  "id": "juicebox",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://framerusercontent.com/images/iAd5NjLTQ75ExQtYYZyVoVGw2k.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
+ },
+ {
+  "id": "kit",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://kit.com/apple-touch-icon.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
+ },
+ {
+  "id": "klaviyo",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://www.klaviyo.com/icons/icon-512x512.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
+ },
+ {
   "id": "knock",
   "kind": "vendor site icon",
   "source": "https://knock.app/favicon/favicon-dark.svg",
   "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
  },
  {
+  "id": "krea",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://www.krea.ai/favicon/favicon-192.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
+ },
+ {
+  "id": "landbase",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://cdn.prod.website-files.com/663db35157fcd223250841ff/665df6511f919f2ee06412ee_webclip-landbase.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
+ },
+ {
+  "id": "lark-base",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://p16-hera-overseas.larksuitecdn.com/tos-mya-i-lojyj5t9n9/c801a0760aef41dc9835bb36a61400eb.png~tplv-lojyj5t9n9-origin.image",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
+ },
+ {
+  "id": "launchdarkly",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://launchdarkly.com/icon.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
+ },
+ {
   "id": "lemlist",
   "kind": "vendor site icon",
   "source": "https://web-assets.lemlist.com/lemlist/brand/lemlist_symbol.svg",
   "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "lightrun",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://lightrun.com/wp-content/uploads/2026/10/cropped-Favicon-2026-1-180x180.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
  },
  {
   "id": "listen-labs",
@@ -270,6 +468,12 @@
   "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; style rules inlined / DOCTYPE or metadata dropped, artwork untouched"
  },
  {
+  "id": "metricool",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://metricool.com/wp-content/uploads/cropped-web-app-manifest-512x512-1-180x180.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
+ },
+ {
   "id": "mobbin",
   "kind": "vendor site icon",
   "source": "https://mobbin.com/mobbin-marketing-pages/images/favicon.svg",
@@ -280,6 +484,12 @@
   "kind": "vendor site icon",
   "source": "https://www.monaco.com/global/logo-mark-square.svg?dpl=dpl_5iKhexfv2X6vpHzmmzDAuDnx5iwp",
   "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "monday-com",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://cdn.prod.website-files.com/656da6fea306219773d04208/65af6bd6e742d497b5f23f69_645898132bbaac20f1963919_256x256.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
  },
  {
   "id": "mux",
@@ -294,6 +504,24 @@
   "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
  },
  {
+  "id": "omneky",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://www.omneky.com/apple-icon.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
+ },
+ {
+  "id": "opusclip",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://cdn.prod.website-files.com/6388604483b03a9ecb34d695/6435197bfb1d6e486e04c37b_webclip.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
+ },
+ {
+  "id": "outreach",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://cdn.prod.website-files.com/696ea7504e736c595e9a2313/699fa8741dc26f0119aa1286_webclip.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
+ },
+ {
   "id": "pendo",
   "kind": "vendor site icon",
   "source": "https://www.pendo.io:443/icon.svg",
@@ -304,6 +532,12 @@
   "kind": "vendor site icon",
   "source": "https://getperspective.ai/icon.svg",
   "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "plain",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://framerusercontent.com/images/oPE9BwSE8LUYzrxvpHa5FCmXc.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
  },
  {
   "id": "port",
@@ -330,6 +564,42 @@
   "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
  },
  {
+  "id": "ramp",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://ramp.com/apple-touch-icon.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
+ },
+ {
+  "id": "read-ai",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://cdn.prod.website-files.com/614e5e239ea0f25fe5b6a797/615f71de842b191ea061fda6_ReadLogomark_256x256.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
+ },
+ {
+  "id": "readwise",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://readwise.io/android-chrome-512x512.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
+ },
+ {
+  "id": "restream",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://restream.io/apple-touch-icon.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
+ },
+ {
+  "id": "riverside",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://cdn.prod.website-files.com/685be7dcd32275d3830651d3/685be7dcd32275d383065e48_RS_favicon.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
+ },
+ {
+  "id": "runway",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://runway.com/icon.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
+ },
+ {
   "id": "scalable-capital",
   "kind": "vendor site icon",
   "source": "https://de.scalable.capital/icon.svg?icon.2t3yg8dtjrpqz.svg",
@@ -340,6 +610,18 @@
   "kind": "vendor site icon",
   "source": "https://www.slash.com/images/logo.svg",
   "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "sonarqube",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://www.sonarsource.com/app-icon.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
+ },
+ {
+  "id": "sourcegraph",
+  "kind": "vendor site icon (PNG)",
+  "source": "embedded in the page head of the vendor's site (https://sourcegraph.com)",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
  },
  {
   "id": "speko",
@@ -354,6 +636,12 @@
   "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
  },
  {
+  "id": "streak",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://cdn.prod.website-files.com/6744e71b115ff83278f43fd3/6a8dd57015a13b96eacaa7a1_streak-logo-favicon-512.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
+ },
+ {
   "id": "superhuman-mail",
   "kind": "vendor site icon",
   "source": "https://superhumanstatic.com/super-funnel/main/public/images/v4/favicons/superhuman-icon.svg",
@@ -364,6 +652,12 @@
   "kind": "vendor site icon",
   "source": "https://supermemory.ai/favicon.svg?v=2",
   "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "switchbooks",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://switchbooks.ai/apple-touch-icon.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
  },
  {
   "id": "tana",
@@ -396,10 +690,34 @@
   "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
  },
  {
+  "id": "vantage",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://www.vantage.sh/favicon/favicon-512x512.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
+ },
+ {
+  "id": "vidiq",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://vidiq.com/favicons/apple-icon-180x180.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
+ },
+ {
+  "id": "whop",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://whop.com/apple-icon.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
+ },
+ {
   "id": "wordpress-com",
   "kind": "vendor brand kit",
   "source": "https://s1.wp.com/wp-content/themes/h4/assets/press/brand-kits/SVG/WPCOM-Dark-Logomark.svg",
   "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "workable",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://www.workable.com/static/apple-touch-icon.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
  },
  {
   "id": "workos",
@@ -424,5 +742,11 @@
   "kind": "vendor site icon",
   "source": "https://zernio.com/icon.svg?v=4",
   "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "zoominfo",
+  "kind": "vendor site icon (PNG)",
+  "source": "https://cws-zoominfo-assets.zoominfo.com/Contentful/favicon/favicon-512x512-1.png",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
  }
 ]

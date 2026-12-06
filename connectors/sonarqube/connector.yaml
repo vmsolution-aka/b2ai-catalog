@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: sonarqube
   name: "SonarQube"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official SonarQube MCP server: agents use your SonarQube account with your own permissions."
     pl: "Oficjalny serwer MCP SonarQube: agenci korzystają z Twojego konta SonarQube z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://sonarcloud.io"
   homepage: "https://sonarcloud.io"
   category: developer-tools
+  icon: icon.png
 spec:
   server:
     url: "https://api.sonarcloud.io/mcp"

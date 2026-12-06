@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: plain
   name: "Plain"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Plain MCP server: agents use your Plain account with your own permissions."
     pl: "Oficjalny serwer MCP Plain: agenci korzystają z Twojego konta Plain z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://www.plain.com/docs/agents/mcp-server"
   homepage: "https://plain.com"
   category: business-operations
+  icon: icon.png
 spec:
   server:
     url: "https://mcp.plain.com/mcp"

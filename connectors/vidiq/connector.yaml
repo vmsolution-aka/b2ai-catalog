@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: vidiq
   name: "vidIQ"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official vidIQ MCP server: agents use your vidIQ account with your own permissions."
     pl: "Oficjalny serwer MCP vidIQ: agenci korzystają z Twojego konta vidIQ z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://vidiq.com"
   homepage: "https://vidiq.com"
   category: marketing
+  icon: icon.png
 spec:
   server:
     url: "https://mcp.vidiq.com/mcp"

@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: riverside
   name: "Riverside"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Riverside MCP server: agents use your Riverside account with your own permissions."
     pl: "Oficjalny serwer MCP Riverside: agenci korzystają z Twojego konta Riverside z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://riverside.com"
   homepage: "https://riverside.com"
   category: design
+  icon: icon.png
 spec:
   server:
     url: "https://mcp.riverside.com/mcp"

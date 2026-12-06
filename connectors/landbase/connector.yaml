@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: landbase
   name: "Landbase"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Landbase MCP server: agents use your Landbase account with your own permissions."
     pl: "Oficjalny serwer MCP Landbase: agenci korzystają z Twojego konta Landbase z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://landbase.com"
   homepage: "https://landbase.com"
   category: sales
+  icon: icon.png
 spec:
   server:
     url: "https://mcp.landbase.com/mcp"

@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: outreach
   name: "Outreach"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Outreach MCP server: agents use your Outreach account with your own permissions."
     pl: "Oficjalny serwer MCP Outreach: agenci korzystają z Twojego konta Outreach z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://support.outreach.io/hc/en-us/articles/46370115253403-Outreach-MCP-Server"
   homepage: "https://outreach.io"
   category: sales
+  icon: icon.png
 spec:
   server:
     url: "https://api.outreach.io/mcp"

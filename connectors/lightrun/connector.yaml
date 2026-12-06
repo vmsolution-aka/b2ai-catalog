@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: lightrun
   name: "Lightrun"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Lightrun MCP server: agents use your Lightrun account with your own permissions."
     pl: "Oficjalny serwer MCP Lightrun: agenci korzystają z Twojego konta Lightrun z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://lightrun.com"
   homepage: "https://lightrun.com"
   category: developer-tools
+  icon: icon.png
 spec:
   server:
     url: "https://app.lightrun.com/mcp"

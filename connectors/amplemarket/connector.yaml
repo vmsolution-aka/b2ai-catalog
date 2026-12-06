@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: amplemarket
   name: "Amplemarket"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Amplemarket MCP server: agents use your Amplemarket account with your own permissions."
     pl: "Oficjalny serwer MCP Amplemarket: agenci korzystają z Twojego konta Amplemarket z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://amplemarket.com"
   homepage: "https://amplemarket.com"
   category: sales
+  icon: icon.png
 spec:
   server:
     url: "https://mcp.amplemarket.com/mcp"

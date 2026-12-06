@@ -32,7 +32,7 @@ env:
   # extension may name (B2AI_MCP_SERVERS / B2AI_MCP_TOOLS are set in the image, so the run below
   # passes none). An extension that needs a newer platform waits for an image built from that
   # platform commit. Bump deliberately, by digest.
-  VERIFIER_IMAGE: ghcr.io/vmsolution-aka/b2ai-catalog-verifier:sha-73a0a9d@sha256:ab75582afe61fd4b9dabb17dc3d57194673d89998666900db722a5d427d6b25d
+  VERIFIER_IMAGE: ghcr.io/vmsolution-aka/b2ai-catalog-verifier:sha-2cff0d9@sha256:f1cc75f0e3fa4aa6449909f738ed3cf25e23c369a5d9e43427145cb071be1da4
 
 jobs:
   l1:

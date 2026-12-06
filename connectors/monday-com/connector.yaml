@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: monday-com
   name: "Monday.com"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Monday.com MCP server: agents use your Monday.com account with your own permissions."
     pl: "Oficjalny serwer MCP Monday.com: agenci korzystają z Twojego konta Monday.com z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://monday.com"
   homepage: "https://monday.com"
   category: sales
+  icon: icon.png
 spec:
   server:
     url: "https://mcp.monday.com/mcp"

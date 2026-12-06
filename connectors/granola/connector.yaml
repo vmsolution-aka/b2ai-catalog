@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: granola
   name: "Granola"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Granola MCP server: agents use your Granola account with your own permissions."
     pl: "Oficjalny serwer MCP Granola: agenci korzystają z Twojego konta Granola z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://docs.granola.ai/help-center/sharing/integrations/mcp"
   homepage: "https://granola.ai"
   category: productivity
+  icon: icon.png
 spec:
   server:
     url: "https://mcp.granola.ai/mcp"

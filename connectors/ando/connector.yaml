@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: ando
   name: "Ando"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Ando MCP server: agents use your Ando account with your own permissions."
     pl: "Oficjalny serwer MCP Ando: agenci korzystają z Twojego konta Ando z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://ando.so"
   homepage: "https://ando.so"
   category: inbox-collaboration
+  icon: icon.png
 spec:
   server:
     url: "https://mcp.ando.so/mcp"

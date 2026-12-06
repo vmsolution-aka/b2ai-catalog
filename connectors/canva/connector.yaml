@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: canva
   name: "Canva"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Canva MCP server: agents use your Canva account with your own permissions."
     pl: "Oficjalny serwer MCP Canva: agenci korzystają z Twojego konta Canva z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://canva.com"
   homepage: "https://canva.com"
   category: design
+  icon: icon.png
 spec:
   server:
     url: "https://mcp.canva.com/mcp"

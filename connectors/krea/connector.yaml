@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: krea
   name: "Krea"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Krea MCP server: agents use your Krea account with your own permissions."
     pl: "Oficjalny serwer MCP Krea: agenci korzystają z Twojego konta Krea z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://www.krea.ai/docs/developers/mcp"
   homepage: "https://krea.ai"
   category: design
+  icon: icon.png
 spec:
   server:
     url: "https://api.krea.ai/mcp"

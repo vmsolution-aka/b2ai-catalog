@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: zoominfo
   name: "ZoomInfo"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official ZoomInfo MCP server: agents use your ZoomInfo account with your own permissions."
     pl: "Oficjalny serwer MCP ZoomInfo: agenci korzystają z Twojego konta ZoomInfo z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://zoominfo.com"
   homepage: "https://zoominfo.com"
   category: sales
+  icon: icon.png
 spec:
   server:
     url: "https://mcp.zoominfo.com/mcp"

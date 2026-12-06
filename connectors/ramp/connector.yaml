@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: ramp
   name: "Ramp"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Ramp MCP server: agents use your Ramp account with your own permissions."
     pl: "Oficjalny serwer MCP Ramp: agenci korzystają z Twojego konta Ramp z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://ramp.com"
   homepage: "https://ramp.com"
   category: finance-legal
+  icon: icon.png
 spec:
   server:
     url: "https://mcp.ramp.com/mcp"
