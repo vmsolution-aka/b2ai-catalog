@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: apify
   name: "Apify"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Apify MCP server: agents use your Apify account with your own permissions."
     pl: "Oficjalny serwer MCP Apify: agenci korzystają z Twojego konta Apify z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://apify.com"
   homepage: "https://apify.com"
   category: research
+  icon: icon.svg
 spec:
   server:
     url: "https://mcp.apify.com"

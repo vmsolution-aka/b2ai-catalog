@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: lusha
   name: "Lusha"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Lusha MCP server: agents use your Lusha account with your own permissions."
     pl: "Oficjalny serwer MCP Lusha: agenci korzystają z Twojego konta Lusha z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://lusha.com"
   homepage: "https://lusha.com"
   category: sales
+  icon: icon.svg
 spec:
   server:
     url: "https://mcp.lusha.com"

@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: extend
   name: "Extend"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Extend MCP server: agents use your Extend account with your own permissions."
     pl: "Oficjalny serwer MCP Extend: agenci korzystają z Twojego konta Extend z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://extend.ai"
   homepage: "https://extend.ai"
   category: productivity
+  icon: icon.svg
 spec:
   server:
     url: "https://mcp.extend.ai/mcp"

@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: bulkpublish
   name: "BulkPublish"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official BulkPublish MCP server: agents use your BulkPublish account with your own permissions."
     pl: "Oficjalny serwer MCP BulkPublish: agenci korzystają z Twojego konta BulkPublish z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://bulkpublish.com"
   homepage: "https://bulkpublish.com"
   category: marketing
+  icon: icon.svg
 spec:
   server:
     url: "https://mcp.bulkpublish.com/mcp"

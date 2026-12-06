@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: neon-postgres
   name: "Neon Postgres"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Neon Postgres MCP server: agents use your Neon Postgres account with your own permissions."
     pl: "Oficjalny serwer MCP Neon Postgres: agenci korzystają z Twojego konta Neon Postgres z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://neon.tech"
   homepage: "https://neon.tech"
   category: developer-tools
+  icon: icon.svg
 spec:
   server:
     url: "https://mcp.neon.tech/mcp"

@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: tana
   name: "Tana"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Tana MCP server: agents use your Tana account with your own permissions."
     pl: "Oficjalny serwer MCP Tana: agenci korzystają z Twojego konta Tana z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://tana.inc/docs/local-api-mcp"
   homepage: "https://tana.inc"
   category: productivity
+  icon: icon.svg
 spec:
   server:
     url: "https://app.tana.inc/mcp"

@@ -1,0 +1,428 @@
+[
+ {
+  "id": "amplitude",
+  "kind": "vendor site icon",
+  "source": "https://app.amplitude.com/static/favicon.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "apify",
+  "kind": "vendor site icon",
+  "source": "https://apify.com/icon0.svg?icon0.0z-sy_vfu_0k9.svg?dpl=87f1770709",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "artie",
+  "kind": "vendor site icon",
+  "source": "https://www.artie.com/favicon.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "atlan",
+  "kind": "vendor site icon",
+  "source": "https://atlan.com/favicon.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "attio",
+  "kind": "vendor site icon",
+  "source": "https://docs.attio.com/favicon.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "basedash",
+  "kind": "vendor site icon",
+  "source": "https://www.basedash.com/safari-pinned-tab.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "bright-data",
+  "kind": "vendor site icon",
+  "source": "https://docs.brightdata.com/favicon.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "browserless",
+  "kind": "vendor site icon",
+  "source": "https://docs.browserless.io/img/logo.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "bulkpublish",
+  "kind": "vendor site icon",
+  "source": "https://www.bulkpublish.com/favicon.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "cartesia",
+  "kind": "vendor site icon",
+  "source": "https://www.cartesia.ai/favicon.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "celigo",
+  "kind": "vendor site icon",
+  "source": "https://www.celigo.com/favicon.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "clarify",
+  "kind": "vendor site icon",
+  "source": "https://app.clarify.ai/images/favicon.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "close",
+  "kind": "vendor site icon",
+  "source": "https://app.close.com/icon.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "cockroachdb",
+  "kind": "vendor site icon",
+  "source": "https://cockroachlabs.cloud/assets/images/logos/symbol-black.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "composio",
+  "kind": "vendor site icon",
+  "source": "https://composio.dev/favicon.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "contracko",
+  "kind": "vendor site icon",
+  "source": "https://app.contracko.com/favicon/favicon.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; style rules inlined / DOCTYPE or metadata dropped, artwork untouched"
+ },
+ {
+  "id": "craft",
+  "kind": "vendor brand kit",
+  "source": "https://www.craft.do/images/craft-logo-pack/SVG/craft_logo_black.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "crossmint",
+  "kind": "vendor brand kit",
+  "source": "https://www.crossmint.com/v16/brand/mark/crossmint-mark-gradient.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "customer-io",
+  "kind": "vendor site icon",
+  "source": "https://customer.io/favicon.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "descript",
+  "kind": "vendor site icon",
+  "source": "https://static-cdn.descript.com/web/icons/favicon.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "easyship",
+  "kind": "vendor site icon",
+  "source": "https://www.easyship.com/favicon.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "engine",
+  "kind": "vendor site icon",
+  "source": "https://engine.com/images/logo.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "extend",
+  "kind": "vendor site icon",
+  "source": "https://www.extend.ai/favicon.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; style rules inlined / DOCTYPE or metadata dropped, artwork untouched"
+ },
+ {
+  "id": "fal",
+  "kind": "vendor site icon",
+  "source": "https://fal.ai/docs/favicon.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "falconer",
+  "kind": "vendor site icon",
+  "source": "https://falconer.com/favicon.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; style rules inlined / DOCTYPE or metadata dropped, artwork untouched"
+ },
+ {
+  "id": "flexport",
+  "kind": "vendor site icon",
+  "source": "https://www.flexport.com/favicon.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; style rules inlined / DOCTYPE or metadata dropped, artwork untouched"
+ },
+ {
+  "id": "folk",
+  "kind": "vendor site icon",
+  "source": "https://app.folk.app/favicon.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; style rules inlined / DOCTYPE or metadata dropped, artwork untouched"
+ },
+ {
+  "id": "fullenrich",
+  "kind": "vendor site icon",
+  "source": "https://fullenrich.com/_app/immutable/assets/favicon.qhQ-VE9A.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "githits",
+  "kind": "vendor site icon",
+  "source": "https://app.githits.com/favicon.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; style rules inlined / DOCTYPE or metadata dropped, artwork untouched"
+ },
+ {
+  "id": "gong",
+  "kind": "vendor site icon",
+  "source": "https://www.gong.io:443/marketing-assets/favicon.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "graphify",
+  "kind": "vendor site icon",
+  "source": "https://graphify.com/icon.svg?icon.32tacy6muezme.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "guru",
+  "kind": "vendor site icon",
+  "source": "https://assets-global.website-files.com/5d8d029013ffd80bbb91320d/5ef1f340d1a59cdf49926d8e_Guru%20logo.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; style rules inlined / DOCTYPE or metadata dropped, artwork untouched"
+ },
+ {
+  "id": "heptabase",
+  "kind": "vendor site icon",
+  "source": "https://app.heptabase.com/safari-pinned-tab.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; style rules inlined / DOCTYPE or metadata dropped, artwork untouched"
+ },
+ {
+  "id": "hex",
+  "kind": "vendor site icon",
+  "source": "https://hex.tech/favicon.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "invideo",
+  "kind": "vendor site icon",
+  "source": "https://invideo.io/favicon.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "jam",
+  "kind": "vendor site icon",
+  "source": "https://framerusercontent.com/images/3zAY5a6TukbdTWkNAkTDO1Yqpc.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "knock",
+  "kind": "vendor site icon",
+  "source": "https://knock.app/favicon/favicon-dark.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "lemlist",
+  "kind": "vendor site icon",
+  "source": "https://web-assets.lemlist.com/lemlist/brand/lemlist_symbol.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "listen-labs",
+  "kind": "vendor site icon",
+  "source": "https://docs.listenlabs.com/icon.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "lovable",
+  "kind": "vendor site icon",
+  "source": "https://lovable.dev/favicon.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "lusha",
+  "kind": "vendor site icon",
+  "source": "https://www.lusha.com/wp-content/uploads/2026/08/lusha_icon.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "mailerlite",
+  "kind": "vendor site icon",
+  "source": "https://www.mailerlite.com/site/themes/new/img/favicons/safari-pinned-tab.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; style rules inlined / DOCTYPE or metadata dropped, artwork untouched"
+ },
+ {
+  "id": "manufact",
+  "kind": "vendor site icon",
+  "source": "https://docs.manufact.com/icon.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "mem",
+  "kind": "vendor site icon",
+  "source": "https://mem.ai/logo.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "mercury",
+  "kind": "vendor site icon",
+  "source": "https://mercury.com/icon.svg?icon.2sq_8nnp61c03.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; style rules inlined / DOCTYPE or metadata dropped, artwork untouched"
+ },
+ {
+  "id": "mobbin",
+  "kind": "vendor site icon",
+  "source": "https://mobbin.com/mobbin-marketing-pages/images/favicon.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "monaco",
+  "kind": "vendor site icon",
+  "source": "https://www.monaco.com/global/logo-mark-square.svg?dpl=dpl_5iKhexfv2X6vpHzmmzDAuDnx5iwp",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "mux",
+  "kind": "vendor site icon",
+  "source": "https://www.mux.com/icon-pwu6ef.svg?icon.302p-5ql3kvw_.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "neon-postgres",
+  "kind": "vendor brand kit",
+  "source": "https://neon.com/brand/neon-logomark-light-color.svg?updated=2026-06-03&dpl=dpl_8UHvJgjt7xWqGSPJCfqanXZez55A",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "pendo",
+  "kind": "vendor site icon",
+  "source": "https://www.pendo.io:443/icon.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "perspective-ai",
+  "kind": "vendor site icon",
+  "source": "https://getperspective.ai/icon.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "port",
+  "kind": "vendor site icon",
+  "source": "https://cdn.prod.website-files.com/622996415264e2107087774c/65f7539b76116e14d602f334_Favicon%20256.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "profound",
+  "kind": "vendor site icon",
+  "source": "https://static.tryprofound.com/favicons/v1/production/light.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "publer",
+  "kind": "vendor site icon",
+  "source": "https://framerusercontent.com/images/FP0i76pgHy0QTbs3OHN9St0xUw.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; style rules inlined / DOCTYPE or metadata dropped, artwork untouched"
+ },
+ {
+  "id": "quo",
+  "kind": "vendor site icon",
+  "source": "https://www.quo.com/docs/favicon.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "scalable-capital",
+  "kind": "vendor site icon",
+  "source": "https://de.scalable.capital/icon.svg?icon.2t3yg8dtjrpqz.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "slash",
+  "kind": "vendor site icon",
+  "source": "https://www.slash.com/images/logo.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "speko",
+  "kind": "vendor site icon",
+  "source": "https://speko.com/icon.svg?icon.1h02y5pt3u61v.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "statsig",
+  "kind": "vendor site icon",
+  "source": "https://statsig.com/images/favicons/favicon.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "superhuman-mail",
+  "kind": "vendor site icon",
+  "source": "https://superhumanstatic.com/super-funnel/main/public/images/v4/favicons/superhuman-icon.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; style rules inlined / DOCTYPE or metadata dropped, artwork untouched"
+ },
+ {
+  "id": "supermemory",
+  "kind": "vendor site icon",
+  "source": "https://supermemory.ai/favicon.svg?v=2",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "tana",
+  "kind": "vendor site icon",
+  "source": "https://tana.inc/logo/tana-symbol-mono-lightbg-tightcrop.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "tavily",
+  "kind": "vendor site icon",
+  "source": "https://www.tavily.com/icon.svg?icon.0v6b1ltlljvdd.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "tinyfish",
+  "kind": "vendor site icon",
+  "source": "https://docs.tinyfish.ai/favicon.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "tuist",
+  "kind": "vendor site icon",
+  "source": "https://tuist.dev/favicon-dd2b9f98ca005db15b521dd867114fcb.svg?vsn=d",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "upstash-redis",
+  "kind": "vendor brand kit",
+  "source": "https://upstash.com/logo/upstash-icon-dark-bg.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "wordpress-com",
+  "kind": "vendor brand kit",
+  "source": "https://s1.wp.com/wp-content/themes/h4/assets/press/brand-kits/SVG/WPCOM-Dark-Logomark.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "workos",
+  "kind": "vendor site icon",
+  "source": "https://dotcom.workos.com/favicon.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "writer",
+  "kind": "vendor site icon",
+  "source": "https://app.writer.com/assets/favicon.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "you-com",
+  "kind": "vendor site icon",
+  "source": "https://you.com/icon.svg?icon.1r1kw8cf43bjt.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
+  "id": "zernio",
+  "kind": "vendor site icon",
+  "source": "https://zernio.com/icon.svg?v=4",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ }
+]

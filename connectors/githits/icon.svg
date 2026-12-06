@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:i="http://ns.adobe.com/AdobeIllustrator/10.0/" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1024 1024">
+  <!-- Generator: Adobe Illustrator 30.0.0, SVG Export Plug-In . SVG Version: 2.1.1 Build 123)  -->
+  <defs>
+    <linearGradient id="linear-gradient" x1="82" y1="992.9" x2="989.5" y2="-22.1" gradientTransform="translate(0 1024) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset=".3" stop-color="#ff4fae"/>
+      <stop offset="1" stop-color="#ff872f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#linear-gradient)"/>
+  <g>
+    <path d="M835.4,496.2h-182v-197.6h-90.6v440.1h90.6v-155.2h182v155.2h90.6v-440.1h-90.6v197.6Z" fill="#fff"/>
+    <path d="M402.3,583.6h-97.2v-87h195.8s4.4,15.6,4,43.9c-1.1,110.9-91.7,201.2-202.7,201.9h-1.8c-130.9,0-236-109.1-230.2-241.4,5.4-116.7,99.3-211.7,216.1-219,76.1-4.4,145,27.9,190,81.2l-62.4,62.4c-27.9-36.6-73.6-59.5-124.3-55.8-70.3,5.1-126.9,62-132,132.3-5.8,83.4,60.2,153,142.5,153s101.5-71.4,101.5-71.4h.7Z" fill="#fff"/>
+  </g>
+  
+</svg>

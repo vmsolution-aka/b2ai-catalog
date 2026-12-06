@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: mobbin
   name: "Mobbin"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Mobbin MCP server: agents use your Mobbin account with your own permissions."
     pl: "Oficjalny serwer MCP Mobbin: agenci korzystają z Twojego konta Mobbin z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://mobbin.com"
   homepage: "https://mobbin.com"
   category: design
+  icon: icon.svg
 spec:
   server:
     url: "https://api.mobbin.com/mcp"

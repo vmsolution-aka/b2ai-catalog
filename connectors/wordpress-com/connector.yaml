@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: wordpress-com
   name: "WordPress.com"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official WordPress.com MCP server: agents use your WordPress.com account with your own permissions."
     pl: "Oficjalny serwer MCP WordPress.com: agenci korzystają z Twojego konta WordPress.com z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://wordpress.com"
   homepage: "https://wordpress.com"
   category: design
+  icon: icon.svg
 spec:
   server:
     url: "https://public-api.wordpress.com/wpcom/v2/mcp/v1"
