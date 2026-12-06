@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: mux
   name: "Mux"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Mux MCP server: agents use your Mux account with your own permissions."
     pl: "Oficjalny serwer MCP Mux: agenci korzystają z Twojego konta Mux z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://mux.com"
   homepage: "https://mux.com"
   category: developer-tools
+  icon: icon.svg
 spec:
   server:
     url: "https://mcp.mux.com"

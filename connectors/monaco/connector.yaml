@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: monaco
   name: "Monaco"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Monaco MCP server: agents use your Monaco account with your own permissions."
     pl: "Oficjalny serwer MCP Monaco: agenci korzystają z Twojego konta Monaco z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://monaco.com"
   homepage: "https://monaco.com"
   category: sales
+  icon: icon.svg
 spec:
   server:
     url: "https://mcp.monaco.com/mcp"

@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: port
   name: "Port"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Port MCP server: agents use your Port account with your own permissions."
     pl: "Oficjalny serwer MCP Port: agenci korzystają z Twojego konta Port z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://port.io"
   homepage: "https://port.io"
   category: developer-tools
+  icon: icon.svg
 spec:
   server:
     url: "https://mcp.port.io/v1"

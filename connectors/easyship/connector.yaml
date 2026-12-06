@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: easyship
   name: "Easyship"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Easyship MCP server: agents use your Easyship account with your own permissions."
     pl: "Oficjalny serwer MCP Easyship: agenci korzystają z Twojego konta Easyship z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://easyship.com"
   homepage: "https://easyship.com"
   category: business-operations
+  icon: icon.svg
 spec:
   server:
     url: "https://mcp.easyship.com/mcp"

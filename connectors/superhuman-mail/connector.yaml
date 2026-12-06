@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: superhuman-mail
   name: "Superhuman Mail"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Superhuman Mail MCP server: agents use your Superhuman Mail account with your own permissions."
     pl: "Oficjalny serwer MCP Superhuman Mail: agenci korzystają z Twojego konta Superhuman Mail z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://superhuman.com"
   homepage: "https://superhuman.com"
   category: inbox-collaboration
+  icon: icon.svg
 spec:
   server:
     url: "https://mcp.mail.superhuman.com/mcp"

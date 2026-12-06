@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: supermemory
   name: "Supermemory"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Supermemory MCP server: agents use your Supermemory account with your own permissions."
     pl: "Oficjalny serwer MCP Supermemory: agenci korzystają z Twojego konta Supermemory z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://supermemory.ai"
   homepage: "https://supermemory.ai"
   category: developer-tools
+  icon: icon.svg
 spec:
   server:
     url: "https://mcp.supermemory.ai/mcp"

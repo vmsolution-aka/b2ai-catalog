@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: tinyfish
   name: "TinyFish"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official TinyFish MCP server: agents use your TinyFish account with your own permissions."
     pl: "Oficjalny serwer MCP TinyFish: agenci korzystają z Twojego konta TinyFish z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://tinyfish.ai"
   homepage: "https://tinyfish.ai"
   category: research
+  icon: icon.svg
 spec:
   server:
     url: "https://agent.tinyfish.ai/mcp"

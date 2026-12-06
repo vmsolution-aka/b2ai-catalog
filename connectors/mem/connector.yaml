@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: mem
   name: "Mem"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Mem MCP server: agents use your Mem account with your own permissions."
     pl: "Oficjalny serwer MCP Mem: agenci korzystają z Twojego konta Mem z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://mem.ai"
   homepage: "https://mem.ai"
   category: productivity
+  icon: icon.svg
 spec:
   server:
     url: "https://mcp.mem.ai/mcp"

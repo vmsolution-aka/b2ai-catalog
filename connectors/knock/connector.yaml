@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: knock
   name: "Knock"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Knock MCP server: agents use your Knock account with your own permissions."
     pl: "Oficjalny serwer MCP Knock: agenci korzystają z Twojego konta Knock z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://knock.app"
   homepage: "https://knock.app"
   category: developer-tools
+  icon: icon.svg
 spec:
   server:
     url: "https://mcp.knock.app/mcp"

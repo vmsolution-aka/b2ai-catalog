@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: descript
   name: "Descript"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Descript MCP server: agents use your Descript account with your own permissions."
     pl: "Oficjalny serwer MCP Descript: agenci korzystają z Twojego konta Descript z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://descript.com"
   homepage: "https://descript.com"
   category: design
+  icon: icon.svg
 spec:
   server:
     url: "https://api.descript.com/v2/mcp"

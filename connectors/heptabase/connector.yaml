@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: heptabase
   name: "Heptabase"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Heptabase MCP server: agents use your Heptabase account with your own permissions."
     pl: "Oficjalny serwer MCP Heptabase: agenci korzystają z Twojego konta Heptabase z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://heptabase.com"
   homepage: "https://heptabase.com"
   category: productivity
+  icon: icon.svg
 spec:
   server:
     url: "https://api.heptabase.com/mcp"

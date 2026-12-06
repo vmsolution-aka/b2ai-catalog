@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: publer
   name: "Publer"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Publer MCP server: agents use your Publer account with your own permissions."
     pl: "Oficjalny serwer MCP Publer: agenci korzystają z Twojego konta Publer z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://publer.com/help/en/article/how-to-set-up-and-use-publers-mcp-server-14orlq0"
   homepage: "https://publer.com"
   category: marketing
+  icon: icon.svg
 spec:
   server:
     url: "https://mcp.publer.com"

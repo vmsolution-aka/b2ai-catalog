@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: cockroachdb
   name: "CockroachDB"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official CockroachDB MCP server: agents use your CockroachDB account with your own permissions."
     pl: "Oficjalny serwer MCP CockroachDB: agenci korzystają z Twojego konta CockroachDB z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://cockroachlabs.cloud"
   homepage: "https://cockroachlabs.cloud"
   category: developer-tools
+  icon: icon.svg
 spec:
   server:
     url: "https://cockroachlabs.cloud/mcp"

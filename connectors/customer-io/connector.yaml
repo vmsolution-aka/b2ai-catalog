@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: customer-io
   name: "Customer.io"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Customer.io MCP server: agents use your Customer.io account with your own permissions."
     pl: "Oficjalny serwer MCP Customer.io: agenci korzystają z Twojego konta Customer.io z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://customer.io"
   homepage: "https://customer.io"
   category: marketing
+  icon: icon.svg
 spec:
   server:
     url: "https://mcp.customer.io/mcp"

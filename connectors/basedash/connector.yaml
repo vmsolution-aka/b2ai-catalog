@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: basedash
   name: "Basedash"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Basedash MCP server: agents use your Basedash account with your own permissions."
     pl: "Oficjalny serwer MCP Basedash: agenci korzystają z Twojego konta Basedash z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://www.basedash.com/docs/features/mcp-server.md"
   homepage: "https://basedash.com"
   category: data-analytics
+  icon: icon.svg
 spec:
   server:
     url: "https://charts.basedash.com/api/public/mcp"

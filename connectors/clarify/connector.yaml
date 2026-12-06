@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: clarify
   name: "Clarify"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Clarify MCP server: agents use your Clarify account with your own permissions."
     pl: "Oficjalny serwer MCP Clarify: agenci korzystają z Twojego konta Clarify z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://clarify.ai"
   homepage: "https://clarify.ai"
   category: sales
+  icon: icon.svg
 spec:
   server:
     url: "https://api.clarify.ai/mcp"

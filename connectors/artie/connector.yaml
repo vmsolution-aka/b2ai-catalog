@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: artie
   name: "Artie"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Artie MCP server: agents use your Artie account with your own permissions."
     pl: "Oficjalny serwer MCP Artie: agenci korzystają z Twojego konta Artie z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://artie.com"
   homepage: "https://artie.com"
   category: data-analytics
+  icon: icon.svg
 spec:
   server:
     url: "https://mcp.artie.com/mcp"

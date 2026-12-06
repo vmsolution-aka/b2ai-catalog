@@ -29,7 +29,7 @@ def main() -> int:
         cid = icon.parent.name
         if cid in vendor:
             v = vendor[cid]
-            rows.append((cid, "vendor press kit", v["source"], v["licence"]))
+            rows.append((cid, v.get("kind", "vendor press kit"), v["source"], v["licence"]))
         elif cid in simple:
             s = simple[cid]
             rows.append((cid, f"Simple Icons {version} (`{s['slug']}`, #{s['hex']})",
@@ -46,7 +46,7 @@ def main() -> int:
         "Every `connectors/<id>/icon.svg` is the vendor's own mark, shown only to identify the",
         "vendor's integration (nominative use). It is never recoloured beyond what is stated here;",
         "a connector without an icon file is drawn as a monogram tile. Source order: the vendor's",
-        "press-kit SVG, then [Simple Icons](https://simpleicons.org) (CC0 artwork, pinned npm",
+        "press-kit SVG, then the vendor's own site icon (SVG favicon, only when it passes the icon sanitiser), then [Simple Icons](https://simpleicons.org) (CC0 artwork, pinned npm",
         f"release `simple-icons@{version}`; the fill is the brand colour from its metadata, the paths",
         "are untouched), then no icon. Trademarks and logos are the property of their owners; their",
         "inclusion implies no endorsement. Regenerate with `scripts/gen_connectors.py` and",
