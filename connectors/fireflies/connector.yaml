@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: fireflies
   name: "Fireflies"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Fireflies MCP server: agents use your Fireflies account with your own permissions."
     pl: "Oficjalny serwer MCP Fireflies: agenci korzystają z Twojego konta Fireflies z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://fireflies.ai"
   homepage: "https://fireflies.ai"
   category: productivity
+  icon: icon.png
 spec:
   server:
     url: "https://api.fireflies.ai/mcp"

@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: streak
   name: "Streak"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Streak MCP server: agents use your Streak account with your own permissions."
     pl: "Oficjalny serwer MCP Streak: agenci korzystają z Twojego konta Streak z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://support.streak.com/en/articles/13931874-connect-streak-to-ai-tools-via-mcp"
   homepage: "https://streak.com"
   category: sales
+  icon: icon.png
 spec:
   server:
     url: "https://api.streak.com/mcp"

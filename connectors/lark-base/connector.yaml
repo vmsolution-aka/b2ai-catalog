@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: lark-base
   name: "Lark Base"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Lark Base MCP server: agents use your Lark Base account with your own permissions."
     pl: "Oficjalny serwer MCP Lark Base: agenci korzystają z Twojego konta Lark Base z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://larksuite.com"
   homepage: "https://larksuite.com"
   category: productivity
+  icon: icon.png
 spec:
   server:
     url: "https://mcp.larksuite.com/mcp"

@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: runway
   name: "Runway"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Runway MCP server: agents use your Runway account with your own permissions."
     pl: "Oficjalny serwer MCP Runway: agenci korzystają z Twojego konta Runway z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://runwayml.com"
   homepage: "https://runwayml.com"
   category: design
+  icon: icon.png
 spec:
   server:
     url: "https://mcp.runwayml.com/mcp"

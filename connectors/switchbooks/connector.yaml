@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: switchbooks
   name: "Switchbooks"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Switchbooks MCP server: agents use your Switchbooks account with your own permissions."
     pl: "Oficjalny serwer MCP Switchbooks: agenci korzystają z Twojego konta Switchbooks z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://switchbooks.ai"
   homepage: "https://switchbooks.ai"
   category: finance-legal
+  icon: icon.png
 spec:
   server:
     url: "https://app.switchbooks.ai/api/mcp"

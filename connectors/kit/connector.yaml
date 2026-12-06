@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: kit
   name: "Kit"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Kit MCP server: agents use your Kit account with your own permissions."
     pl: "Oficjalny serwer MCP Kit: agenci korzystają z Twojego konta Kit z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://developers.kit.com/mcp/kit-mcp"
   homepage: "https://kit.com"
   category: marketing
+  icon: icon.png
 spec:
   server:
     url: "https://app.kit.com/mcp"

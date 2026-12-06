@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: ashby
   name: "Ashby"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Ashby MCP server: agents use your Ashby account with your own permissions."
     pl: "Oficjalny serwer MCP Ashby: agenci korzystają z Twojego konta Ashby z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://docs.ashbyhq.com/mcp"
   homepage: "https://ashbyhq.com"
   category: business-operations
+  icon: icon.png
 spec:
   server:
     url: "https://mcp.ashbyhq.com/mcp/v1"

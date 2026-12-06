@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: harmonic
   name: "Harmonic"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Harmonic MCP server: agents use your Harmonic account with your own permissions."
     pl: "Oficjalny serwer MCP Harmonic: agenci korzystają z Twojego konta Harmonic z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://harmonic.ai"
   homepage: "https://harmonic.ai"
   category: research
+  icon: icon.png
 spec:
   server:
     url: "https://mcp.api.harmonic.ai"

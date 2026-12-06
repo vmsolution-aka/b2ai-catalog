@@ -25,7 +25,9 @@ def main() -> int:
     vendor_file = DATA / "icons-vendor.json"
     vendor = {i["id"]: i for i in json.loads(vendor_file.read_text())} if vendor_file.exists() else {}
     rows, missing = [], []
-    for icon in sorted((ROOT / "connectors").glob("*/icon.svg")):
+    for icon in sorted(
+        [*(ROOT / "connectors").glob("*/icon.svg"), *(ROOT / "connectors").glob("*/icon.png")]
+    ):
         cid = icon.parent.name
         if cid in vendor:
             v = vendor[cid]
@@ -38,17 +40,18 @@ def main() -> int:
         else:
             missing.append(cid)
     if missing:
-        print("icon.svg without a recorded source: " + ", ".join(missing), file=sys.stderr)
+        print("icon file without a recorded source: " + ", ".join(missing), file=sys.stderr)
         return 1
     out = [
         "# Connector icons",
         "",
-        "Every `connectors/<id>/icon.svg` is the vendor's own mark, shown only to identify the",
+        "Every `connectors/<id>/icon.svg` or `icon.png` is the vendor's own mark, shown only to identify the",
         "vendor's integration (nominative use). It is never recoloured beyond what is stated here;",
         "a connector without an icon file is drawn as a monogram tile. Source order: the vendor's",
         "press-kit SVG, then the vendor's own site icon (SVG favicon, only when it passes the icon sanitiser), then [Simple Icons](https://simpleicons.org) (CC0 artwork, pinned npm",
         f"release `simple-icons@{version}`; the fill is the brand colour from its metadata, the paths",
-        "are untouched), then no icon. Trademarks and logos are the property of their owners; their",
+        "are untouched), then, where the vendor publishes only raster icons, the vendor's own site icon as a PNG (apple-touch-icon or the largest icon the page declares, at least 96 px;",
+        "normalised to a square, at most 512 px and 64 KiB, metadata dropped, pixels otherwise untouched; placed by hand and listed in `scripts/data/icons-vendor.json`), then no icon. Trademarks and logos are the property of their owners; their",
         "inclusion implies no endorsement. Regenerate with `scripts/gen_connectors.py` and",
         "`scripts/icons_md.py`.",
         "",

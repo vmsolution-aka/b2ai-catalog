@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: datagrout
   name: "DataGrout"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official DataGrout MCP server: agents use your DataGrout account with your own permissions."
     pl: "Oficjalny serwer MCP DataGrout: agenci korzystają z Twojego konta DataGrout z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://datagrout.ai"
   homepage: "https://datagrout.ai"
   category: productivity
+  icon: icon.png
 spec:
   server:
     url: "https://gateway.datagrout.ai/connect"

@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: vantage
   name: "Vantage"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Vantage MCP server: agents use your Vantage account with your own permissions."
     pl: "Oficjalny serwer MCP Vantage: agenci korzystają z Twojego konta Vantage z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://vantage.sh"
   homepage: "https://vantage.sh"
   category: developer-tools
+  icon: icon.png
 spec:
   server:
     url: "https://mcp.vantage.sh/mcp"

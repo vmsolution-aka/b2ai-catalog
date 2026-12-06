@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: metricool
   name: "Metricool"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Metricool MCP server: agents use your Metricool account with your own permissions."
     pl: "Oficjalny serwer MCP Metricool: agenci korzystają z Twojego konta Metricool z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://metricool.com"
   homepage: "https://metricool.com"
   category: marketing
+  icon: icon.png
 spec:
   server:
     url: "https://ai.metricool.com/mcp"

@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: jetpost
   name: "Jetpost"
-  version: 1.0.0
+  version: 1.0.1
   description:
     en: "Official Jetpost MCP server: agents use your Jetpost account with your own permissions."
     pl: "Oficjalny serwer MCP Jetpost: agenci korzystają z Twojego konta Jetpost z Twoimi uprawnieniami."
@@ -11,6 +11,7 @@ metadata:
   docs_url: "https://jetpost.com"
   homepage: "https://jetpost.com"
   category: inbox-collaboration
+  icon: icon.png
 spec:
   server:
     url: "https://www.jetpost.com/mcp"
