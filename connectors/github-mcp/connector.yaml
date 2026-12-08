@@ -3,7 +3,7 @@ kind: McpConnector
 metadata:
   id: github-mcp
   name: GitHub
-  version: 1.0.0
+  version: 1.1.0
   description:
     en: "GitHub's official hosted MCP server: repositories, issues, pull requests, Actions and more, as the GitHub user who logs in."
     pl: "Oficjalny hostowany serwer MCP GitHub: repozytoria, issues, pull requesty, Actions i więcej, jako zalogowany użytkownik GitHub."
@@ -14,7 +14,7 @@ metadata:
   icon: icon.svg
 spec:
   server:
-    url: https://api.githubcopilot.com/mcp/
+    url: https://api.githubcopilot.com/mcp/x/all
   auth:
     modes: [oauth, bearer]
     oauth:
