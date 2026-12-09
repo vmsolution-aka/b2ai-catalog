@@ -7,7 +7,7 @@ metadata:
     breaks high-level goals into team-scoped work packages, dispatches them to managers and aggregates
     their reports into one executive summary.
   icon: target
-  version: 1.1.0
+  version: 1.1.1
   authors:
   - name: b2ai
   license: Apache-2.0
@@ -65,6 +65,7 @@ spec:
       required:
       - packages
     risk_level: none
+    action_kind: internal
   - id: coo.dispatch_to_managers
     description: Forward a team-scoped work package to the matching manager (e.g. tech-lead, infra, product-manager
       — whichever managers are in the routing table) and track the dispatch for later aggregation.
@@ -88,6 +89,7 @@ spec:
       required:
       - dispatched
     risk_level: low
+    action_kind: internal
   - id: coo.aggregate_status
     description: Collect REPORTs from managers, deduplicate, surface blockers, write an executive summary
       back to the user.
@@ -112,6 +114,7 @@ spec:
       required:
       - summary
     risk_level: none
+    action_kind: read
   - id: coo.prioritize_backlog
     description: Order pending initiatives by impact, dependency, and capacity across divisions. Used
       at start of week / sprint.
@@ -141,3 +144,4 @@ spec:
       required:
       - ordered
     risk_level: none
+    action_kind: internal

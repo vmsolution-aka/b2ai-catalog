@@ -6,7 +6,7 @@ metadata:
   description: Personal finance specialist — bills, budget, expenses, payments, investments. Read-only
     by default; payments require approval.
   icon: wallet
-  version: 1.1.0
+  version: 1.1.1
   authors:
   - name: b2ai
   license: Apache-2.0
@@ -52,6 +52,7 @@ spec:
       required:
       - transactions
     risk_level: low
+    action_kind: read
   - id: finance.budget_status
     description: Current spend vs planned for a period.
     inputs:
@@ -81,6 +82,7 @@ spec:
       - planned
       - variance
     risk_level: none
+    action_kind: read
   - id: finance.categorize
     description: Classify a single transaction (groceries, utilities, entertainment, ...).
     inputs:
@@ -104,6 +106,7 @@ spec:
       required:
       - category
     risk_level: low
+    action_kind: internal
   - id: finance.list_bills
     description: Upcoming bills due in a window.
     inputs:
@@ -125,6 +128,7 @@ spec:
       required:
       - bills
     risk_level: low
+    action_kind: read
   - id: finance.log_expense
     description: Record an expense manually (no payment, just bookkeeping).
     inputs:
@@ -154,6 +158,7 @@ spec:
       required:
       - expense_id
     risk_level: low
+    action_kind: internal
   - id: finance.pay_bill
     description: Execute a bill payment (irreversible). Requires user approval.
     inputs:
@@ -186,6 +191,7 @@ spec:
       - tx_id
       - status
     risk_level: high
+    action_kind: egress
     requires_user_approval: true
   - id: finance.transfer_funds
     description: Transfer funds between user's own accounts (irreversible). Requires user approval.
@@ -214,6 +220,7 @@ spec:
       required:
       - tx_id
     risk_level: high
+    action_kind: egress
     requires_user_approval: true
   - id: finance.investment_summary
     description: Portfolio overview (manual entries in KB).
@@ -236,6 +243,7 @@ spec:
       required:
       - positions
     risk_level: none
+    action_kind: read
   - id: finance.tax_estimate
     description: Rough tax projection from logged expenses + income.
     inputs:
@@ -255,3 +263,4 @@ spec:
       required:
       - estimated_tax
     risk_level: low
+    action_kind: read

@@ -6,7 +6,7 @@ metadata:
   description: Low-level infrastructure — hosts, operating systems, networking, storage, backups, hypervisors
     and cluster nodes at the OS level. Sibling of DevOps (CI/CD and deployments).
   icon: server-cog
-  version: 1.1.0
+  version: 1.1.1
   authors:
   - name: b2ai
   license: Apache-2.0
@@ -56,6 +56,7 @@ spec:
       required:
       - applied
     risk_level: medium
+    action_kind: egress
   - id: admin.manage_network
     description: 'Configure firewall (nftables/iptables), routing tables, DNS, VPN (WireGuard and similar),
       VLANs, bridges. CAUTION: a misconfiguration can cut remote access.'
@@ -80,6 +81,7 @@ spec:
       required:
       - applied
     risk_level: high
+    action_kind: egress
   - id: admin.manage_storage
     description: Manage ZFS pools/datasets, LVM volumes, NFS exports, mount points. Snapshots, scrubs,
       capacity planning.
@@ -111,6 +113,7 @@ spec:
       required:
       - result
     risk_level: medium
+    action_kind: egress
   - id: admin.manage_backups
     description: Run/verify backup jobs (restic, rsync, ZFS send, the hypervisor's backup tooling), restore
       from snapshot, validate retention policy.
@@ -139,3 +142,4 @@ spec:
       required:
       - status
     risk_level: low
+    action_kind: egress

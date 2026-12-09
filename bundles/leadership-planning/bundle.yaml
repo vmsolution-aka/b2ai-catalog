@@ -6,7 +6,7 @@ metadata:
   description: 'Turns leadership goals into work: the COO breaks initiatives into packages for the product
     manager and asks the architect for technical direction.'
   icon: building-2
-  version: 1.0.0
+  version: 1.0.1
   authors:
   - name: b2ai
   license: Apache-2.0
@@ -17,11 +17,11 @@ metadata:
 spec:
   agents:
   - id: coo
-    version: 1.1.0
+    version: 1.1.1
   - id: product-manager
-    version: 1.1.0
+    version: 1.1.1
   - id: architect
-    version: 1.1.0
+    version: 1.1.1
   relations:
   - from: coo
     to: product-manager

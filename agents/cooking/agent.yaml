@@ -5,7 +5,7 @@ metadata:
   name: Cooking
   description: Meal planning, recipes, shopping list generation, dietary tracking.
   icon: chef-hat
-  version: 1.1.0
+  version: 1.1.1
   authors:
   - name: b2ai
   license: Apache-2.0
@@ -57,6 +57,7 @@ spec:
       required:
       - recipes
     risk_level: none
+    action_kind: read
   - id: cooking.plan_week_meals
     description: Generate a weekly meal plan honoring dietary restrictions.
     inputs:
@@ -84,6 +85,7 @@ spec:
       required:
       - plan
     risk_level: none
+    action_kind: internal
   - id: cooking.scale_recipe
     description: Adjust a recipe to a different number of portions.
     inputs:
@@ -107,6 +109,7 @@ spec:
       required:
       - scaled_ingredients
     risk_level: none
+    action_kind: read
   - id: cooking.add_to_shopping_list
     description: Push ingredients to Household's shopping list (via dispatch).
     inputs:
@@ -133,6 +136,7 @@ spec:
       required:
       - added_count
     risk_level: low
+    action_kind: internal
   - id: cooking.log_meal
     description: Record a meal served (dietary tracking).
     inputs:
@@ -168,6 +172,7 @@ spec:
       required:
       - log_id
     risk_level: low
+    action_kind: internal
   - id: cooking.list_dietary_restrictions
     description: Family-wide dietary rules (allergies, preferences).
     inputs:
@@ -184,3 +189,4 @@ spec:
       required:
       - restrictions
     risk_level: none
+    action_kind: read

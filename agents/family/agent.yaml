@@ -5,7 +5,7 @@ metadata:
   name: Family
   description: Kids and family logistics — school, activities, milestones, permission slips.
   icon: users
-  version: 1.1.0
+  version: 1.1.1
   authors:
   - name: b2ai
   license: Apache-2.0
@@ -46,6 +46,7 @@ spec:
       required:
       - kids
     risk_level: none
+    action_kind: read
   - id: kids.list_schedule
     description: Per-kid schedule (school + activities) for a window.
     inputs:
@@ -68,6 +69,7 @@ spec:
       required:
       - events
     risk_level: low
+    action_kind: read
   - id: kids.log_activity
     description: Record completion of an activity (homework, lesson, sport).
     inputs:
@@ -93,6 +95,7 @@ spec:
       required:
       - log_id
     risk_level: low
+    action_kind: internal
   - id: kids.log_milestone
     description: Record a developmental milestone.
     inputs:
@@ -119,6 +122,7 @@ spec:
       required:
       - milestone_id
     risk_level: low
+    action_kind: internal
   - id: kids.school_read_messages
     description: Read recent school communications (via Gmail).
     inputs:
@@ -140,6 +144,7 @@ spec:
       required:
       - messages
     risk_level: low
+    action_kind: read
   - id: kids.school_send_message
     description: Send a message to the school (via Inbox dispatch).
     inputs:
@@ -165,6 +170,7 @@ spec:
       required:
       - message_id
     risk_level: medium
+    action_kind: egress
   - id: kids.permission_slip_sign
     description: Digitally sign and return a permission slip (HIGH — legally consequential).
     inputs:
@@ -191,6 +197,7 @@ spec:
       required:
       - signed
     risk_level: high
+    action_kind: egress
     requires_user_approval: true
   - id: kids.share_data_external
     description: Share kid-related data with an external party (HIGH — privacy).
@@ -217,4 +224,5 @@ spec:
       required:
       - shared
     risk_level: high
+    action_kind: egress
     requires_user_approval: true

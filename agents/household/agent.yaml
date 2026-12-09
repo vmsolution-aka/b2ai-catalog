@@ -5,7 +5,7 @@ metadata:
   name: Household
   description: Household operations specialist — inventory, supplies, vendors, repairs, routine maintenance.
   icon: house
-  version: 1.1.0
+  version: 1.1.1
   authors:
   - name: b2ai
   license: Apache-2.0
@@ -44,6 +44,7 @@ spec:
       required:
       - items
     risk_level: none
+    action_kind: read
   - id: inventory.update
     description: Add, remove, or restock an inventory item.
     inputs:
@@ -70,6 +71,7 @@ spec:
       required:
       - new_quantity
     risk_level: low
+    action_kind: internal
   - id: inventory.predict_runout
     description: Estimate when a consumable will run out based on consumption history.
     inputs:
@@ -94,6 +96,7 @@ spec:
       required:
       - estimated_runout_date
     risk_level: none
+    action_kind: read
   - id: inventory.shopping_list_generate
     description: Build a shopping list from low-stock items + planned meals.
     inputs:
@@ -113,6 +116,7 @@ spec:
       required:
       - items
     risk_level: low
+    action_kind: internal
   - id: repair.list_open
     description: Open repair tickets / issues.
     inputs:
@@ -131,6 +135,7 @@ spec:
       required:
       - tickets
     risk_level: low
+    action_kind: read
   - id: repair.create
     description: Log a new repair need.
     inputs:
@@ -160,6 +165,7 @@ spec:
       required:
       - ticket_id
     risk_level: low
+    action_kind: internal
   - id: repair.schedule_vendor
     description: Book a vendor visit (creates calendar event + KB entry).
     inputs:
@@ -186,6 +192,7 @@ spec:
       required:
       - appointment_id
     risk_level: medium
+    action_kind: egress
   - id: vendor.contact
     description: Send a message to a vendor (via Inbox).
     inputs:
@@ -209,6 +216,7 @@ spec:
       required:
       - message_id
     risk_level: medium
+    action_kind: egress
   - id: maintenance.list_routine
     description: Routine recurring tasks (filter change, gutter cleaning, ...).
     inputs:
@@ -228,6 +236,7 @@ spec:
       required:
       - tasks
     risk_level: none
+    action_kind: read
   - id: maintenance.complete
     description: Mark a routine maintenance task as done.
     inputs:
@@ -250,3 +259,4 @@ spec:
       required:
       - completed
     risk_level: low
+    action_kind: internal

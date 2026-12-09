@@ -6,7 +6,7 @@ metadata:
   description: Engineering team lead — breaks features into tasks, assigns them to the architect, developer,
     QA and designer, reviews designs and aggregates their reports.
   icon: compass
-  version: 1.1.0
+  version: 1.1.1
   authors:
   - name: b2ai
   license: Apache-2.0
@@ -53,6 +53,7 @@ spec:
       required:
       - verdict
     risk_level: none
+    action_kind: read
   - id: tech-lead.break_down_task
     description: Decompose a feature request into smaller engineering tasks.
     inputs:
@@ -74,6 +75,7 @@ spec:
       required:
       - tasks
     risk_level: none
+    action_kind: internal
   - id: tech-lead.assign_owner
     description: Assign a task to a specific team member (architect / developer / QA / designer) by skill
       match.
@@ -98,6 +100,7 @@ spec:
       required:
       - assignee
     risk_level: none
+    action_kind: internal
   - id: tech-lead.daily_summary
     description: Produce a daily summary of the team's activity (open PRs, blockers, completed tasks).
     inputs:
@@ -116,3 +119,4 @@ spec:
       required:
       - markdown
     risk_level: none
+    action_kind: read

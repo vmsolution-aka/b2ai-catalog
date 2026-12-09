@@ -6,7 +6,7 @@ metadata:
   description: Operations manager — service availability, infrastructure operations, incident response
     and deploy coordination. Coordinates admin, DevOps and security.
   icon: server
-  version: 1.1.0
+  version: 1.1.1
   authors:
   - name: b2ai
   license: Apache-2.0
@@ -57,6 +57,7 @@ spec:
       required:
       - status
     risk_level: low
+    action_kind: read
   - id: infra.investigate_incident
     description: Drill into an active incident — recent deploys, alert chain, error logs, hypothesis.
     inputs:
@@ -78,6 +79,7 @@ spec:
       required:
       - recommended_action
     risk_level: medium
+    action_kind: read
   - id: infra.deploy_argo
     description: Trigger an Argo CD sync for an application after pre-flight checks.
     inputs:
@@ -100,6 +102,7 @@ spec:
       required:
       - status
     risk_level: high
+    action_kind: release_high
   - id: infra.write_postmortem
     description: Author a post-mortem doc for a recent incident.
     inputs:
@@ -117,3 +120,4 @@ spec:
       required:
       - doc_path
     risk_level: none
+    action_kind: internal

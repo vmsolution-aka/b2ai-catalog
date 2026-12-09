@@ -6,7 +6,7 @@ metadata:
   description: Software architect — drafts ADRs, designs systems, surfaces trade-offs. Does not write
     production code.
   icon: landmark
-  version: 1.1.0
+  version: 1.1.1
   authors:
   - name: b2ai
   license: Apache-2.0
@@ -52,6 +52,7 @@ spec:
       required:
       - adr_path
     risk_level: none
+    action_kind: internal
   - id: architect.review_design
     description: Review someone else's design proposal — call out gaps, risks, missed alternatives.
     inputs:
@@ -75,6 +76,7 @@ spec:
       required:
       - verdict
     risk_level: none
+    action_kind: read
   - id: architect.trade_off_analysis
     description: Compare 2-3 approaches to a problem — pros/cons table + recommendation.
     inputs:
@@ -99,3 +101,4 @@ spec:
       required:
       - recommendation
     risk_level: none
+    action_kind: read

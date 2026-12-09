@@ -6,7 +6,7 @@ metadata:
   description: Trip planning and booking specialist — flights, lodging, itineraries. Bookings require
     user approval.
   icon: plane
-  version: 1.1.0
+  version: 1.1.1
   authors:
   - name: b2ai
   license: Apache-2.0
@@ -61,6 +61,7 @@ spec:
       required:
       - flights
     risk_level: none
+    action_kind: read
   - id: travel.search_lodging
     description: Search hotels / rentals in a destination.
     inputs:
@@ -93,6 +94,7 @@ spec:
       required:
       - options
     risk_level: none
+    action_kind: read
   - id: travel.compare_itineraries
     description: Compare alternative itineraries side-by-side.
     inputs:
@@ -113,6 +115,7 @@ spec:
       required:
       - comparison
     risk_level: none
+    action_kind: read
   - id: travel.draft_itinerary
     description: Create a draft itinerary entry in KB (no bookings).
     inputs:
@@ -145,6 +148,7 @@ spec:
       required:
       - itinerary_id
     risk_level: low
+    action_kind: internal
   - id: travel.book_flight
     description: Purchase a flight (HIGH — financial commitment).
     inputs:
@@ -175,6 +179,7 @@ spec:
       required:
       - booking_reference
     risk_level: high
+    action_kind: egress
     requires_user_approval: true
   - id: travel.book_lodging
     description: Purchase lodging (HIGH — financial commitment).
@@ -206,6 +211,7 @@ spec:
       required:
       - booking_reference
     risk_level: high
+    action_kind: egress
     requires_user_approval: true
   - id: travel.book_car_rental
     description: Reserve a car rental (HIGH).
@@ -232,6 +238,7 @@ spec:
       required:
       - booking_reference
     risk_level: high
+    action_kind: egress
     requires_user_approval: true
   - id: travel.book_activity
     description: Book a paid activity / tour (MEDIUM — typically refundable).
@@ -262,6 +269,7 @@ spec:
       required:
       - booking_reference
     risk_level: medium
+    action_kind: egress
   - id: travel.cancel_booking
     description: Cancel a booking and check refund status.
     inputs:
@@ -283,6 +291,7 @@ spec:
       required:
       - cancelled
     risk_level: medium
+    action_kind: egress
   - id: travel.itinerary_to_calendar
     description: Push itinerary items to the user's calendar.
     inputs:
@@ -302,3 +311,4 @@ spec:
       required:
       - event_ids
     risk_level: low
+    action_kind: internal

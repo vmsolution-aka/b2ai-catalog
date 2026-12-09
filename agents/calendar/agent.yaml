@@ -6,7 +6,7 @@ metadata:
   description: Schedule and reminders specialist — manages the user's Google Calendar, detects conflicts,
     finds free time.
   icon: calendar-days
-  version: 1.1.0
+  version: 1.1.1
   authors:
   - name: b2ai
   license: Apache-2.0
@@ -52,6 +52,7 @@ spec:
       required:
       - events
     risk_level: low
+    action_kind: read
   - id: calendar.search
     description: Find events by query (title, attendee, location).
     inputs:
@@ -74,6 +75,7 @@ spec:
       required:
       - events
     risk_level: low
+    action_kind: read
   - id: calendar.find_free_time
     description: Find available slots in a window.
     inputs:
@@ -111,6 +113,7 @@ spec:
       required:
       - slots
     risk_level: none
+    action_kind: read
   - id: calendar.detect_conflicts
     description: Check whether a proposed event overlaps with existing events.
     inputs:
@@ -137,6 +140,7 @@ spec:
       required:
       - has_conflict
     risk_level: none
+    action_kind: read
   - id: calendar.create_event
     description: Add an event to the user's calendar.
     inputs:
@@ -176,6 +180,7 @@ spec:
       required:
       - event_id
     risk_level: medium
+    action_kind: internal
   - id: calendar.invite_attendee
     description: Add an attendee to an existing event (sends email invite).
     inputs:
@@ -196,6 +201,7 @@ spec:
       required:
       - invited
     risk_level: medium
+    action_kind: egress
   - id: calendar.update_event
     description: Modify an existing event (reschedule, change details).
     inputs:
@@ -225,6 +231,7 @@ spec:
       required:
       - updated
     risk_level: medium
+    action_kind: egress
   - id: calendar.delete_event
     description: Remove an event from the calendar (notifies invitees).
     inputs:
@@ -242,3 +249,4 @@ spec:
       required:
       - deleted
     risk_level: medium
+    action_kind: egress
