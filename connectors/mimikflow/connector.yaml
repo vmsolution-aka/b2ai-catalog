@@ -1,0 +1,24 @@
+apiVersion: b2ai.dev/v1
+kind: McpConnector
+metadata:
+  id: mimikflow
+  name: "MimikFlow"
+  version: 1.0.0
+  description:
+    en: "Official MimikFlow MCP server: agents use your MimikFlow account with your own permissions."
+    pl: "Oficjalny serwer MCP MimikFlow: agenci korzystają z Twojego konta MimikFlow z Twoimi uprawnieniami."
+  publisher: "MimikFlow"
+  docs_url: "https://mimikflow.com/features/mcp"
+  homepage: "https://mimikflow.com"
+  category: sales
+  icon: icon.svg
+spec:
+  server:
+    url: "https://mimikflow.com/api/mcp"
+  auth:
+    modes: [oauth]
+    oauth:
+      client: dynamic
+  verified:
+    at: "2026-12-09T16:59:35Z"
+    result: ok

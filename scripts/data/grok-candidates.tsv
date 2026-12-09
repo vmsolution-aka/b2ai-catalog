@@ -228,6 +228,7 @@ HighLevel	Sales	remote_ok	https://services.leadconnectorhq.com/mcp/	oauth_dcr	40
 Hunter	Sales	remote_ok	https://mcp.hunter.io/mcp	oauth_dcr	401		probe https://mcp.hunter.io/mcp
 Landbase	Sales	remote_ok	https://mcp.landbase.com/mcp	oauth_dcr	401		probe https://mcp.landbase.com/mcp
 Lusha	Sales	remote_ok	https://mcp.lusha.com	oauth_dcr	401		probe https://mcp.lusha.com
+MimikFlow	Sales	remote_ok	https://mimikflow.com/api/mcp	oauth_dcr	401		https://mimikflow.com/features/mcp
 Monaco	Sales	remote_ok	https://mcp.monaco.com/mcp	oauth_dcr	401		probe https://mcp.monaco.com/mcp
 Monday.com	Sales	remote_ok	https://mcp.monday.com/mcp	oauth_dcr	401		probe https://mcp.monday.com/mcp
 Outreach	Sales	remote_ok	https://api.outreach.io/mcp	oauth_dcr	401	org admin must enable MCP; official	https://support.outreach.io/hc/en-us/articles/46370115253403-Outreach-MCP-Server
