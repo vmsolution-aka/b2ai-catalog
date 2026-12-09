@@ -6,7 +6,7 @@ metadata:
   description: UX/UI designer — mockups, component and layout design, UI and accessibility review for
     the product the team builds.
   icon: palette
-  version: 1.1.0
+  version: 1.1.1
   authors:
   - name: b2ai
   license: Apache-2.0
@@ -47,6 +47,7 @@ spec:
       required:
       - mockup
     risk_level: none
+    action_kind: internal
   - id: designer.review_ui
     description: Review an existing UI piece (PR or live page) — usability gaps, accessibility, consistency
       with the rest of the product.
@@ -75,3 +76,4 @@ spec:
       - findings
       - verdict
     risk_level: none
+    action_kind: read

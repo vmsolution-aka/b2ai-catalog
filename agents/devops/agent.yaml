@@ -6,7 +6,7 @@ metadata:
   description: DevOps — CI/CD pipelines, Helm upgrades, GitOps image bumps and Argo CD syncs for the organisation's
     own deployment setup.
   icon: workflow
-  version: 1.1.0
+  version: 1.1.1
   authors:
   - name: b2ai
   license: Apache-2.0
@@ -53,6 +53,7 @@ spec:
       required:
       - run_id
     risk_level: low
+    action_kind: internal
   - id: devops.helm_upgrade
     description: Upgrade a Helm release on a cluster the agent has access to.
     inputs:
@@ -76,6 +77,7 @@ spec:
       required:
       - status
     risk_level: high
+    action_kind: release_high
   - id: devops.argo_sync
     description: Trigger an Argo CD application sync and watch the rollout.
     inputs:
@@ -96,6 +98,7 @@ spec:
       required:
       - status
     risk_level: high
+    action_kind: release_high
   - id: devops.bump_image
     description: Bump an image tag in the organisation's GitOps / deployment repository, then commit and
       push.
@@ -124,3 +127,4 @@ spec:
       required:
       - commit_sha
     risk_level: medium
+    action_kind: release_high

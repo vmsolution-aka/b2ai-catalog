@@ -5,7 +5,7 @@ metadata:
   name: Researcher
   description: Web research and comparisons — answers 'find me X', compares options, fact-checks claims.
   icon: search
-  version: 1.1.0
+  version: 1.1.1
   authors:
   - name: b2ai
   license: Apache-2.0
@@ -51,6 +51,7 @@ spec:
       required:
       - results
     risk_level: none
+    action_kind: read
   - id: research.summarize_topic
     description: Produce a summary on a topic from web + KB sources.
     inputs:
@@ -79,6 +80,7 @@ spec:
       required:
       - summary
     risk_level: none
+    action_kind: read
   - id: research.compare_options
     description: Side-by-side comparison of named options.
     inputs:
@@ -108,6 +110,7 @@ spec:
       required:
       - comparison_table
     risk_level: none
+    action_kind: read
   - id: research.fact_check
     description: Verify a specific claim against web sources.
     inputs:
@@ -134,6 +137,7 @@ spec:
       required:
       - verdict
     risk_level: none
+    action_kind: read
   - id: research.find_local_service
     description: Find local service providers (dentists, plumbers, daycares, ...).
     inputs:
@@ -159,3 +163,4 @@ spec:
       required:
       - providers
     risk_level: none
+    action_kind: read

@@ -6,7 +6,7 @@ metadata:
   description: Long-horizon non-travel project manager — parties, renovations, life events. Breaks goals
     into milestones.
   icon: list-checks
-  version: 1.1.0
+  version: 1.1.1
   authors:
   - name: b2ai
   license: Apache-2.0
@@ -48,6 +48,7 @@ spec:
       required:
       - projects
     risk_level: none
+    action_kind: read
   - id: planner.create_project
     description: Create a new project entry in KB.
     inputs:
@@ -72,6 +73,7 @@ spec:
       required:
       - project_id
     risk_level: low
+    action_kind: internal
   - id: planner.add_milestone
     description: Add a milestone to a project.
     inputs:
@@ -98,6 +100,7 @@ spec:
       required:
       - milestone_id
     risk_level: low
+    action_kind: internal
   - id: planner.research_options
     description: Dispatch to Researcher and aggregate findings into a project's research log.
     inputs:
@@ -120,6 +123,7 @@ spec:
       required:
       - findings
     risk_level: none
+    action_kind: read
   - id: planner.budget_estimate
     description: Rough budget projection for a project.
     inputs:
@@ -139,6 +143,7 @@ spec:
       required:
       - estimate
     risk_level: none
+    action_kind: read
   - id: planner.commit_to_vendor
     description: Sign a contract / make a committed booking (HIGH — irreversible financial commitment).
     inputs:
@@ -168,6 +173,7 @@ spec:
       required:
       - commitment_id
     risk_level: high
+    action_kind: egress
     requires_user_approval: true
   - id: planner.cancel_project
     description: Archive a project + notify dependents.
@@ -188,3 +194,4 @@ spec:
       required:
       - archived
     risk_level: medium
+    action_kind: egress

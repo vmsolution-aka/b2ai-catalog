@@ -6,7 +6,7 @@ metadata:
   description: Release manager — release notes, changelog, version bumps and tags; coordinates release
     timing with DevOps and security.
   icon: rocket
-  version: 1.1.0
+  version: 1.1.1
   authors:
   - name: b2ai
   license: Apache-2.0
@@ -48,6 +48,7 @@ spec:
       required:
       - notes_markdown
     risk_level: low
+    action_kind: internal
   - id: release-manager.create_tag
     description: Create + push a git tag for a release.
     inputs:
@@ -70,6 +71,7 @@ spec:
       required:
       - tag_url
     risk_level: medium
+    action_kind: release
   - id: release-manager.bump_version
     description: Bump the semantic version in the project's manifest files (e.g. pyproject.toml, package.json)
       and commit.
@@ -97,3 +99,4 @@ spec:
       required:
       - new_version
     risk_level: medium
+    action_kind: release

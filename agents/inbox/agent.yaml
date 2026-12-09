@@ -6,7 +6,7 @@ metadata:
   description: Email triage and drafting specialist — reads, classifies, replies, sends, archives the
     user's Gmail.
   icon: inbox
-  version: 1.1.0
+  version: 1.1.1
   authors:
   - name: b2ai
   license: Apache-2.0
@@ -50,6 +50,7 @@ spec:
       required:
       - emails
     risk_level: low
+    action_kind: read
   - id: gmail.search
     description: Search emails by Gmail query syntax.
     inputs:
@@ -75,6 +76,7 @@ spec:
       required:
       - emails
     risk_level: low
+    action_kind: read
   - id: gmail.read
     description: Read the full body of a specific email.
     inputs:
@@ -101,6 +103,7 @@ spec:
       - subject
       - body
     risk_level: low
+    action_kind: read
   - id: gmail.classify
     description: Classify importance and category of an email (no side effect).
     inputs:
@@ -128,6 +131,7 @@ spec:
       - importance
       - category
     risk_level: none
+    action_kind: read
   - id: gmail.draft
     description: Create a draft reply (stored in Gmail Drafts, not sent).
     inputs:
@@ -149,6 +153,7 @@ spec:
       required:
       - draft_id
     risk_level: low
+    action_kind: internal
   - id: gmail.send
     description: Send an email (irreversible). Requires user approval.
     inputs:
@@ -179,6 +184,7 @@ spec:
       required:
       - message_id
     risk_level: high
+    action_kind: egress
     requires_user_approval: true
   - id: gmail.archive
     description: Move a thread out of inbox (recoverable from All Mail).
@@ -197,6 +203,7 @@ spec:
       required:
       - archived
     risk_level: medium
+    action_kind: internal
   - id: gmail.delete
     description: Move a thread to Trash (auto-purged after 30 days).
     inputs:
@@ -214,6 +221,7 @@ spec:
       required:
       - deleted
     risk_level: medium
+    action_kind: internal
   - id: gmail.label
     description: Add or remove labels on a thread.
     inputs:
@@ -241,3 +249,4 @@ spec:
       required:
       - labels
     risk_level: low
+    action_kind: internal

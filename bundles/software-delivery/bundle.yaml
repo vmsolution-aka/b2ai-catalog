@@ -7,7 +7,7 @@ metadata:
     who leads the architect, developer, QA and designer; the release manager runs releases with DevOps
     and security.
   icon: code-xml
-  version: 1.0.0
+  version: 1.0.1
   authors:
   - name: b2ai
   license: Apache-2.0
@@ -18,23 +18,23 @@ metadata:
 spec:
   agents:
   - id: product-manager
-    version: 1.1.0
+    version: 1.1.1
   - id: tech-lead
-    version: 1.1.0
+    version: 1.1.1
   - id: architect
-    version: 1.1.0
+    version: 1.1.1
   - id: developer
-    version: 1.1.0
+    version: 1.1.1
   - id: qa
-    version: 1.1.0
+    version: 1.1.1
   - id: designer
-    version: 1.1.0
+    version: 1.1.1
   - id: release-manager
-    version: 1.1.0
+    version: 1.1.1
   - id: devops
-    version: 1.1.0
+    version: 1.1.1
   - id: security
-    version: 1.1.0
+    version: 1.1.1
   relations:
   - from: product-manager
     to: tech-lead

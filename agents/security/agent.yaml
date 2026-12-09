@@ -6,7 +6,7 @@ metadata:
   description: Security — pull request security review, secret scanning, audit log review, vulnerability
     triage.
   icon: shield-check
-  version: 1.1.0
+  version: 1.1.1
   authors:
   - name: b2ai
   license: Apache-2.0
@@ -53,6 +53,7 @@ spec:
       required:
       - verdict
     risk_level: low
+    action_kind: read
   - id: security.scan_secrets
     description: Scan the repo (or a branch) for leaked secrets, tokens, keys.
     inputs:
@@ -72,6 +73,7 @@ spec:
       required:
       - findings
     risk_level: low
+    action_kind: read
   - id: security.audit_logs
     description: Review the platform audit stream for suspicious activity in a time window.
     inputs:
@@ -94,3 +96,4 @@ spec:
       required:
       - anomalies
     risk_level: low
+    action_kind: read

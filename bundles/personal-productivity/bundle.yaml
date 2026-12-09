@@ -6,7 +6,7 @@ metadata:
   description: 'Email, calendar, plans and research for one person: the planner uses the researcher and
     the calendar; the inbox works with both.'
   icon: clock
-  version: 1.0.0
+  version: 1.0.1
   authors:
   - name: b2ai
   license: Apache-2.0
@@ -18,13 +18,13 @@ metadata:
 spec:
   agents:
   - id: inbox
-    version: 1.1.0
+    version: 1.1.1
   - id: calendar
-    version: 1.1.0
+    version: 1.1.1
   - id: planner
-    version: 1.1.0
+    version: 1.1.1
   - id: researcher
-    version: 1.1.0
+    version: 1.1.1
   relations:
   - from: planner
     to: researcher

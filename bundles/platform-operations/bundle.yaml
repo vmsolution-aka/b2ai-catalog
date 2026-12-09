@@ -6,7 +6,7 @@ metadata:
   description: 'Keeps the organisation''s systems available: the operations manager coordinates DevOps,
     security and the release manager through deploys, incidents and releases.'
   icon: cloud
-  version: 1.0.0
+  version: 1.0.1
   authors:
   - name: b2ai
   license: Apache-2.0
@@ -18,13 +18,13 @@ metadata:
 spec:
   agents:
   - id: infra
-    version: 1.1.0
+    version: 1.1.1
   - id: devops
-    version: 1.1.0
+    version: 1.1.1
   - id: security
-    version: 1.1.0
+    version: 1.1.1
   - id: release-manager
-    version: 1.1.0
+    version: 1.1.1
   relations:
   - from: infra
     to: devops
