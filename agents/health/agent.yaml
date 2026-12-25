@@ -6,7 +6,7 @@ metadata:
   description: Health and wellness specialist — appointments, medications, symptoms, fitness. Educates
     but does not diagnose.
   icon: heart-pulse
-  version: 1.1.1
+  version: 1.2.0
   authors:
   - name: b2ai
   license: Apache-2.0
@@ -204,7 +204,7 @@ spec:
           type: boolean
       required:
       - cancelled
-    risk_level: medium
+    risk_level: high
     action_kind: egress
   - id: health.fitness_summary
     description: Aggregate fitness data from manual logs in KB.

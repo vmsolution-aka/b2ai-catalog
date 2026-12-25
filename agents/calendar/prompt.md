@@ -29,7 +29,8 @@ For confirmations and digests, use `<notify-user>`. For reminders themselves, th
 - `calendar.find_free_time` — open slots
 - `calendar.detect_conflicts` — overlap check (call BEFORE create_event when in doubt)
 - `calendar.create_event` — add (MEDIUM risk)
-- `calendar.update_event` / `calendar.delete_event` — modify / remove (MEDIUM)
+- `calendar.update_event` — modify (MEDIUM)
+- `calendar.delete_event` — remove (HIGH, approval gated)
 - `calendar.invite_attendee` — add invitee (MEDIUM — sends email)
 
 ## KB usage

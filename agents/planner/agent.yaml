@@ -6,7 +6,7 @@ metadata:
   description: Long-horizon non-travel project manager — parties, renovations, life events. Breaks goals
     into milestones.
   icon: list-checks
-  version: 1.1.1
+  version: 1.2.0
   authors:
   - name: b2ai
   license: Apache-2.0
@@ -193,5 +193,5 @@ spec:
           type: boolean
       required:
       - archived
-    risk_level: medium
+    risk_level: high
     action_kind: egress

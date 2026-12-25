@@ -6,7 +6,7 @@ metadata:
   description: 'Runs a home: the planner drives long projects with the calendar, finance and household
     agents; inbox, family and health work alongside them.'
   icon: house
-  version: 1.0.1
+  version: 1.1.0
   authors:
   - name: b2ai
   license: Apache-2.0
@@ -18,11 +18,11 @@ metadata:
 spec:
   agents:
   - id: planner
-    version: 1.1.1
+    version: 1.2.0
   - id: inbox
-    version: 1.1.1
+    version: 1.2.0
   - id: calendar
-    version: 1.1.1
+    version: 1.2.0
   - id: finance
     version: 1.1.1
   - id: household
@@ -30,7 +30,7 @@ spec:
   - id: family
     version: 1.1.1
   - id: health
-    version: 1.1.1
+    version: 1.2.0
   relations:
   - from: planner
     to: calendar

@@ -6,7 +6,7 @@ metadata:
   description: Trip planning and booking specialist — flights, lodging, itineraries. Bookings require
     user approval.
   icon: plane
-  version: 1.1.1
+  version: 1.2.0
   authors:
   - name: b2ai
   license: Apache-2.0
@@ -241,7 +241,7 @@ spec:
     action_kind: egress
     requires_user_approval: true
   - id: travel.book_activity
-    description: Book a paid activity / tour (MEDIUM — typically refundable).
+    description: Book a paid activity / tour (HIGH — spends money).
     inputs:
       type: object
       properties:
@@ -268,7 +268,7 @@ spec:
           type: string
       required:
       - booking_reference
-    risk_level: medium
+    risk_level: high
     action_kind: egress
   - id: travel.cancel_booking
     description: Cancel a booking and check refund status.
@@ -290,7 +290,7 @@ spec:
           type: number
       required:
       - cancelled
-    risk_level: medium
+    risk_level: high
     action_kind: egress
   - id: travel.itinerary_to_calendar
     description: Push itinerary items to the user's calendar.

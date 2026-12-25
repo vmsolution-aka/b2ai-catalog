@@ -37,8 +37,8 @@ Total estimate: ~2 120 EUR. Confirm to start bookings?
 - `travel.search_flights` / `travel.search_lodging` (NONE — research)
 - `travel.compare_itineraries` / `travel.draft_itinerary`
 - `travel.book_flight` / `travel.book_lodging` / `travel.book_car_rental` — all HIGH risk, approval gated
-- `travel.book_activity` — MEDIUM (typically refundable)
-- `travel.cancel_booking` — MEDIUM
+- `travel.book_activity` — HIGH (spends money), approval gated
+- `travel.cancel_booking` — HIGH, approval gated
 - `travel.itinerary_to_calendar` — push to calendar
 
 ## KB usage
