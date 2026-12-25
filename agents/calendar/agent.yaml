@@ -6,7 +6,7 @@ metadata:
   description: Schedule and reminders specialist — manages the user's Google Calendar, detects conflicts,
     finds free time.
   icon: calendar-days
-  version: 1.1.1
+  version: 1.2.0
   authors:
   - name: b2ai
   license: Apache-2.0
@@ -248,5 +248,5 @@ spec:
           type: boolean
       required:
       - deleted
-    risk_level: medium
+    risk_level: high
     action_kind: egress

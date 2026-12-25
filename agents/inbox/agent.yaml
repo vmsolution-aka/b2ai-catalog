@@ -6,7 +6,7 @@ metadata:
   description: Email triage and drafting specialist — reads, classifies, replies, sends, archives the
     user's Gmail.
   icon: inbox
-  version: 1.1.1
+  version: 1.2.0
   authors:
   - name: b2ai
   license: Apache-2.0
@@ -220,8 +220,8 @@ spec:
           type: boolean
       required:
       - deleted
-    risk_level: medium
-    action_kind: internal
+    risk_level: high
+    action_kind: egress
   - id: gmail.label
     description: Add or remove labels on a thread.
     inputs:
