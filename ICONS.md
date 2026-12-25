@@ -122,6 +122,7 @@ inclusion implies no endorsement. Regenerate with `scripts/gen_connectors.py` an
 | mem | vendor site icon | https://mem.ai/logo.svg | Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use |
 | mercury | vendor site icon | https://mercury.com/icon.svg?icon.2sq_8nnp61c03.svg | Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; style rules inlined / DOCTYPE or metadata dropped, artwork untouched |
 | metricool | vendor site icon (PNG) | https://metricool.com/wp-content/uploads/cropped-web-app-manifest-512x512-1-180x180.png | Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed) |
+| mimikflow | vendor site icon | https://mimikflow.com/brand/mimikflow-icon.svg | Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use |
 | mixpanel | Simple Icons 16.39.0 (`mixpanel`, #7856FF) | https://github.com/simple-icons/simple-icons/blob/16.39.0/icons/mixpanel.svg | CC0-1.0 (the artwork); the mark belongs to its owner |
 | mobbin | vendor site icon | https://mobbin.com/mobbin-marketing-pages/images/favicon.svg | Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use |
 | monaco | vendor site icon | https://www.monaco.com/global/logo-mark-square.svg?dpl=dpl_5iKhexfv2X6vpHzmmzDAuDnx5iwp | Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use |
