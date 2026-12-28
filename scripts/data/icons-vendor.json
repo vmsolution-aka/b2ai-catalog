@@ -474,6 +474,12 @@
   "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use; re-encoded as a square PNG with metadata dropped, pixels untouched (padded to square where needed)"
  },
  {
+  "id": "mimikflow",
+  "kind": "vendor site icon",
+  "source": "https://mimikflow.com/brand/mimikflow-icon.svg",
+  "licence": "Vendor-published asset, not relicensed; the mark belongs to its owner; nominative use"
+ },
+ {
   "id": "mobbin",
   "kind": "vendor site icon",
   "source": "https://mobbin.com/mobbin-marketing-pages/images/favicon.svg",
