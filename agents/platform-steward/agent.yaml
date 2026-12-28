@@ -1,0 +1,38 @@
+apiVersion: b2ai.dev/v1
+kind: Agent
+metadata:
+  id: platform-steward
+  name: Platform Steward
+  description: Watches where the work of your account's agents stands, nudges what is stuck and puts fix
+    tasks on the account's board. Reads the boards of all shared workspaces.
+  icon: radar
+  version: 1.0.0
+  authors:
+  - name: b2ai
+  license: Apache-2.0
+  tags:
+  - operations
+  - management
+spec:
+  model:
+    name: claude-sonnet-5-5
+    effort: medium
+  prompt: prompt.md
+  tools: []
+  capabilities:
+  - id: platform.stall_signals
+    description: 'Read where the account''s agent work stands: stall signals and the boards of the account''s
+      shared workspaces. Read only.'
+    inputs:
+      type: object
+      properties:
+        stale_min:
+          type: integer
+          minimum: 5
+          maximum: 1440
+        history_h:
+          type: integer
+          minimum: 0
+          maximum: 168
+    risk_level: low
+    action_kind: read
